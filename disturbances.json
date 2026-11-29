@@ -214,5 +214,23 @@
     "coordinate_source": "approximate_building_location",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
     "status": "active"
+  },
+  {
+    "id": "af60e74935ff53af",
+    "name": "Regents Drive Parking Garage",
+    "area": "Entire Building.",
+    "lat": 38.9897313,
+    "lng": -76.9414582777038,
+    "candidate_lat": 38.9897313,
+    "candidate_lng": -76.9414582777038,
+    "type": "Elevator Outage",
+    "description": "Elevator Car 2 at the Regents Drive Parking Garage is currently out of service and is awaiting repairs by Facilities Management responders.",
+    "impact_type": "Unplanned",
+    "start_date": "2026-11-28",
+    "end_date": null,
+    "needs_review": true,
+    "coordinate_source": "approximate_building_location",
+    "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
+    "status": "needs_verification"
   }
 ]
