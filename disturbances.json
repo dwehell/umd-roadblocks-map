@@ -11,29 +11,11 @@
     "description": "Closures of the northwest ADA entrance, north side high bay roll-up door, and the surrounding sidewalk area north of the C. Daniel Mote, Jr. Engineering Laboratory Building to accommodate the installation of additional bike racks in this area.",
     "impact_type": "Planned",
     "start_date": "2026-11-23",
-    "end_date": "2026-12-04",
+    "end_date": "2026-12-01",
     "needs_review": true,
     "coordinate_source": "approximate_building_location",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
     "status": "active"
-  },
-  {
-    "id": "0fefd8fe7c43a022",
-    "name": "Washington Quad",
-    "area": "Area south of Prince George's Hall and northeast of Baltimore Hall.",
-    "lat": null,
-    "lng": null,
-    "candidate_lat": null,
-    "candidate_lng": null,
-    "type": "Excavation Work, Partial Sidewalk Closure",
-    "description": "Emergency excavation work to locate an underground heating hot water leak will occur in the Washington Quad south of Prince George's Hall.  This will result in a partial sidewalk closure of the area while work occurs.",
-    "impact_type": "Emergency",
-    "start_date": "2026-10-26",
-    "end_date": "2026-11-30",
-    "needs_review": true,
-    "coordinate_source": "unmatched",
-    "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "expired"
   },
   {
     "id": "672b2c7cd0732dbc",
@@ -142,23 +124,5 @@
     "coordinate_source": "approximate_building_location",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
     "status": "active"
-  },
-  {
-    "id": "af60e74935ff53af",
-    "name": "Regents Drive Parking Garage",
-    "area": "Entire Building.",
-    "lat": 38.9897313,
-    "lng": -76.9414582777038,
-    "candidate_lat": 38.9897313,
-    "candidate_lng": -76.9414582777038,
-    "type": "Elevator Outage",
-    "description": "Elevator Car 2 at the Regents Drive Parking Garage is currently out of service and is awaiting repairs by Facilities Management responders.",
-    "impact_type": "Unplanned",
-    "start_date": "2026-11-28",
-    "end_date": "2026-11-30",
-    "needs_review": true,
-    "coordinate_source": "approximate_building_location",
-    "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "expired"
   }
 ]
