@@ -29,11 +29,11 @@
     "description": "Emergency excavation work to locate an underground heating hot water leak will occur in the Washington Quad south of Prince George's Hall.  This will result in a partial sidewalk closure of the area while work occurs.",
     "impact_type": "Emergency",
     "start_date": "2026-10-26",
-    "end_date": null,
+    "end_date": "2026-11-30",
     "needs_review": true,
     "coordinate_source": "unmatched",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "needs_verification"
+    "status": "expired"
   },
   {
     "id": "672b2c7cd0732dbc",
@@ -87,7 +87,7 @@
     "needs_review": true,
     "coordinate_source": "unmatched",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "upcoming"
+    "status": "active"
   },
   {
     "id": "64bac5e590fa159e",
@@ -155,10 +155,10 @@
     "description": "Elevator Car 2 at the Regents Drive Parking Garage is currently out of service and is awaiting repairs by Facilities Management responders.",
     "impact_type": "Unplanned",
     "start_date": "2026-11-28",
-    "end_date": null,
+    "end_date": "2026-11-30",
     "needs_review": true,
     "coordinate_source": "approximate_building_location",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "needs_verification"
+    "status": "expired"
   }
 ]
