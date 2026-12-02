@@ -1,23 +1,5 @@
 [
   {
-    "id": "09d2275913a4b809",
-    "name": "C. Daniel Mote, Jr. Engineering Laboratory Building",
-    "area": "Exterior north of the building",
-    "lat": 38.98926235,
-    "lng": -76.9379467111811,
-    "candidate_lat": 38.98926235,
-    "candidate_lng": -76.9379467111811,
-    "type": "Entrance Closure, Sidewalk Closure",
-    "description": "Closures of the northwest ADA entrance, north side high bay roll-up door, and the surrounding sidewalk area north of the C. Daniel Mote, Jr. Engineering Laboratory Building to accommodate the installation of additional bike racks in this area.",
-    "impact_type": "Planned",
-    "start_date": "2026-11-23",
-    "end_date": "2026-12-01",
-    "needs_review": true,
-    "coordinate_source": "approximate_building_location",
-    "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "expired"
-  },
-  {
     "id": "672b2c7cd0732dbc",
     "name": "Northgate Pedestrian Bridge",
     "area": "Crossing Paint Branch stream near The Varsity",
@@ -52,24 +34,6 @@
     "coordinate_source": "approximate_building_cluster_location",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
     "status": "active"
-  },
-  {
-    "id": "8431a540e97e35fb",
-    "name": "Paint Branch Drive",
-    "area": "Southbound lane, east of Kim Engineering Building  **See map attached for location**",
-    "lat": null,
-    "lng": null,
-    "candidate_lat": null,
-    "candidate_lng": null,
-    "type": "Lane Closure and Sidewalk Closure",
-    "description": "There will be a sidewalk closure and lane closure along the southbound lane on Paint Branch Drive located east of the Kim Engineering Building to remove two dying trees.",
-    "impact_type": "Planned",
-    "start_date": "2026-12-01",
-    "end_date": "2026-12-01",
-    "needs_review": true,
-    "coordinate_source": "unmatched",
-    "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "expired"
   },
   {
     "id": "64bac5e590fa159e",
