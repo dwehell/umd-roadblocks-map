@@ -19,9 +19,11 @@ jobs:
           python-version: "3.13"
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4
+        run: pip install requests beautifulsoup4 google-genai osmnx
 
       - name: Run scraper
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scrape_umd_disturbances.py
 
       - name: Save updated data
