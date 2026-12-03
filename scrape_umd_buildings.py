@@ -424,3 +424,12 @@ def build_buildings():
                 "source_url": source_url,
                 "updated_at": now_dt.isoformat(),
             }
+                    )
+
+    return output
+
+
+if __name__ == "__main__":
+    buildings = build_buildings()
+    OUTPUT.write_text(json.dumps(buildings, indent=2))
+    print(f"Saved {len(buildings)} buildings")
