@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UMD Roadblocks Map</title>
+<title>UMD Campus Map</title>
 
 <link rel="stylesheet"
 href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
@@ -41,7 +41,7 @@ h3 {
   margin: 0 0 12px;
 }
 
-#message {
+#message, #buildingStatus {
   font-size: 13px;
   margin-top: 10px;
   line-height: 1.6;
@@ -88,16 +88,39 @@ hr {
 <div id="map"></div>
 
 <div id="panel">
-  <h3>UMD Roadblocks Map</h3>
+  <h3>UMD Campus Map</h3>
 
   <div class="legend-item">
     <span class="dot" style="background:#e53935"></span>
     Disturbance location
   </div>
 
+  <div class="legend-item">
+    <span class="dot" style="background:#2e7d32"></span>
+    Reported open building
+  </div>
+
+  <div class="legend-item">
+    <span class="dot" style="background:#808080"></span>
+    Reported closed building
+  </div>
+
   <hr>
 
-  <b>Automatic Location Status</b>
+  <b>Building Status</b>
+
+  <div id="buildingStatus">
+    Loading buildings...
+  </div>
+
+  <p class="small">
+    Building hours and operating statuses may be
+    estimated. Check official sources before visiting.
+  </p>
+
+  <hr>
+
+  <b>Automatic Disturbance Location Status</b>
 
   <div id="message">
     Loading disturbances...
@@ -112,14 +135,21 @@ hr {
 
   <p class="small">
     Click a marker to zoom in and view details.
-    Markers indicate reference locations, not exact
-    closure boundaries.
+    Disturbance markers indicate reference locations,
+    not exact closure boundaries.
+  </p>
+
+  <p class="small">
+    Use the layer controls to show or hide buildings
+    and disturbances.
   </p>
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <script>
+
+// Initialize map
 const map = L.map("map").setView(
   [38.9875, -76.9420], 15
 );
@@ -132,13 +162,34 @@ L.tileLayer(
   }
 ).addTo(map);
 
+// Separate marker panes
+map.createPane("buildingsPane");
+map.getPane("buildingsPane").style.zIndex = 410;
+
+map.createPane("disturbancesPane");
+map.getPane("disturbancesPane").style.zIndex = 420;
+
+// Map layers
+const buildingLayer = L.layerGroup().addTo(map);
 const markerLayer = L.layerGroup().addTo(map);
+
+// Layer controls
+L.control.layers(null, {
+  "Campus Buildings": buildingLayer,
+  "Disturbances": markerLayer
+}, {
+  collapsed: false,
+  position: "bottomleft"
+}).addTo(map);
 
 const message = document.getElementById("message");
 const unmappedBox = document.getElementById("unmapped");
+const buildingStatus = document.getElementById("buildingStatus");
 
 let disturbances = [];
+let buildings = [];
 
+// Escape HTML for safety
 function escapeHTML(value) {
   return String(value ?? "")
     .replace(/&/g, "&amp;")
@@ -148,6 +199,7 @@ function escapeHTML(value) {
     .replace(/'/g, "&#39;");
 }
 
+// Validate coordinates
 function hasCoordinates(d) {
   if (
     d.lat == null ||
@@ -171,6 +223,7 @@ function hasCoordinates(d) {
   );
 }
 
+// Check whether a disturbance has expired
 function isExpired(d) {
   if (
     d.status === "expired" ||
@@ -192,6 +245,10 @@ function isExpired(d) {
   );
 }
 
+// ========================================
+// DISTURBANCE MARKERS
+// ========================================
+
 function renderMarkers() {
   markerLayer.clearLayers();
 
@@ -211,10 +268,10 @@ function renderMarkers() {
       return;
     }
 
-    // All markers are red
     const marker = L.circleMarker(
       [Number(d.lat), Number(d.lng)],
       {
+        pane: "disturbancesPane",
         radius: 9,
         color: "#333",
         weight: 1,
@@ -256,10 +313,13 @@ function renderMarkers() {
         <b>Start:</b> ${start}<br>
         <b>End:</b> ${end}<br>
         <b>Status:</b> ${status}<br><br>
+
         <small>
           Reference location, not an exact closure boundary.
         </small>
+
         <br><br>
+
         <a href="${escapeHTML(sourceUrl)}"
            target="_blank"
            rel="noopener noreferrer">
@@ -268,7 +328,6 @@ function renderMarkers() {
       </div>
     `);
 
-    // Zoom when marker is clicked
     marker.on("click", function() {
       map.flyTo(marker.getLatLng(), 18, {
         animate: true,
@@ -283,10 +342,9 @@ function renderMarkers() {
     "Total notices: " + disturbances.length +
     " | Mapped: " + mapped +
     " | Missing coordinates: " + missing +
-    " | Last checked: " +
+    " | Last loaded: " +
     new Date().toLocaleTimeString();
 
-  // List notices without coordinates
   unmappedBox.innerHTML = unmapped.length
     ? "<hr><b>Not pinned (location unclear)</b>" +
       unmapped.map(function(d) {
@@ -301,6 +359,148 @@ function renderMarkers() {
       }).join("")
     : "";
 }
+
+// ========================================
+// BUILDING MARKERS
+// ========================================
+
+function renderBuildings() {
+  buildingLayer.clearLayers();
+
+  let open = 0;
+  let closed = 0;
+  let missing = 0;
+  let unknown = 0;
+
+  buildings.forEach(function(b) {
+
+    if (!hasCoordinates(b)) {
+      missing++;
+      return;
+    }
+
+    const isOpen = b.is_open === true;
+    const isClosed = b.is_open === false;
+
+    if (isOpen) open++;
+    else if (isClosed) closed++;
+    else unknown++;
+
+    const color = isOpen
+      ? "#2e7d32"
+      : "#808080";
+
+    const status = isOpen
+      ? "Reported open"
+      : isClosed
+        ? "Reported closed"
+        : "Unknown";
+
+    const marker = L.circleMarker(
+      [Number(b.lat), Number(b.lng)],
+      {
+        pane: "buildingsPane",
+        radius: 6,
+        color: "#333",
+        weight: 1,
+        fillColor: color,
+        fillOpacity: 0.9
+      }
+    ).addTo(buildingLayer);
+
+    const sourceUrl =
+      typeof b.source_url === "string" &&
+      b.source_url.startsWith("https://")
+        ? b.source_url
+        : "https://umd.edu/";
+
+    const updatedDate = new Date(b.updated_at);
+
+    const updated = Number.isNaN(updatedDate.getTime())
+      ? "Unknown"
+      : updatedDate.toLocaleString("en-US", {
+          timeZone: "America/New_York"
+        }) + " ET";
+
+    marker.bindTooltip(
+      escapeHTML(b.name),
+      {
+        direction: "top"
+      }
+    );
+
+    marker.bindPopup(`
+      <div style="min-width:210px;max-width:290px">
+
+        <strong>${escapeHTML(b.name)}</strong>
+
+        <hr>
+
+        <b>Building code:</b>
+        ${escapeHTML(b.code)}<br>
+
+        <b>Category:</b>
+        ${escapeHTML(b.category)}<br>
+
+        <b>Status:</b>
+        <span style="color:${color};font-weight:bold">
+          ${status}
+        </span><br>
+
+        <b>Hours:</b>
+        ${escapeHTML(b.hours || "Unknown")}<br>
+
+        <b>Reason:</b>
+        ${escapeHTML(b.status_reason)}<br>
+
+        <b>Campus closure:</b>
+        ${b.weather_closed === true
+          ? "Closure reported"
+          : "No closure detected"}<br>
+
+        <b>Updated:</b>
+        ${escapeHTML(updated)}
+
+        <br><br>
+
+        <small>
+          Hours and operating status may be estimated
+          or outdated. Verify using the official source.
+        </small>
+
+        <br><br>
+
+        <a href="${escapeHTML(sourceUrl)}"
+           target="_blank"
+           rel="noopener noreferrer">
+          Official source
+        </a>
+
+      </div>
+    `);
+
+    marker.on("click", function() {
+      map.flyTo(marker.getLatLng(), 18, {
+        animate: true,
+        duration: 1.2
+      });
+    });
+
+  });
+
+  buildingStatus.innerHTML =
+    "Total buildings: " + buildings.length +
+    "<br>Reported open: " + open +
+    "<br>Reported closed: " + closed +
+    "<br>Unknown status: " + unknown +
+    "<br>Missing coordinates: " + missing +
+    "<br>Last loaded: " +
+    escapeHTML(new Date().toLocaleTimeString());
+}
+
+// ========================================
+// LOAD DISTURBANCE DATA
+// ========================================
 
 async function loadDisturbances() {
   try {
@@ -331,10 +531,50 @@ async function loadDisturbances() {
   }
 }
 
-loadDisturbances();
+// ========================================
+// LOAD BUILDING DATA
+// ========================================
 
-// Refresh every 5 minutes
+async function loadBuildings() {
+  try {
+    const response = await fetch(
+      "./buildings.json?t=" + Date.now(),
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data)) {
+      throw new Error("Expected a JSON array");
+    }
+
+    buildings = data;
+    renderBuildings();
+
+  } catch (error) {
+    console.error(error);
+
+    buildingStatus.textContent =
+      "Could not load buildings.json: " +
+      error.message;
+  }
+}
+
+// ========================================
+// AUTOMATIC REFRESH
+// ========================================
+
+loadDisturbances();
+loadBuildings();
+
+// Refresh both datasets every 5 minutes
 setInterval(loadDisturbances, 300000);
+setInterval(loadBuildings, 300000);
+
 </script>
 
 </body>
