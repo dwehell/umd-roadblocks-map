@@ -176,7 +176,7 @@ def fetch_roads():
     )
 
     try:
-         response = requests.get(
+        response = requests.get(
             OVERPASS,
             params={"data": query},
             headers={"Accept": "application/json"},
