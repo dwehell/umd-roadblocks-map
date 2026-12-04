@@ -492,12 +492,9 @@ def ai_check(notice):
 You are analyzing campus disturbances at the
 University of Maryland, College Park.
 
-Use Google Search to cross-check the supplied
-notice against official sources, including:
-
-- UMD Facilities Management
-- UMD Department of Transportation Services
-- Official UMD announcements
+Analyze the supplied notice.
+Extract information using only the provided data.
+Do not invent missing information or claim external verification.
 
 Check:
 1. Closure location.
@@ -535,11 +532,7 @@ Original notice:
             ),
             contents=prompt,
             config=types.GenerateContentConfig(
-                tools=[
-                    types.Tool(
-                        google_search=types.GoogleSearch()
-                    )
-                ]
+                temperature=0.1
             )
         )
 
