@@ -92,7 +92,7 @@ hr {
 
   <div class="legend-item">
     <span class="dot" style="background:#e53935"></span>
-    Disturbance location
+    Disturbance location / candidate road segment
   </div>
 
   <div class="legend-item">
@@ -233,6 +233,7 @@ function isExpired(d) {
     return true;
   }
 
+  if (d.end_time) return Date.now() > Date.parse(d.end_time);
   if (!d.end_date) return false;
 
   const end = new Date(
@@ -268,24 +269,52 @@ function renderMarkers() {
       return;
     }
 
-    const marker = L.circleMarker(
-      [Number(d.lat), Number(d.lng)],
-      {
-        pane: "disturbancesPane",
-        radius: 9,
-        color: "#333",
-        weight: 1,
-        fillColor: "#e53935",
-        fillOpacity: 0.9
-      }
-    ).addTo(markerLayer);
+    const line = Array.isArray(d.road_line) &&
+      d.road_line.length >= 2 &&
+      d.road_line.every(p =>
+        Array.isArray(p) &&
+        hasCoordinates({lat:p[0],lng:p[1]})
+      );
+
+    const marker = line
+      ? L.polyline(d.road_line, {
+          pane: "disturbancesPane",
+          color: isExpired(d) ? "#808080" : "#e53935",
+          weight: 7,
+          dashArray: "8 5"
+        }).addTo(markerLayer)
+      : L.circleMarker(
+          [Number(d.lat), Number(d.lng)],
+          {
+            pane: "disturbancesPane",
+            radius: 9,
+            color: "#333",
+            weight: 1,
+            fillColor: isExpired(d) ? "#808080" : "#e53935",
+            fillOpacity: 0.9
+          }
+        ).addTo(markerLayer);
 
     const name = escapeHTML(d.name);
     const type = escapeHTML(d.type);
     const area = escapeHTML(d.area);
     const description = escapeHTML(d.description);
-    const start = escapeHTML(d.start_date || "Unknown");
-    const end = escapeHTML(d.end_date || "Unknown");
+
+    const start = escapeHTML(
+      d.start_time
+        ? new Date(d.start_time).toLocaleString("en-US", {
+            timeZone: "America/New_York"
+          }) + " ET"
+        : d.start_date || "Unknown"
+    );
+
+    const end = escapeHTML(
+      d.end_time
+        ? new Date(d.end_time).toLocaleString("en-US", {
+            timeZone: "America/New_York"
+          }) + " ET"
+        : d.end_date || "Unknown"
+    );
 
     const status = isExpired(d)
       ? "Completed / expired"
@@ -315,7 +344,16 @@ function renderMarkers() {
         <b>Status:</b> ${status}<br><br>
 
         <small>
-          Reference location, not an exact closure boundary.
+          ${line
+            ? "Candidate road segment — verify boundaries."
+            : "Reference location, not an exact closure boundary."
+          }<br>
+
+          ${d.ai_findings
+            ? "AI cross-check (unverified): " +
+              escapeHTML(d.ai_findings)
+            : ""
+          }
         </small>
 
         <br><br>
@@ -329,6 +367,14 @@ function renderMarkers() {
     `);
 
     marker.on("click", function() {
+      if (line) {
+        map.fitBounds(marker.getBounds(), {
+          padding: [30,30],
+          maxZoom: 18
+        });
+        return;
+      }
+
       map.flyTo(marker.getLatLng(), 18, {
         animate: true,
         duration: 1.2
