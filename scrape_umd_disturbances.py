@@ -675,61 +675,79 @@ Original notice:
 # ========================================
 # ROAD CLOSURE LINE GENERATION
 # ========================================
+def closure_line(ai, notice, roads, buildings):
 
-def closure_line(ai, notice, roads):
-
-    names = [
-        norm(ai.get(key))
-        for key in ("road", "from_road", "to_road")
-    ]
-
-    if len(set(names)) != 3:
-        return []
-
+    road = norm(ai.get("road"))
     normalized_notice = norm(notice)
 
-    if any(
-        not name
-        or name not in roads
-        or not re.search(
-            r"(?<!\w)" + re.escape(name) + r"(?!\w)",
-            normalized_notice
-        )
-        for name in names
-    ):
+    if not road or road not in roads:
         return []
 
-    road, from_road, to_road = names
+    if road not in normalized_notice:
+        return []
 
     graph = {}
 
     for segment in roads[road]:
-
         for x, y in zip(segment, segment[1:]):
-
             graph.setdefault(x, {})[y] = distance_m(x, y)
             graph.setdefault(y, {})[x] = distance_m(x, y)
 
     if not graph:
         return []
 
-    def endpoint(name):
+    def endpoint(value):
 
-        other = {
-            point
-            for segment in roads[name]
-            for point in segment
-        }
+        text = norm(value)
 
-        shared = set(graph) & other
+        if not text or text not in normalized_notice:
+            return None
 
-        if len(shared) == 1:
-            return next(iter(shared))
+        road_hits = find_road_mentions(text, roads)
+        building_hits = find_mentions(text, buildings)
 
-        return None
+        reference = None
 
-    start = endpoint(from_road)
-    end = endpoint(to_road)
+        # Road intersection
+        if len(road_hits) == 2:
+            a, b = sorted(road_hits)
+            reference = road_intersection(a, b, roads)
+
+        # Single intersecting road
+        elif len(road_hits) == 1:
+            other = next(iter(road_hits))
+
+            if other != road:
+                reference = road_intersection(
+                    road, other, roads
+                )
+
+        # Building or landmark
+        if reference is None and building_hits:
+            points = list({
+                tuple(coords)
+                for _, coords in building_hits
+            })
+
+            if len(points) == 1:
+                reference = points[0]
+
+        if reference is None:
+            return None
+
+        nearest = min(
+            graph,
+            key=lambda p: distance_m(p, reference)
+        )
+
+        # Reject distant matches
+        if distance_m(nearest, reference) > 75:
+            return None
+
+        return nearest
+
+    start = endpoint(ai.get("from_road"))
+    end = endpoint(ai.get("to_road"))
 
     if not start or not end or start == end:
         return []
@@ -750,9 +768,7 @@ def closure_line(ai, notice, roads):
             return path
 
         for neighbor, weight in graph[node].items():
-
             if neighbor not in visited:
-
                 heapq.heappush(
                     queue,
                     (
@@ -905,7 +921,8 @@ def scrape():
             line = closure_line(
                 ai,
                 " ".join(cells[:7]),
-                roads
+                roads,
+                buildings
             )
 
             if line:
