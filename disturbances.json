@@ -36,6 +36,24 @@
     "status": "active"
   },
   {
+    "id": "fa23ba9d9b8809df",
+    "name": "Terrapin Trail Garage Pedestrian Bridge Closure",
+    "area": "Pedestrian Bridge over Campus Creek between Terrapin Trail Garage and Parking Lot SS1",
+    "lat": 38.9937615,
+    "lng": -76.9441549116248,
+    "candidate_lat": 38.9937615,
+    "candidate_lng": -76.9441549116248,
+    "type": "Parking lot and pedestrian bridge closure",
+    "description": "To make structural repairs to pedestrian bridge",
+    "impact_type": "Planned",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-22",
+    "needs_review": true,
+    "coordinate_source": "approximate_building_area",
+    "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
+    "status": "upcoming"
+  },
+  {
     "id": "64bac5e590fa159e",
     "name": "Stadium Drive",
     "area": "South of the E.A. Fernandez IDEA Factory Building, between the Chemistry Lane and Engineering Drive Intersection to the Stanley Zupnik Hall loading dock.",
