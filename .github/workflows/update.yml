@@ -27,6 +27,8 @@ jobs:
         run: python scrape_umd_disturbances.py
 
       - name: Run buildings scraper
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scrape_umd_buildings.py
 
       - name: Save updated data
