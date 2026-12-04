@@ -10,7 +10,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM",
     "source_url": "https://dining.umd.edu/hours/dining-halls",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "FDA",
@@ -23,7 +23,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "AVW",
@@ -36,7 +36,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SSU",
@@ -49,7 +49,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "8:00 AM - 11:00 PM",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "ANS",
@@ -62,7 +62,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "ARC",
@@ -75,7 +75,7 @@
     "status_reason": "Closed (Outside operating hours)",
     "hours": "Closed",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "ASY",
@@ -88,7 +88,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "EDU",
@@ -101,7 +101,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "BPS",
@@ -114,7 +114,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "BRB",
@@ -127,7 +127,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "CCC",
@@ -140,7 +140,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "CHE",
@@ -153,7 +153,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "CHM",
@@ -166,7 +166,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "PAC",
@@ -179,7 +179,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "COL",
@@ -192,7 +192,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "CSI",
@@ -205,7 +205,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "CSS",
@@ -218,7 +218,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "ESJ",
@@ -231,7 +231,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "EAB",
@@ -244,7 +244,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "EGL",
@@ -257,7 +257,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "CRC",
@@ -270,7 +270,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "GEO",
@@ -283,7 +283,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "HJP",
@@ -296,7 +296,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "HAR",
@@ -309,7 +309,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "HZF",
@@ -322,7 +322,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "HBK",
@@ -335,7 +335,7 @@
     "status_reason": "Closed (Outside operating hours)",
     "hours": "Closed",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "ITV",
@@ -348,7 +348,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "JMP",
@@ -361,7 +361,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "KEB",
@@ -374,7 +374,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "MTH",
@@ -387,7 +387,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "MCK",
@@ -400,7 +400,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "11am \u2013 12am",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "MKM",
@@ -413,7 +413,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "MCB",
@@ -426,7 +426,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "MOR",
@@ -439,7 +439,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "NCC",
@@ -452,7 +452,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "PHY",
@@ -465,7 +465,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "PLS",
@@ -478,7 +478,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "ARM",
@@ -491,7 +491,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "6:00 AM - 11:00 PM (Mon-Fri)",
     "source_url": "https://recwell.umd.edu/facilities/todays-facility-hours",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "RIT",
@@ -504,7 +504,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SCUB 1",
@@ -517,7 +517,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SCUB 2",
@@ -530,7 +530,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SCUB 3",
@@ -543,7 +543,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SCUB 4",
@@ -556,7 +556,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SPH",
@@ -569,7 +569,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SHM",
@@ -582,7 +582,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SHR",
@@ -595,7 +595,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SKN",
@@ -608,7 +608,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SCH",
@@ -621,7 +621,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM",
     "source_url": "https://dining.umd.edu/hours/dining-halls",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SYM",
@@ -634,7 +634,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "TLF",
@@ -647,7 +647,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "TWS",
@@ -660,7 +660,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "TUR",
@@ -673,7 +673,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "ICC",
@@ -686,7 +686,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "SFSC",
@@ -699,7 +699,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "WTU",
@@ -712,7 +712,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "WDS",
@@ -725,7 +725,7 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM (Mon-Fri)",
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   },
   {
     "code": "YAH",
@@ -738,6 +738,6 @@
     "status_reason": "Open during regular/scheduled hours",
     "hours": "7:00 AM - 9:00 PM",
     "source_url": "https://dining.umd.edu/hours/dining-halls",
-    "updated_at": "2026-12-04T17:49:03.035114-05:00"
+    "updated_at": "2026-12-04T17:51:13.024695-05:00"
   }
 ]
