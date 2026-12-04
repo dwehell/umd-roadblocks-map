@@ -576,7 +576,8 @@ Original notice:
         return data
 
     except Exception as error:
-        print("Gemini error:", type(error).__name__)
+        print("Gemini error:", getattr(error, "code", "Unknown"))
+        print("Gemini message:", getattr(error, "message", str(error)))
         return {}
 
 
