@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent
 
 SOURCE = "https://facilities.umd.edu/info-resources/service-impacts"
 BUILDINGS = "https://api.umd.io/v1/map/buildings"
-OVERPASS = "https://overpass.kumi.systems/api/interpreter"
+OVERPASS = "https://overpass-api.de/api/interpreter"
 
 OUTPUT = ROOT / "disturbances.json"
 
@@ -531,7 +531,7 @@ Original notice:
         result = client.models.generate_content(
             model=os.getenv(
                 "GEMINI_MODEL",
-                "gemini-2.5-flash"
+                "gemini-3.5-flash-lite"
             ),
             contents=prompt,
             config=types.GenerateContentConfig(
