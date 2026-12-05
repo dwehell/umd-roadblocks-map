@@ -101,7 +101,8 @@ FACILITIES = [
          source="dining", source_names=["251 North"], building_names=["251 north dining hall"],
          synthetic=("251", 38.9937, -76.9493)),
     dict(key="stamp", label="Stamp Student Union", category="Campus Hub", source="stamp", source_names=[], building_names=["adele h stamp student union buildings", "stamp student union"]),
-    dict(key="chapel", label="Memorial Chapel", category="Chapel", source="chapel", source_names=[], building_names=["memorial chapel"]),
+    dict(key="chapel", label="Memorial Chapel", category="Chapel", source="chapel", source_names=[], building_names=["memorial chapel"], synthetic=("MEM", 38.98416, -76.94091)),
+    dict(key="health", label="University Health Center", category="Health Center", source="health", source_names=[], building_names=["university health center", "health center"], synthetic=("UHC", 38.9872158, -76.9447460619769)),
     # Recreation (recwell.umd.edu "today" page)
     dict(key="eppley", label="Eppley Recreation Center", category="Recreation", source="recwell",
          source_names=["Eppley Recreation Center"],
@@ -598,6 +599,8 @@ def prune_days(days, today):
  
 STAMP_URL = "https://stamp.umd.edu/visit/hours_operation"
 CHAPEL_URL = "https://stamp.umd.edu/visit/memorial_chapel"
+HEALTH_URL = "https://health.umd.edu/your-visit/hours-and-location"
+ARMORY_URL = "https://recwell.umd.edu/reckord-armory"
 POLICY_URL = "https://umpd.umd.edu/about-us/our-units/building-security-systems"
 ACADEMIC_CODES = set("AVW ANS EDU BPS BRB CHE CHM CSI CSS ESJ EAB EGL GEO HJP JMP KEB MCB MOR PHY PLS SPH SHM SHR SKN SYM TLF TWS WDS".split())
 
@@ -618,7 +621,7 @@ def public_hours(now, results):
     if resp is not None:
         text = BeautifulSoup(resp.text, "html.parser").get_text(" ", strip=True).lower()
         if "fall semester 2026" in text and "december 20" in text and "1:30 a.m." in text:
-            exceptions = {"2026-09-07":"8am to midnight", "2026-10-10":"8am to 10pm", "2026-10-11":"11am to 10pm", "2026-10-12":"Closed", "2026-10-13":"7am to 6pm", "2026-11-24":"7am to 10pm", "2026-11-25":"Closed", "2026-11-26":"Closed", "2026-11-27":"Closed", "2026-11-28":"noon to 8pm", "2026-11-29":"11am to midnight", "2026-12-21":"7am to 10pm", "2026-12-22":"7am to 6pm", "2026-12-23":"7am to 6pm"}
+            exceptions = {"2026-09-07":"8am to midnight", "2026-10-10":"8am to 10pm", "2026-10-11":"11am to 10pm", "2026-10-12":"Closed", "2026-10-13":"7am to 6pm", "2026-11-24":"7am to 10pm", "2026-11-25":"Closed", "2026-11-26":"Closed", "2026-11-27":"Closed", "2026-11-28":"noon to 8pm", "2026-11-29":"11am to midnight", "2026-12-21":"7am to 10pm", "2026-12-22":"7am to 6pm", "2026-12-23":"7am to 6pm", **{(datetime(2026,12,25).date()+timedelta(days=i)).isoformat():"Closed" for i in range(10)}}
             days = {}
             for i in range(-1, 22):
                 d = today + timedelta(days=i)
@@ -631,19 +634,39 @@ def public_hours(now, results):
                     days[k] = classify_hours_text(h, d)
             if days:
                 res.update(days=days, fetched_at=now.isoformat(), reason=None, detail="Published fall 2026 schedule and listed exceptions")
-    res = results["chapel"]
-    resp = http_get(CHAPEL_URL, label="Chapel hours")
-    res.update(source_url=CHAPEL_URL, reason="source_unavailable" if resp is None else "parse_failed")
-    if resp is not None:
+    # Regular public hours are estimates: events and special closures can vary.
+    sources = [
+        ("chapel", CHAPEL_URL, "monday through friday", "9 a.m. to 5 p.m.", ["9am to 5pm"]*5 + ["By reservation"]*2),
+        ("health", HEALTH_URL, "fall/spring", "8:00am - 5:00pm", ["8am to 5pm"]*5 + ["Closed"]*2),
+        ("armory", ARMORY_URL, "reckord armory gym", "3pm to midnight", ["3pm to midnight"]*4 + ["3pm to 10pm", "Closed", "Closed"]),
+    ]
+    for key, url, check1, check2, weekly in sources:
+        res = results[key]
+        if res["days"]:
+            continue
+        resp = http_get(url, label=f"{key} public hours")
+        res.update(source_url=url, reason="source_unavailable" if resp is None else "parse_failed")
+        if resp is None:
+            continue
         text = BeautifulSoup(resp.text, "html.parser").get_text(" ", strip=True).lower()
-        if "monday through friday" in text and "9 a.m. to 5 p.m." in text:
-            days = {}
-            for i in range(-1, 22):
-                d = today + timedelta(days=i)
-                if d.weekday() < 5 and "2026-08-27" <= d.isoformat() <= "2026-12-20" and d.isoformat() not in {"2026-11-25", "2026-11-26", "2026-11-27"}:
-                    days[d.isoformat()] = weekly_entry("9am to 5pm", d)
-            if days:
-                res.update(days=days, fetched_at=now.isoformat(), reason=None, detail="Regular public hours; events and exceptions may vary")
+        if check1 not in text or check2 not in text.replace("–", "-").replace("—", "-"):
+            continue
+        days = {}
+        for i in range(-1, KEEP_DAYS_AHEAD + 1):
+            d = today + timedelta(days=i)
+            k = d.isoformat()
+            if not "2026-08-27" <= k <= "2026-12-20":
+                continue
+            if k in {"2026-09-07", "2026-10-10", "2026-10-11", "2026-10-12", "2026-10-13", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29"}:
+                continue
+            h = weekly[d.weekday()]
+            if h == "By reservation":
+                continue
+            days[k] = weekly_entry(h, d)
+        if days:
+            res.update(days=days, fetched_at=now.isoformat(), reason=None,
+                       detail="Regular published hours; special events and access restrictions may vary")
+            log.info("[PUBLIC] %s: %d schedule days", key, len(days))
 
 
 def collect_schedules(now, gem, report):
@@ -730,6 +753,7 @@ def collect_schedules(now, gem, report):
         else:
             res["reason"] = "not_in_source" if successful else "source_unavailable"
     report["recwell"] = f"{count}/{len(rec)} facilities"
+    public_hours(now, results)
     return results
  
  
@@ -857,7 +881,7 @@ def build_buildings():
         else:
             hours_display = "Hours unavailable"
  
-        estimated = bool(days) and (source_url == POLICY_URL or source_url == CHAPEL_URL)
+        estimated = bool(days) and (source_url in (POLICY_URL, CHAPEL_URL, HEALTH_URL, ARMORY_URL))
         if estimated:
             is_open = None
             reason_text = "General published hours; individual access unconfirmed"
