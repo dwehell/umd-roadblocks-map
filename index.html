@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UMD Campus Live</title>
+<title>TerpMap</title>
 
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
@@ -374,6 +374,10 @@ header .brand,header button{pointer-events:auto}.logo{display:none}h1{font-size:
 @media(max-width:650px){header{padding:12px;height:65px}#panel{top:66px;left:10px;width:min(290px,calc(100vw - 65px));max-height:calc(100dvh - 145px)}.legend{left:10px;bottom:20px}#reportButton,#reportPanel{right:10px;bottom:20px;top:auto}.leaflet-top.leaflet-right{top:65px}.leaflet-top.leaflet-left{top:125px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
+/* Keep legend above report controls and clear of sidebar. */
+.legend{left:auto;right:24px;bottom:80px;max-height:calc(100dvh - 300px);overflow:auto}
+#reportPanel:not([hidden]) ~ .legend{visibility:hidden}
+@media(max-width:650px){.legend{left:auto;right:10px;bottom:76px;max-height:calc(100dvh - 270px)} }
 </style>
 </head>
 
@@ -383,7 +387,7 @@ header .brand,header button{pointer-events:auto}.logo{display:none}h1{font-size:
   <div class="brand">
     <div class="logo">M</div>
     <div>
-      <h1>UMD Campus Live</h1>
+      <h1>TerpMap</h1>
       <div class="subtitle">University of Maryland · College Park</div>
     </div>
   </div>
@@ -516,7 +520,19 @@ header .brand,header button{pointer-events:auto}.logo{display:none}h1{font-size:
 <script>
 const TZ = "America/New_York";
 
-const map = L.map("map", {zoomControl:true}).setView([38.9875, -76.9420], 15);
+const campusBounds = L.latLngBounds([38.968, -76.970], [39.008, -76.915]);
+const map = L.map("map", {
+  zoomControl: true,
+  minZoom: 15,
+  maxZoom: 19,
+  maxBounds: campusBounds,
+  maxBoundsViscosity: 1.0
+}).setView([38.9875, -76.9420], 15);
+function constrainCampusZoom() {
+  map.setMinZoom(Math.max(15, map.getBoundsZoom(campusBounds, true)));
+}
+constrainCampusZoom();
+map.on("resize", constrainCampusZoom);
 
 L.tileLayer(
   "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
