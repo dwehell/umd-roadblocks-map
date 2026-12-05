@@ -86,7 +86,7 @@ FACILITIES = [
     dict(key="art", label="Art Library", category="Library", source="libcal",
          source_names=["Art Library"], building_names=["art sociology building"]),
     dict(key="stem", label="STEM Library", category="Library", source="libcal",
-         source_names=["STEM Library"], building_names=["physical sciences complex"]),
+         source_names=["STEM Library"], building_names=["william e kirwan hall", "mathematics building"]),
     dict(key="mspal", label="Michelle Smith Performing Arts Library", category="Library",
          source="libcal", source_names=["Michelle Smith Performing Arts Library"],
          building_names=["clarice smith performing arts center"]),
@@ -100,6 +100,8 @@ FACILITIES = [
     dict(key="251_north", label="251 North Dining Hall", category="Dining Hall",
          source="dining", source_names=["251 North"], building_names=["251 north dining hall"],
          synthetic=("251", 38.9937, -76.9493)),
+    dict(key="stamp", label="Stamp Student Union", category="Campus Hub", source="stamp", source_names=[], building_names=["adele h stamp student union buildings", "stamp student union"]),
+    dict(key="chapel", label="Memorial Chapel", category="Chapel", source="chapel", source_names=[], building_names=["memorial chapel"]),
     # Recreation (recwell.umd.edu "today" page)
     dict(key="eppley", label="Eppley Recreation Center", category="Recreation", source="recwell",
          source_names=["Eppley Recreation Center"],
@@ -594,6 +596,56 @@ def prune_days(days, today):
     return {d: e for d, e in sorted(days.items()) if lo <= d <= hi}
  
  
+STAMP_URL = "https://stamp.umd.edu/visit/hours_operation"
+CHAPEL_URL = "https://stamp.umd.edu/visit/memorial_chapel"
+POLICY_URL = "https://umpd.umd.edu/about-us/our-units/building-security-systems"
+ACADEMIC_CODES = set("AVW ANS EDU BPS BRB CHE CHM CSI CSS ESJ EAB EGL GEO HJP JMP KEB MCB MOR PHY PLS SPH SHM SHR SKN SYM TLF TWS WDS".split())
+
+
+def weekly_entry(text, day):
+    if "reservation" in text.lower():
+        return classify_hours_text("By reservation", day, "projected")
+    return classify_hours_text(text, day, "projected")
+
+
+def public_hours(now, results):
+    # Published fall 2026 schedule, bounded to its stated dates.
+    # Fail closed to unknown if the source changes or cannot be retrieved.
+    today = now.date()
+    resp = http_get(STAMP_URL, label="Stamp hours")
+    res = results["stamp"]
+    res.update(source_url=STAMP_URL, reason="source_unavailable" if resp is None else "parse_failed")
+    if resp is not None:
+        text = BeautifulSoup(resp.text, "html.parser").get_text(" ", strip=True).lower()
+        if "fall semester 2026" in text and "december 20" in text and "1:30 a.m." in text:
+            exceptions = {"2026-09-07":"8am to midnight", "2026-10-10":"8am to 10pm", "2026-10-11":"11am to 10pm", "2026-10-12":"Closed", "2026-10-13":"7am to 6pm", "2026-11-24":"7am to 10pm", "2026-11-25":"Closed", "2026-11-26":"Closed", "2026-11-27":"Closed", "2026-11-28":"noon to 8pm", "2026-11-29":"11am to midnight", "2026-12-21":"7am to 10pm", "2026-12-22":"7am to 6pm", "2026-12-23":"7am to 6pm"}
+            days = {}
+            for i in range(-1, 22):
+                d = today + timedelta(days=i)
+                k = d.isoformat()
+                h = exceptions.get(k)
+                if h is None and "2026-08-27" <= k <= "2026-12-20":
+                    h = ["7am to midnight"]*4 + ["7am to 1:30am", "8am to 1:30am", "11am to midnight"]
+                    h = h[d.weekday()]
+                if h is not None:
+                    days[k] = classify_hours_text(h, d)
+            if days:
+                res.update(days=days, fetched_at=now.isoformat(), reason=None, detail="Published fall 2026 schedule and listed exceptions")
+    res = results["chapel"]
+    resp = http_get(CHAPEL_URL, label="Chapel hours")
+    res.update(source_url=CHAPEL_URL, reason="source_unavailable" if resp is None else "parse_failed")
+    if resp is not None:
+        text = BeautifulSoup(resp.text, "html.parser").get_text(" ", strip=True).lower()
+        if "monday through friday" in text and "9 a.m. to 5 p.m." in text:
+            days = {}
+            for i in range(-1, 22):
+                d = today + timedelta(days=i)
+                if d.weekday() < 5 and "2026-08-27" <= d.isoformat() <= "2026-12-20" and d.isoformat() not in {"2026-11-25", "2026-11-26", "2026-11-27"}:
+                    days[d.isoformat()] = weekly_entry("9am to 5pm", d)
+            if days:
+                res.update(days=days, fetched_at=now.isoformat(), reason=None, detail="Regular public hours; events and exceptions may vary")
+
+
 def collect_schedules(now, gem, report):
     """Fetch + parse every official source. Returns {facility key: result dict}."""
     today = now.date()
@@ -700,6 +752,9 @@ def build_buildings():
                for b in previous if valid_coords(b.get("lat"), b.get("lng"))}
  
     schedules = collect_schedules(now, gem, report)
+    policy = http_get(POLICY_URL, label="Academic access policy")
+    policy_text = BeautifulSoup(policy.text, "html.parser").get_text(" ", strip=True).lower() if policy is not None else ""
+    policy_ok = all(x in policy_text for x in ("7:00am", "9:00pm", "monday through friday", "academic year"))
  
     # Attach facilities to map buildings
     facility_by_code = {}
@@ -768,6 +823,16 @@ def build_buildings():
                         log.warning("[KEEP] %s: fresh fetch failed (%s); keeping schedule from %s",
                                     facility["label"], res["reason"], old_fetched)
  
+        if not facility and category == "Academic Building" and code in ACADEMIC_CODES and policy_ok:
+            for i in range(-1, 22):
+                d = today + timedelta(days=i)
+                k = d.isoformat()
+                if "2026-08-27" <= k <= "2026-12-20" and d.weekday() < 5 and k not in {"2026-09-07", "2026-10-12", "2026-11-25", "2026-11-26", "2026-11-27"}:
+                    days[k] = weekly_entry("7am to 9pm", d)
+            if days:
+                fetched_at = now.isoformat()
+                source_url = POLICY_URL
+                evidence = "General campus access policy; not individual building hours"
         days = prune_days(days, today)
         fetched_dt = datetime.fromisoformat(fetched_at) if fetched_at else None
         if days:
@@ -792,6 +857,10 @@ def build_buildings():
         else:
             hours_display = "Hours unavailable"
  
+        estimated = bool(days) and (source_url == POLICY_URL or source_url == CHAPEL_URL)
+        if estimated:
+            is_open = None
+            reason_text = "General published hours; individual access unconfirmed"
         status = "open" if is_open is True else "closed" if is_open is False else "unknown"
         stats[status] += 1
         output.append({
@@ -806,9 +875,10 @@ def build_buildings():
             "status_reason": reason_text,
             "hours": hours_display,
             "hours_evidence": evidence,
-            "hours_status": "official_schedule" if days else "unknown",
+            "hours_status": "estimated" if estimated else "official_schedule" if days else "unknown",
             "hours_unknown_reason": None if is_open is not None else (reason or "no_official_source"),
-            "schedule": [days[d] for d in sorted(days)],
+            "schedule": [] if estimated else [days[d] for d in sorted(days)],
+            "estimated_schedule": [days[d] for d in sorted(days)] if estimated else [],
             "schedule_fetched_at": fetched_at,
             "source_url": source_url,
             "updated_at": now.isoformat(),
