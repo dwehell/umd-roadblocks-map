@@ -289,9 +289,10 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "FDA",
@@ -308,9 +309,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "AVW",
@@ -321,34 +323,193 @@
     "lng": -76.9363418604721,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SSU",
     "name": "Adele H. Stamp Student Union Buildings",
     "category": "Campus Hub",
-    "facility": null,
+    "facility": "Stamp Student Union",
     "lat": 38.98816455,
     "lng": -76.9447218233957,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
+    "status_reason": "The official schedule has no hours for today",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
-    "hours_unknown_reason": "no_official_source",
+    "hours_unknown_reason": "no_data_today",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "ANS",
@@ -359,15 +520,173 @@
     "lng": -76.9394592785606,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "ARC",
@@ -619,9 +938,10 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "ASY",
@@ -888,9 +1208,10 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "EDU",
@@ -901,15 +1222,173 @@
     "lng": -76.9474215,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "BPS",
@@ -920,15 +1399,173 @@
     "lng": -76.9425929312518,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "BRB",
@@ -939,15 +1576,173 @@
     "lng": -76.9428094130756,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "CCC",
@@ -964,9 +1759,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "CHE",
@@ -977,15 +1773,173 @@
     "lng": -76.9395374654513,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "CHM",
@@ -996,15 +1950,173 @@
     "lng": -76.940171718657,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "PAC",
@@ -1286,9 +2398,10 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "COL",
@@ -1305,9 +2418,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "CSI",
@@ -1318,15 +2432,173 @@
     "lng": -76.9361946,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "CSS",
@@ -1337,15 +2609,173 @@
     "lng": -76.9425669540912,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "ESJ",
@@ -1356,15 +2786,173 @@
     "lng": -76.941914,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "EAB",
@@ -1375,15 +2963,173 @@
     "lng": -76.9370872500394,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "EGL",
@@ -1394,15 +3140,173 @@
     "lng": -76.9379467111811,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "CRC",
@@ -1709,9 +3613,10 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1321604209",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "GEO",
@@ -1722,15 +3627,173 @@
     "lng": -76.9409099576973,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "HJP",
@@ -1741,15 +3804,173 @@
     "lng": -76.9432766035148,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "HAR",
@@ -1766,9 +3987,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "HZF",
@@ -1785,9 +4007,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "HBK",
@@ -2074,9 +4297,10 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "ITV",
@@ -2093,9 +4317,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "JMP",
@@ -2106,15 +4331,173 @@
     "lng": -76.940295409728,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "KEB",
@@ -2125,34 +4508,443 @@
     "lng": -76.938025589911,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "MTH",
     "name": "Mathematics Building",
-    "category": "Academic Building",
-    "facility": null,
+    "category": "Library",
+    "facility": "STEM Library",
     "lat": 38.98862265,
     "lng": -76.9390688130666,
-    "is_open": null,
+    "is_open": false,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
-    "hours_unknown_reason": "no_official_source",
-    "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "status_reason": "Outside published hours",
+    "hours": "8am – 5pm",
+    "hours_evidence": "STEM Library: parsed from https://umd.libcal.com/hours",
+    "hours_status": "official_schedule",
+    "hours_unknown_reason": null,
+    "schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-03T08:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "8am – 5pm",
+        "intervals": [
+          [
+            "2026-12-04T08:00:00-05:00",
+            "2026-12-04T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-07T08:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-08T08:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-09T08:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-10T08:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "8am – 5pm",
+        "intervals": [
+          [
+            "2026-12-11T08:00:00-05:00",
+            "2026-12-11T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-13",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-14T08:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-15T08:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-16T08:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-17T08:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "8am – 5pm",
+        "intervals": [
+          [
+            "2026-12-18T08:00:00-05:00",
+            "2026-12-18T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-21T08:00:00-05:00",
+            "2026-12-21T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "closed",
+        "label": "Closed ; Intersession",
+        "intervals": [],
+        "note": "Intersession",
+        "projected": false
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "closed",
+        "label": "Closed ; Intersession",
+        "intervals": [],
+        "note": "Intersession",
+        "projected": false
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      }
+    ],
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umd.libcal.com/hours",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "MCK",
@@ -2459,9 +5251,10 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "MKM",
@@ -2478,9 +5271,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "MCB",
@@ -2491,15 +5285,173 @@
     "lng": -76.9434034376443,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "MOR",
@@ -2510,15 +5462,173 @@
     "lng": -76.944173786884,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "NCC",
@@ -2535,9 +5645,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "PHY",
@@ -2548,15 +5659,173 @@
     "lng": -76.94007719774,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "PLS",
@@ -2567,15 +5836,173 @@
     "lng": -76.9413596237531,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "ARM",
@@ -2592,9 +6019,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "not_in_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://recwell.umd.edu/facilities/todays-facility-hours",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "RIT",
@@ -2871,9 +6299,10 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1348172338",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SCUB 1",
@@ -2890,9 +6319,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SCUB 2",
@@ -2909,9 +6339,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SCUB 3",
@@ -2928,9 +6359,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SCUB 4",
@@ -2947,9 +6379,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SPH",
@@ -2960,15 +6393,173 @@
     "lng": -76.9431633838994,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SHM",
@@ -2979,15 +6570,173 @@
     "lng": -76.942745495777,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SHR",
@@ -2998,15 +6747,173 @@
     "lng": -76.94191685,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SKN",
@@ -3017,15 +6924,173 @@
     "lng": -76.9418413304917,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SDH",
@@ -3322,9 +7387,10 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SYM",
@@ -3335,15 +7401,173 @@
     "lng": -76.9406455474374,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "TLF",
@@ -3354,15 +7578,173 @@
     "lng": -76.9430948392412,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "TWS",
@@ -3373,15 +7755,173 @@
     "lng": -76.9483238494655,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "TUR",
@@ -3398,9 +7938,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "ICC",
@@ -3417,9 +7958,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "SFSC",
@@ -3436,9 +7978,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "WTU",
@@ -3455,9 +7998,10 @@
     "hours_status": "unknown",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
+    "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "WDS",
@@ -3468,15 +8012,173 @@
     "lng": -76.9418451233709,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "UMD does not publish hours for this building",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "General published hours; individual access unconfirmed",
+    "hours": "7am to 9pm (weekly pattern)",
+    "hours_evidence": "General campus access policy; not individual building hours",
+    "hours_status": "estimated",
     "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "estimated_schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am to 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": true
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
+    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   },
   {
     "code": "YAH",
@@ -3773,8 +8475,9 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": "2026-12-04T19:40:25.750035-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-04T19:27:11.115790-05:00"
+    "updated_at": "2026-12-04T19:40:25.750035-05:00"
   }
 ]
