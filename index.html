@@ -12,8 +12,8 @@
 
 :root {
   --red: #e21833;
-  --green: #16a34a;
-  --gray: #94a3b8;
+  --green: #16b34a;
+  --gray: #8e8e93;
   --dark: #172033;
   --border: #e2e8f0;
 }
@@ -204,7 +204,7 @@ select {
 }
 
 .item:hover {
-  border-color: #94a3b8;
+  border-color: #8e8e93;
   background: #f8fafc;
 }
 
@@ -328,10 +328,13 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;backgrou
 header{height:64px;background:var(--surface);padding:0 20px}.workspace{height:calc(100dvh - 64px)}
 #map{position:absolute;inset:0;width:100%}#panel{position:absolute;left:14px;top:14px;bottom:24px;width:350px;border:1px solid var(--border);border-radius:24px;background:var(--surface);backdrop-filter:blur(22px);box-shadow:0 12px 40px #0002;padding:18px;scrollbar-width:thin}
 .search{background:var(--muted);border:0;border-radius:13px;padding:13px}.tabs{display:flex;background:var(--muted);padding:4px;border-radius:12px;margin:14px 0;gap:3px}.tabs button{flex:1;border:0;background:transparent;color:var(--secondary);padding:9px 4px;border-radius:9px;font-size:13px;font-weight:600}.tabs button[aria-pressed=true]{background:var(--surface);color:var(--dark);box-shadow:0 1px 5px #0002}
-.section-label{font-size:17px;text-transform:none;letter-spacing:-.4px;color:var(--dark);margin:20px 0 8px}.stats{display:flex;flex-wrap:wrap;gap:6px}.stat{border:0;background:var(--muted);padding:7px 9px;flex:1 0 28%;border-radius:10px}.stat strong{font-size:19px}.stat span{font-size:10px}.item{border:0;border-bottom:1px solid var(--border);border-radius:0;margin:0;padding:14px 4px;background:transparent;display:flex;gap:12px;align-items:center}.item:hover{background:var(--muted);border-color:var(--border);border-radius:12px}.item-body{flex:1;min-width:0}.item-title{font-size:14px}.item-sub{margin-top:3px;color:var(--secondary)}.item-icon,.map-symbol{display:grid;place-items:center;color:white;background:var(--marker);border-radius:12px;flex:none}.item-icon{width:38px;height:38px}.map-symbol{width:30px;height:30px;border:2px solid white;box-shadow:0 2px 8px #0004;transition:transform .18s}.map-symbol:hover{transform:scale(1.18)}.map-icon{background:none;border:0}.item-icon svg,.map-symbol svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.chevron{color:var(--secondary);font-size:21px}.filter{background:var(--muted);border:0}.filter.active{background:var(--dark);color:var(--surface)}.legend{background:var(--surface);backdrop-filter:blur(16px);border-radius:16px}.legend summary{cursor:pointer;font-weight:650}.leaflet-top.leaflet-left{left:auto;right:12px;top:65px}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--dark)}.leaflet-popup-content-wrapper{border-radius:20px}.small,.subtitle,.live{color:var(--secondary)}select,.header-button{background:var(--surface);color:var(--dark)}.notice{border-left:0}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #007aff;outline-offset:2px}
-@media(prefers-color-scheme:dark){:root{--surface:#242426ed;--muted:#353537;--dark:#f5f5f7;--border:#48484a;--secondary:#b0b0b5}header{border-color:var(--border)}.search{color:var(--dark)}.stat span{color:var(--secondary)}.leaflet-tile-pane{filter:brightness(.8) saturate(.75)}}
+.section-label{font-size:17px;text-transform:none;letter-spacing:-.4px;color:var(--dark);margin:20px 0 8px}.stats{display:flex;flex-wrap:wrap;gap:6px}.stat{border:0;background:var(--muted);padding:7px 9px;flex:1 0 28%;border-radius:10px}.stat strong{font-size:19px}.stat span{font-size:10px}.item{border:0;border-bottom:1px solid var(--border);border-radius:0;margin:0;padding:14px 4px;background:transparent;display:flex;gap:12px;align-items:center}.item:hover{background:var(--muted);border-color:var(--border);border-radius:12px}.item-body{flex:1;min-width:0}.item-title{font-size:14px}.item-sub{margin-top:3px;color:var(--secondary)}.item-icon,.map-symbol{display:grid;place-items:center;color:white;background-color:#64748b;border-radius:12px;flex:none}.item-icon{width:38px;height:38px}.map-symbol{width:26px;height:26px;border:2px solid white;box-shadow:0 2px 8px #0004;transition:transform .18s}.map-symbol:hover{transform:scale(1.18)}.map-icon{background:none;border:0}.item-icon svg,.map-symbol svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.chevron{color:var(--secondary);font-size:21px}.filter{background:var(--muted);border:0}.filter.active{background:var(--dark);color:var(--surface)}.legend{background:var(--surface);backdrop-filter:blur(16px);border-radius:16px}.legend summary{cursor:pointer;font-weight:650}.leaflet-top.leaflet-left{left:auto;right:12px;top:65px}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--dark)}.leaflet-popup-content-wrapper{border-radius:20px}.small,.subtitle,.live{color:var(--secondary)}select,.header-button{background:var(--surface);color:var(--dark)}.notice{border-left:0}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #007aff;outline-offset:2px}
+@media(prefers-color-scheme:dark){:root{--surface:#242426ed;--muted:#353537;--dark:#f5f5f7;--border:#48484a;--secondary:#b0b0b5}header{border-color:var(--border)}.search{color:var(--dark)}.stat span{color:var(--secondary)}.leaflet-tile-pane{filter:none}}
 @media(max-width:650px){#panel{left:10px;top:10px;bottom:22px;width:min(350px,calc(100vw - 70px));padding:14px}.legend{right:10px;bottom:24px}.leaflet-top.leaflet-left{right:8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.leaflet-tile-pane{filter:saturate(1.18) brightness(1.06)!important}.map-symbol svg,.item-icon svg{stroke:#fff!important;opacity:1!important}.map-symbol{box-shadow:0 2px 5px #0005}.map-icon{opacity:1!important}
+.map-dot{display:block;border:1.5px solid white;border-radius:50%;box-shadow:0 1px 3px #0005;box-sizing:border-box}.map-symbol{width:24px;height:24px}.map-symbol svg{width:16px;height:16px}
+.map-symbol,.item-icon{position:relative;overflow:visible}.status-indicator{position:absolute;right:-4px;bottom:-4px;width:11px;height:11px;border:2px solid #fff;border-radius:50%;box-shadow:0 1px 3px #0005;box-sizing:border-box}.item-icon .status-indicator{width:13px;height:13px;right:-3px;bottom:-3px}
 </style>
 </head>
 
@@ -375,8 +378,8 @@ header{height:64px;background:var(--surface);padding:0 20px}.workspace{height:ca
         <span>Confirmed closed</span>
       </div>
 
-      <div class="stat"><strong style="color:#3b82f6" id="estimatedOpenCount">—</strong><span>Estimated open</span></div>
-      <div class="stat"><strong style="color:#ea580c" id="estimatedClosedCount">—</strong><span>Estimated closed</span></div>
+      <div class="stat"><strong style="color:#007aff" id="estimatedOpenCount">—</strong><span>Estimated open</span></div>
+      <div class="stat"><strong style="color:#f57c00" id="estimatedClosedCount">—</strong><span>Estimated closed</span></div>
       <div class="stat">
         <strong class="gray" id="unknownCount">—</strong>
         <span>Unknown</span>
@@ -439,12 +442,12 @@ header{height:64px;background:var(--surface);padding:0 20px}.workspace{height:ca
 
   <details class="legend"><summary>Map legend</summary>
     
-    <span class="dot" style="background:#16a34a"></span>Confirmed open<br>
-    <span class="dot" style="background:#dc2626"></span>Confirmed closed<br>
-    <span class="dot" style="background:#3b82f6"></span>Estimated open<br>
-    <span class="dot" style="background:#ea580c"></span>Estimated closed<br>
-    <span class="dot" style="background:#94a3b8"></span>Unknown hours<br>
-    <span class="dot" style="background:#dc2626"></span>Disturbance<br>
+    <span class="dot" style="background:#16b34a"></span>Confirmed open<br>
+    <span class="dot" style="background:#f02b38"></span>Confirmed closed<br>
+    <span class="dot" style="background:#007aff"></span>Estimated open<br>
+    <span class="dot" style="background:#f57c00"></span>Estimated closed<br>
+    <span class="dot" style="background:#8e8e93"></span>Unknown hours<br>
+    <span class="dot" style="background:#f02b38"></span>Disturbance<br>
     <span class="dot" style="background:#64748b"></span>Expired notice
   </details>
 
@@ -501,15 +504,31 @@ const glyphs = {
  alert:'<path d="M12 3 2 21h20zM12 9v5M12 17v.5"/>'
 };
 function categoryGlyph(category){return ({Library:'library','Dining Hall':'dining',Recreation:'recreation','Academic Building':'academic','Health Center':'health',Chapel:'chapel'})[category]||'building';}
-function symbol(glyph,color,cls){return `<span class="${cls}" style="--marker:${color}"><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[glyph]}</svg></span>`;}
-function iconMarker(latlng,glyph,color,pane){return L.marker(latlng,{pane,icon:L.divIcon({className:'map-icon',html:symbol(glyph,color,'map-symbol'),iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-16]})});}
+function symbol(glyph,color,cls){return `<span class="${cls}" style="background-color:${glyph === 'alert' ? color : '#475569'} !important;color:#fff !important"><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[glyph]}</svg><span class="status-indicator" style="background-color:${color} !important" aria-hidden="true"></span></span>`;}
+function adaptiveIcon(glyph,color){
+  const detailed = map.getZoom() >= 17;
+  const size = detailed ? 24 : (glyph === 'alert' ? 12 : 8);
+  const html = detailed ? symbol(glyph,color,'map-symbol') : `<span class="map-dot" style="background-color:${color} !important;width:${size}px;height:${size}px"></span>`;
+  return L.divIcon({className:'map-icon',html,iconSize:[size,size],iconAnchor:[size/2,size/2],popupAnchor:[0,-size/2]});
+}
+function iconMarker(latlng,glyph,color,pane){
+  const marker = L.marker(latlng,{pane,icon:adaptiveIcon(glyph,color)});
+  marker.adaptiveStyle = {glyph,color};
+  marker.on('add',()=>marker.setIcon(adaptiveIcon(glyph,color)));
+  return marker;
+}
+map.on('zoomend',()=>{
+  for(const layer of [buildingLayer,disturbanceLayer]) layer.eachLayer(marker=>{
+    if(marker.adaptiveStyle){const {glyph,color}=marker.adaptiveStyle;marker.setIcon(adaptiveIcon(glyph,color));}
+  });
+});
 function decorateCard(card,glyph,color){const content=card.innerHTML;card.innerHTML=symbol(glyph,color,'item-icon')+`<div class="item-body">${content}</div><span class="chevron" aria-hidden="true">›</span>`;}
 const colors = {
-  open: "#16a34a",
-  closed: "#dc2626",
-  estimated_open: "#3b82f6",
-  estimated_closed: "#ea580c",
-  unknown: "#94a3b8"
+  open: "#16b34a",
+  closed: "#f02b38",
+  estimated_open: "#007aff",
+  estimated_closed: "#f57c00",
+  unknown: "#8e8e93"
 };
 
 function escapeHTML(value) {
@@ -839,7 +858,7 @@ function renderDisturbances() {
       continue;
     }
 
-    const color = expired ? "#64748b" : "#dc2626";
+    const color = expired ? "#64748b" : "#f02b38";
     const status = noticeStatus(d);
 
     const line = Array.isArray(d.road_line) &&
