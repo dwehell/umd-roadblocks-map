@@ -3,7 +3,7 @@ UMD building status scraper  (rewritten)
  
 Official sources, in the order they are trusted
   1. Libraries    https://umd.libcal.com/hours                      dated weekly tables, many weeks ahead
-  2. Dining halls https://app.umd.edu/visitor/dining/_/dining_hours  official UMD app page, weekly tables
+  2. Dining halls https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338  official UMD app page, weekly tables
   3. RecWell      https://recwell.umd.edu/facilities/todays-facility-hours   "today" page
  
 How hours are extracted
@@ -45,7 +45,7 @@ OUTPUT = ROOT / "buildings.json"
  
 BUILDINGS_API = "https://api.umd.io/v1/map/buildings"
 LIBCAL_URL = "https://umd.libcal.com/hours"
-DINING_URL = "https://app.umd.edu/visitor/dining/_/dining_hours"
+DINING_URL = "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338"
 DINING_PUBLIC_URL = "https://dining.umd.edu/hours/dining-halls"
 RECWELL_URL = os.getenv("RECWELL_HOURS_URL", "https://recwell.umd.edu/facilities/todays-facility-hours")
 ALERT_URLS = ["https://umd.edu/", "https://alert.umd.edu/"]
@@ -408,6 +408,40 @@ RECWELL_GIDS = ["1321604209", "1320933735", "354755843", "83449240",
                 "1601669223", "1656075107", "849246933", "836576797"]
 
 
+def parse_dining_sheet(text, today):
+    payload = json.loads(text[text.index("{"):text.rindex("}") + 1])
+    if payload.get("status") != "ok":
+        raise ValueError("Google Sheets returned an error")
+    rows = [[(c or {}).get("v") for c in row.get("c", [])]
+            for row in payload["table"]["rows"]]
+    dates, grouped = {}, {}
+    for row in rows:
+        if not row:
+            continue
+        if norm(str(row[0] or "")) == "venue":
+            dates = {}
+            for i, value in enumerate(row[1:], 1):
+                try:
+                    d = datetime.strptime(str(value), "%m/%d/%Y").date()
+                except ValueError:
+                    continue
+                if -KEEP_DAYS_BEHIND <= (d - today).days <= KEEP_DAYS_AHEAD:
+                    dates[i] = d
+            continue
+        match = HALL_ROW.match(str(row[0] or ""))
+        if not match:
+            continue
+        name = norm(match.group(1))
+        for i, d in dates.items():
+            entry = classify_hours_text(row[i] if i < len(row) else None, d)
+            grouped.setdefault(name, {}).setdefault(d, []).append(entry)
+    result = {name: {d.isoformat(): combine_day_entries(entries, d)
+                     for d, entries in days.items()}
+              for name, days in grouped.items()}
+    log.info("[DINING] matched halls: %s", sorted(result))
+    return result
+
+
 def parse_recwell_sheet(text, today, wanted):
     payload = json.loads(text[text.index("{"):text.rindex("}") + 1])
     if payload.get("status") != "ok":
@@ -593,30 +627,25 @@ def collect_schedules(now, gem, report):
             else:
                 res["days"], res["fetched_at"] = row, fetched_at
  
-    # --- dining ----------------------------------------------------------
+    # --- dining: official dated Google Sheet ----------------------------
     halls = [f for f in FACILITIES if f["source"] == "dining"]
-    resp = http_get(DINING_URL, label="UMD app dining hours")
-    if resp is None:
-        for f in halls:
-            results[f["key"]].update(reason="source_unavailable", source_url=DINING_URL)
-        report["dining"] = "download failed"
-    else:
-        debug_dump("dining.html", resp.text)
-        venues = parse_dining_app(resp.text)
-        report["dining"] = f"{len(venues)} venues"
-        for f in halls:
-            res = results[f["key"]]
-            res["source_url"] = DINING_URL
-            if not venues:
-                res["reason"] = "parse_failed"
-                debug_dump("dining_failed.html", resp.text, force=True)
-                continue
-            days, rows = dining_hall_days(venues, f["source_names"], today)
-            if not days:
-                res["reason"] = "not_in_source"
-            else:
-                res["days"], res["fetched_at"], res["detail"] = days, fetched_at, ", ".join(rows)
- 
+    resp = http_get(DINING_URL, label="Dining Google Sheet")
+    table = {}
+    if resp is not None:
+        try:
+            table = parse_dining_sheet(resp.text, today)
+        except (ValueError, KeyError, TypeError) as exc:
+            log.warning("[DINING] parse failed: %s", exc)
+    report["dining"] = f"{len(table)} halls"
+    for f in halls:
+        res = results[f["key"]]
+        res["source_url"] = DINING_URL
+        days = next((table[norm(n)] for n in f["source_names"] if norm(n) in table), {})
+        if days:
+            res.update(days=days, fetched_at=fetched_at, detail="dated meal periods")
+        else:
+            res["reason"] = "source_unavailable" if resp is None else "not_in_source" if table else "parse_failed"
+
     # --- recreation ------------------------------------------------------
     rec = [f for f in FACILITIES if f["source"] == "recwell"]
     wanted = {norm(n) for f in rec for n in f["source_names"]}
