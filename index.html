@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -134,7 +133,7 @@ button {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 8px;
 }
 
@@ -356,14 +355,16 @@ select {
     <div class="stats">
       <div class="stat">
         <strong class="green" id="openCount">—</strong>
-        <span>Open</span>
+        <span>Confirmed open</span>
       </div>
 
       <div class="stat">
         <strong class="red" id="closedCount">—</strong>
-        <span>Closed</span>
+        <span>Confirmed closed</span>
       </div>
 
+      <div class="stat"><strong style="color:#3b82f6" id="estimatedOpenCount">—</strong><span>Estimated open</span></div>
+      <div class="stat"><strong style="color:#ea580c" id="estimatedClosedCount">—</strong><span>Estimated closed</span></div>
       <div class="stat">
         <strong class="gray" id="unknownCount">—</strong>
         <span>Unknown</span>
@@ -398,17 +399,20 @@ select {
 
     <div class="filters">
       <button class="filter active" data-status="all">All</button>
-      <button class="filter" data-status="open">Open</button>
-      <button class="filter" data-status="closed">Closed</button>
+      <button class="filter" data-status="open">Confirmed open</button>
+      <button class="filter" data-status="closed">Confirmed closed</button>
+      <button class="filter" data-status="estimated_open">Estimated open</button>
+      <button class="filter" data-status="estimated_closed">Estimated closed</button>
       <button class="filter" data-status="unknown">Unknown</button>
     </div>
 
+    <label class="small"><input type="checkbox" id="showUnknown"> Show unknown markers</label>
     <div id="buildingStatus" class="small"></div>
     <div id="buildingList"></div>
 
     <p class="small">
       Independent student project. Hours are based on published
-      schedules. Unknown does not mean closed. Verify closures
+      schedules. Estimated hours reflect general access policy, not verified individual access. Unknown does not mean closed. Verify closures
       and operating hours with official UMD sources.
     </p>
 
@@ -420,8 +424,10 @@ select {
 
   <div class="legend">
     <strong>Map legend</strong><br>
-    <span class="dot" style="background:#16a34a"></span>Open building<br>
-    <span class="dot" style="background:#dc2626"></span>Closed building<br>
+    <span class="dot" style="background:#16a34a"></span>Confirmed open<br>
+    <span class="dot" style="background:#dc2626"></span>Confirmed closed<br>
+    <span class="dot" style="background:#3b82f6"></span>Estimated open<br>
+    <span class="dot" style="background:#ea580c"></span>Estimated closed<br>
     <span class="dot" style="background:#94a3b8"></span>Unknown hours<br>
     <span class="dot" style="background:#f59e0b"></span>Disturbance<br>
     <span class="dot" style="background:#64748b"></span>Expired notice
@@ -472,6 +478,8 @@ const $ = id => document.getElementById(id);
 const colors = {
   open: "#16a34a",
   closed: "#dc2626",
+  estimated_open: "#3b82f6",
+  estimated_closed: "#ea580c",
   unknown: "#94a3b8"
 };
 
@@ -547,8 +555,9 @@ function evaluateBuilding(b) {
   const today = campusDate();
   const yesterday = previousDate(today);
 
-  const schedule = Array.isArray(b.schedule)
-    ? b.schedule : [];
+  const official = Array.isArray(b.schedule) ? b.schedule : [];
+  const estimated = !official.length && Array.isArray(b.estimated_schedule) && b.estimated_schedule.length > 0;
+  const schedule = estimated ? b.estimated_schedule : official;
 
   const entry = schedule.find(e => e.date === today);
   const previous = schedule.find(e => e.date === yesterday);
@@ -559,7 +568,11 @@ function evaluateBuilding(b) {
     : "Hours unavailable";
 
   function result(status, reason) {
-    return { status, reason, hours };
+    return {
+      status: estimated && status !== "unknown" ? "estimated_" + status : status,
+      reason: estimated ? reason + " · General access policy; individual access unconfirmed" : reason,
+      hours: estimated && entry ? hours + " · Estimated" : hours
+    };
   }
 
   if (b.weather_closed === true) {
@@ -669,7 +682,7 @@ function renderBuildings() {
   buildingLayer.clearLayers();
   $("buildingList").replaceChildren();
 
-  const counts = { open: 0, closed: 0, unknown: 0 };
+  const counts = { open: 0, closed: 0, estimated_open: 0, estimated_closed: 0, unknown: 0 };
   let visible = 0;
 
   const category = $("category").value;
@@ -697,7 +710,7 @@ function renderBuildings() {
 
     visible++;
 
-    const label = status.charAt(0).toUpperCase() + status.slice(1);
+    const label = ({open:"Confirmed open", closed:"Confirmed closed", estimated_open:"Estimated open", estimated_closed:"Estimated closed", unknown:"Unknown"})[status];
 
     const popup = `
       <div style="min-width:210px;max-width:280px">
@@ -732,6 +745,9 @@ function renderBuildings() {
         }
       ).addTo(buildingLayer);
 
+      if (status === "unknown" && !$("showUnknown").checked && buildingFilter !== "unknown" && !$("search").value.trim()) {
+        buildingLayer.removeLayer(marker);
+      }
       marker.bindTooltip(escapeHTML(b.name), {
         direction: "top"
       });
@@ -761,7 +777,7 @@ function renderBuildings() {
     `;
 
     if (marker) {
-      card.onclick = () => focusMarker(marker, buildingLayer);
+      card.onclick = () => { if (!buildingLayer.hasLayer(marker)) buildingLayer.addLayer(marker); focusMarker(marker, buildingLayer); };
     } else {
       card.disabled = true;
     }
@@ -772,6 +788,8 @@ function renderBuildings() {
   $("openCount").textContent = counts.open;
   $("closedCount").textContent = counts.closed;
   $("unknownCount").textContent = counts.unknown;
+  $("estimatedOpenCount").textContent = counts.estimated_open;
+  $("estimatedClosedCount").textContent = counts.estimated_closed;
 
   $("buildingStatus").textContent = buildingError ||
     `${visible} of ${buildings.length} buildings shown`;
@@ -979,6 +997,7 @@ $("togglePanel").onclick = () => {
 
 $("search").addEventListener("input", renderAll);
 $("category").addEventListener("change", renderBuildings);
+$("showUnknown").addEventListener("change", renderBuildings);
 
 document.querySelectorAll("[data-status]").forEach(button => {
   button.onclick = () => {
