@@ -322,6 +322,16 @@ select {
     display: none;
   }
 }
+
+:root{--surface:#ffffffed;--muted:#f2f2f7;--dark:#1c1c1e;--border:#dedee5;--secondary:#636366}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--muted)}
+header{height:64px;background:var(--surface);padding:0 20px}.workspace{height:calc(100dvh - 64px)}
+#map{position:absolute;inset:0;width:100%}#panel{position:absolute;left:14px;top:14px;bottom:24px;width:350px;border:1px solid var(--border);border-radius:24px;background:var(--surface);backdrop-filter:blur(22px);box-shadow:0 12px 40px #0002;padding:18px;scrollbar-width:thin}
+.search{background:var(--muted);border:0;border-radius:13px;padding:13px}.tabs{display:flex;background:var(--muted);padding:4px;border-radius:12px;margin:14px 0;gap:3px}.tabs button{flex:1;border:0;background:transparent;color:var(--secondary);padding:9px 4px;border-radius:9px;font-size:13px;font-weight:600}.tabs button[aria-pressed=true]{background:var(--surface);color:var(--dark);box-shadow:0 1px 5px #0002}
+.section-label{font-size:17px;text-transform:none;letter-spacing:-.4px;color:var(--dark);margin:20px 0 8px}.stats{display:flex;flex-wrap:wrap;gap:6px}.stat{border:0;background:var(--muted);padding:7px 9px;flex:1 0 28%;border-radius:10px}.stat strong{font-size:19px}.stat span{font-size:10px}.item{border:0;border-bottom:1px solid var(--border);border-radius:0;margin:0;padding:14px 4px;background:transparent;display:flex;gap:12px;align-items:center}.item:hover{background:var(--muted);border-color:var(--border);border-radius:12px}.item-body{flex:1;min-width:0}.item-title{font-size:14px}.item-sub{margin-top:3px;color:var(--secondary)}.item-icon,.map-symbol{display:grid;place-items:center;color:white;background:var(--marker);border-radius:12px;flex:none}.item-icon{width:38px;height:38px}.map-symbol{width:30px;height:30px;border:2px solid white;box-shadow:0 2px 8px #0004;transition:transform .18s}.map-symbol:hover{transform:scale(1.18)}.map-icon{background:none;border:0}.item-icon svg,.map-symbol svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.chevron{color:var(--secondary);font-size:21px}.filter{background:var(--muted);border:0}.filter.active{background:var(--dark);color:var(--surface)}.legend{background:var(--surface);backdrop-filter:blur(16px);border-radius:16px}.legend summary{cursor:pointer;font-weight:650}.leaflet-top.leaflet-left{left:auto;right:12px;top:65px}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--dark)}.leaflet-popup-content-wrapper{border-radius:20px}.small,.subtitle,.live{color:var(--secondary)}select,.header-button{background:var(--surface);color:var(--dark)}.notice{border-left:0}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #007aff;outline-offset:2px}
+@media(prefers-color-scheme:dark){:root{--surface:#242426ed;--muted:#353537;--dark:#f5f5f7;--border:#48484a;--secondary:#b0b0b5}header{border-color:var(--border)}.search{color:var(--dark)}.stat span{color:var(--secondary)}.leaflet-tile-pane{filter:brightness(.8) saturate(.75)}}
+@media(max-width:650px){#panel{left:10px;top:10px;bottom:22px;width:min(350px,calc(100vw - 70px));padding:14px}.legend{right:10px;bottom:24px}.leaflet-top.leaflet-left{right:8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 
@@ -338,7 +348,7 @@ select {
 
   <div style="display:flex;align-items:center;gap:12px">
     <span class="live" id="clock"></span>
-    <button class="header-button" id="togglePanel">☰ Menu</button>
+    <button class="header-button" id="togglePanel">☰ Sidebar</button>
   </div>
 </header>
 
@@ -350,6 +360,8 @@ select {
       placeholder="Search campus..."
       aria-label="Search campus">
 
+    <div class="tabs" role="group" aria-label="Sidebar view"><button data-tab="notices" aria-pressed="true">Disturbances</button><button data-tab="buildings" aria-pressed="false">Buildings</button></div>
+    <section id="buildingsView" hidden>
     <div class="section-label">Building overview</div>
 
     <div class="stats">
@@ -370,19 +382,6 @@ select {
         <span>Unknown</span>
       </div>
     </div>
-
-    <div class="section-label">Campus disturbances</div>
-
-    <div id="message" class="small">
-      Loading disturbances...
-    </div>
-
-    <div class="filters">
-      <button class="filter active" data-notice="active">Current</button>
-      <button class="filter" data-notice="all">All notices</button>
-    </div>
-
-    <div id="noticeList"></div>
 
     <div class="section-label">Campus buildings</div>
 
@@ -410,6 +409,22 @@ select {
     <div id="buildingStatus" class="small"></div>
     <div id="buildingList"></div>
 
+    </section>
+    <section id="noticesView">
+    <div class="section-label">Campus disturbances</div>
+
+    <div id="message" class="small">
+      Loading disturbances...
+    </div>
+
+    <div class="filters">
+      <button class="filter active" data-notice="active">Current</button>
+      <button class="filter" data-notice="all">All notices</button>
+    </div>
+
+    <div id="noticeList"></div>
+
+    </section>
     <p class="small">
       Independent student project. Hours are based on published
       schedules. Estimated hours reflect general access policy, not verified individual access. Unknown does not mean closed. Verify closures
@@ -422,16 +437,16 @@ select {
 
   <div id="map"></div>
 
-  <div class="legend">
-    <strong>Map legend</strong><br>
+  <details class="legend"><summary>Map legend</summary>
+    
     <span class="dot" style="background:#16a34a"></span>Confirmed open<br>
     <span class="dot" style="background:#dc2626"></span>Confirmed closed<br>
     <span class="dot" style="background:#3b82f6"></span>Estimated open<br>
     <span class="dot" style="background:#ea580c"></span>Estimated closed<br>
     <span class="dot" style="background:#94a3b8"></span>Unknown hours<br>
-    <span class="dot" style="background:#f59e0b"></span>Disturbance<br>
+    <span class="dot" style="background:#dc2626"></span>Disturbance<br>
     <span class="dot" style="background:#64748b"></span>Expired notice
-  </div>
+  </details>
 
 </div>
 
@@ -440,7 +455,7 @@ select {
 <script>
 const TZ = "America/New_York";
 
-const map = L.map("map").setView([38.9875, -76.9420], 15);
+const map = L.map("map", {zoomControl:true}).setView([38.9875, -76.9420], 15);
 
 L.tileLayer(
   "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
@@ -475,6 +490,20 @@ let noticeError = "";
 
 const $ = id => document.getElementById(id);
 
+const glyphs = {
+ library:'<path d="M3 5h7v15H3zM14 5h7v15h-7zM10 7h4"/>',
+ dining:'<path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M18 3c-4 4-4 9 0 10h2V3zM20 13v8"/>',
+ academic:'<path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/>',
+ recreation:'<path d="M4 8v8M8 5v14M16 5v14M20 8v8M8 12h8M2 12h2M20 12h2"/>',
+ health:'<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>',
+ chapel:'<path d="M12 2v8M8 5h8M4 22V14l8-6 8 6v8zM10 22v-6h4v6"/>',
+ building:'<path d="M4 21V4h16v17M2 21h20M8 8h2m4 0h2M8 12h2m4 0h2M10 21v-5h4v5"/>',
+ alert:'<path d="M12 3 2 21h20zM12 9v5M12 17v.5"/>'
+};
+function categoryGlyph(category){return ({Library:'library','Dining Hall':'dining',Recreation:'recreation','Academic Building':'academic','Health Center':'health',Chapel:'chapel'})[category]||'building';}
+function symbol(glyph,color,cls){return `<span class="${cls}" style="--marker:${color}"><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[glyph]}</svg></span>`;}
+function iconMarker(latlng,glyph,color,pane){return L.marker(latlng,{pane,icon:L.divIcon({className:'map-icon',html:symbol(glyph,color,'map-symbol'),iconSize:[30,30],iconAnchor:[15,15],popupAnchor:[0,-16]})});}
+function decorateCard(card,glyph,color){const content=card.innerHTML;card.innerHTML=symbol(glyph,color,'item-icon')+`<div class="item-body">${content}</div><span class="chevron" aria-hidden="true">›</span>`;}
 const colors = {
   open: "#16a34a",
   closed: "#dc2626",
@@ -672,7 +701,7 @@ function focusMarker(marker, layer) {
       maxZoom: 18
     });
   } else {
-    map.setView(marker.getLatLng(), 18);
+    map.flyTo(marker.getLatLng(), 18, {duration: .65});
   }
 
   marker.openPopup();
@@ -733,17 +762,7 @@ function renderBuildings() {
     let marker = null;
 
     if (hasCoordinates(b)) {
-      marker = L.circleMarker(
-        [Number(b.lat), Number(b.lng)],
-        {
-          pane: "buildingsPane",
-          radius: 6,
-          color: "#ffffff",
-          weight: 2,
-          fillColor: color,
-          fillOpacity: 1
-        }
-      ).addTo(buildingLayer);
+      marker = iconMarker([Number(b.lat), Number(b.lng)], categoryGlyph(b.category), color, "buildingsPane").addTo(buildingLayer);
 
       if (status === "unknown" && !$("showUnknown").checked && buildingFilter !== "unknown" && !$("search").value.trim()) {
         buildingLayer.removeLayer(marker);
@@ -752,7 +771,7 @@ function renderBuildings() {
         direction: "top"
       });
 
-      marker.bindPopup(popup);
+      marker.bindPopup(popup, {autoPanPaddingTopLeft: L.point(window.innerWidth > 650 ? 375 : 15, 20)});
 
       marker.on("click", () => {
         focusMarker(marker, buildingLayer);
@@ -782,6 +801,7 @@ function renderBuildings() {
       card.disabled = true;
     }
 
+    decorateCard(card, categoryGlyph(b.category), color);
     $("buildingList").appendChild(card);
   }
 
@@ -819,7 +839,7 @@ function renderDisturbances() {
       continue;
     }
 
-    const color = expired ? "#64748b" : "#f59e0b";
+    const color = expired ? "#64748b" : "#dc2626";
     const status = noticeStatus(d);
 
     const line = Array.isArray(d.road_line) &&
@@ -832,26 +852,17 @@ function renderDisturbances() {
     let marker = null;
 
     if (line) {
+      L.polyline(d.road_line,{pane:"disturbancesPane",color,weight:13,opacity:.18,interactive:false}).addTo(disturbanceLayer);
       marker = L.polyline(d.road_line, {
         pane: "disturbancesPane",
         color,
-        weight: 7,
+        weight: 5,
         opacity: .9,
         dashArray: "9 5"
       }).addTo(disturbanceLayer);
 
     } else if (hasCoordinates(d)) {
-      marker = L.circleMarker(
-        [Number(d.lat), Number(d.lng)],
-        {
-          pane: "disturbancesPane",
-          radius: 10,
-          color: "#ffffff",
-          weight: 2,
-          fillColor: color,
-          fillOpacity: 1
-        }
-      ).addTo(disturbanceLayer);
+      marker = iconMarker([Number(d.lat), Number(d.lng)], "alert", color, "disturbancesPane").addTo(disturbanceLayer);
     }
 
     const start = d.start_time
@@ -890,7 +901,7 @@ function renderDisturbances() {
       </div>`;
 
     if (marker) {
-      marker.bindPopup(popup);
+      marker.bindPopup(popup, {autoPanPaddingTopLeft: L.point(window.innerWidth > 650 ? 375 : 15, 20)});
 
       marker.on("click", () => {
         focusMarker(marker, disturbanceLayer);
@@ -919,6 +930,7 @@ function renderDisturbances() {
       }
     };
 
+    decorateCard(card, "alert", color);
     $("noticeList").appendChild(card);
   }
 
@@ -995,6 +1007,11 @@ $("togglePanel").onclick = () => {
   map.invalidateSize();
 };
 
+document.querySelectorAll('[data-tab]').forEach(button=>button.onclick=()=>{
+ const buildingsTab=button.dataset.tab==='buildings';
+ $('buildingsView').hidden=!buildingsTab; $('noticesView').hidden=buildingsTab;
+ document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+});
 $("search").addEventListener("input", renderAll);
 $("category").addEventListener("change", renderBuildings);
 $("showUnknown").addEventListener("change", renderBuildings);
