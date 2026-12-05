@@ -6,17 +6,292 @@
     "facility": "251 North Dining Hall",
     "lat": 38.9937,
     "lng": -76.9493,
-    "is_open": null,
+    "is_open": false,
     "weather_closed": false,
-    "status_reason": "The official hours page could not be downloaded",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
-    "hours_unknown_reason": "source_unavailable",
-    "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://app.umd.edu/visitor/dining/_/dining_hours",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "status_reason": "Outside published hours",
+    "hours": "8am – 7pm",
+    "hours_evidence": "251 North Dining Hall: parsed from https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338 (dated meal periods)",
+    "hours_status": "official_schedule",
+    "hours_unknown_reason": null,
+    "schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "8am – 10pm",
+        "intervals": [
+          [
+            "2026-12-03T08:00:00-05:00",
+            "2026-12-03T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "8am – 7pm",
+        "intervals": [
+          [
+            "2026-12-04T08:00:00-05:00",
+            "2026-12-04T19:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "open",
+        "label": "8am – 7pm",
+        "intervals": [
+          [
+            "2026-12-05T08:00:00-05:00",
+            "2026-12-05T19:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "open",
+        "label": "8am – 7pm",
+        "intervals": [
+          [
+            "2026-12-06T08:00:00-05:00",
+            "2026-12-06T19:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "8am – 10pm",
+        "intervals": [
+          [
+            "2026-12-07T08:00:00-05:00",
+            "2026-12-07T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "8am – 10pm",
+        "intervals": [
+          [
+            "2026-12-08T08:00:00-05:00",
+            "2026-12-08T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "8am – 10pm",
+        "intervals": [
+          [
+            "2026-12-09T08:00:00-05:00",
+            "2026-12-09T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "8am – 10pm",
+        "intervals": [
+          [
+            "2026-12-10T08:00:00-05:00",
+            "2026-12-10T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "8am – 7pm",
+        "intervals": [
+          [
+            "2026-12-11T08:00:00-05:00",
+            "2026-12-11T19:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "open",
+        "label": "8am – 7pm",
+        "intervals": [
+          [
+            "2026-12-12T08:00:00-05:00",
+            "2026-12-12T19:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-13",
+        "kind": "open",
+        "label": "8am – 7pm",
+        "intervals": [
+          [
+            "2026-12-13T08:00:00-05:00",
+            "2026-12-13T19:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "8am – 10pm",
+        "intervals": [
+          [
+            "2026-12-14T08:00:00-05:00",
+            "2026-12-14T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "8am – 10pm",
+        "intervals": [
+          [
+            "2026-12-15T08:00:00-05:00",
+            "2026-12-15T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "8am – 10pm",
+        "intervals": [
+          [
+            "2026-12-16T08:00:00-05:00",
+            "2026-12-16T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "8am – 10pm",
+        "intervals": [
+          [
+            "2026-12-17T08:00:00-05:00",
+            "2026-12-17T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "8am – 7pm",
+        "intervals": [
+          [
+            "2026-12-18T08:00:00-05:00",
+            "2026-12-18T19:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "open",
+        "label": "8am – 7pm",
+        "intervals": [
+          [
+            "2026-12-19T08:00:00-05:00",
+            "2026-12-19T19:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "open",
+        "label": "8am – 7pm",
+        "intervals": [
+          [
+            "2026-12-20T08:00:00-05:00",
+            "2026-12-20T19:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "FDA",
@@ -35,7 +310,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "AVW",
@@ -54,7 +329,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SSU",
@@ -73,7 +348,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "ANS",
@@ -92,7 +367,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "ARC",
@@ -344,9 +619,9 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:22:18.422327-05:00",
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "ASY",
@@ -613,9 +888,9 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:22:18.422327-05:00",
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "EDU",
@@ -634,7 +909,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "BPS",
@@ -653,7 +928,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "BRB",
@@ -672,7 +947,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "CCC",
@@ -691,7 +966,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "CHE",
@@ -710,7 +985,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "CHM",
@@ -729,7 +1004,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "PAC",
@@ -1011,9 +1286,9 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:22:18.422327-05:00",
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "COL",
@@ -1032,7 +1307,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "CSI",
@@ -1051,7 +1326,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "CSS",
@@ -1070,7 +1345,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "ESJ",
@@ -1089,7 +1364,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "EAB",
@@ -1108,7 +1383,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "EGL",
@@ -1127,7 +1402,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "CRC",
@@ -1434,9 +1709,9 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:22:18.422327-05:00",
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1321604209",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "GEO",
@@ -1455,7 +1730,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "HJP",
@@ -1474,7 +1749,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "HAR",
@@ -1493,7 +1768,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "HZF",
@@ -1512,7 +1787,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "HBK",
@@ -1799,9 +2074,9 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:22:18.422327-05:00",
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "ITV",
@@ -1820,7 +2095,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "JMP",
@@ -1839,7 +2114,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "KEB",
@@ -1858,7 +2133,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "MTH",
@@ -1877,7 +2152,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "MCK",
@@ -2184,9 +2459,9 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:22:18.422327-05:00",
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "MKM",
@@ -2205,7 +2480,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "MCB",
@@ -2224,7 +2499,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "MOR",
@@ -2243,7 +2518,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "NCC",
@@ -2262,7 +2537,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "PHY",
@@ -2281,7 +2556,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "PLS",
@@ -2300,7 +2575,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "ARM",
@@ -2319,7 +2594,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://recwell.umd.edu/facilities/todays-facility-hours",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "RIT",
@@ -2596,9 +2871,9 @@
         "projected": false
       }
     ],
-    "schedule_fetched_at": "2026-12-04T19:22:18.422327-05:00",
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1348172338",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SCUB 1",
@@ -2617,7 +2892,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SCUB 2",
@@ -2636,7 +2911,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SCUB 3",
@@ -2655,7 +2930,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SCUB 4",
@@ -2674,7 +2949,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SPH",
@@ -2693,7 +2968,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SHM",
@@ -2712,7 +2987,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SHR",
@@ -2731,7 +3006,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SKN",
@@ -2750,7 +3025,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SDH",
@@ -2759,17 +3034,297 @@
     "facility": "South Campus Dining Hall",
     "lat": 38.983048,
     "lng": -76.9436837393588,
-    "is_open": null,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "The official hours page could not be downloaded",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
-    "hours_unknown_reason": "source_unavailable",
-    "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://app.umd.edu/visitor/dining/_/dining_hours",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "status_reason": "Inside published hours",
+    "hours": "7am – 9pm",
+    "hours_evidence": "South Campus Dining Hall: parsed from https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338 (dated meal periods)",
+    "hours_status": "official_schedule",
+    "hours_unknown_reason": null,
+    "schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-05T10:00:00-05:00",
+            "2026-12-05T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-06T10:00:00-05:00",
+            "2026-12-06T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-12T10:00:00-05:00",
+            "2026-12-12T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-13",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-13T10:00:00-05:00",
+            "2026-12-13T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-19T08:00:00-05:00",
+            "2026-12-19T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-20T10:00:00-05:00",
+            "2026-12-20T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "open",
+        "label": "7am – 3pm",
+        "intervals": [
+          [
+            "2026-12-21T07:00:00-05:00",
+            "2026-12-21T15:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SYM",
@@ -2788,7 +3343,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "TLF",
@@ -2807,7 +3362,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "TWS",
@@ -2826,7 +3381,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "TUR",
@@ -2845,7 +3400,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "ICC",
@@ -2864,7 +3419,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "SFSC",
@@ -2883,7 +3438,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "WTU",
@@ -2902,7 +3457,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "WDS",
@@ -2921,7 +3476,7 @@
     "schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   },
   {
     "code": "YAH",
@@ -2930,16 +3485,296 @@
     "facility": "Yahentamitsi Dining Hall",
     "lat": 38.9918,
     "lng": -76.9437,
-    "is_open": null,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "The official hours page could not be downloaded",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
-    "hours_unknown_reason": "source_unavailable",
-    "schedule": [],
-    "schedule_fetched_at": null,
-    "source_url": "https://app.umd.edu/visitor/dining/_/dining_hours",
-    "updated_at": "2026-12-04T19:22:18.422327-05:00"
+    "status_reason": "Inside published hours",
+    "hours": "7am – 9pm",
+    "hours_evidence": "Yahentamitsi Dining Hall: parsed from https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338 (dated meal periods)",
+    "hours_status": "official_schedule",
+    "hours_unknown_reason": null,
+    "schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-05T10:00:00-05:00",
+            "2026-12-05T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-06T10:00:00-05:00",
+            "2026-12-06T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-11T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-12T10:00:00-05:00",
+            "2026-12-12T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-13",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-13T10:00:00-05:00",
+            "2026-12-13T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-14T07:00:00-05:00",
+            "2026-12-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-15T07:00:00-05:00",
+            "2026-12-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-16T07:00:00-05:00",
+            "2026-12-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-17T07:00:00-05:00",
+            "2026-12-17T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "7am – 9pm",
+        "intervals": [
+          [
+            "2026-12-18T07:00:00-05:00",
+            "2026-12-18T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "open",
+        "label": "8am – 9pm",
+        "intervals": [
+          [
+            "2026-12-19T08:00:00-05:00",
+            "2026-12-19T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "open",
+        "label": "10am – 9pm",
+        "intervals": [
+          [
+            "2026-12-20T10:00:00-05:00",
+            "2026-12-20T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "open",
+        "label": "7am – 3pm",
+        "intervals": [
+          [
+            "2026-12-21T07:00:00-05:00",
+            "2026-12-21T15:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:27:11.115790-05:00",
+    "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
+    "updated_at": "2026-12-04T19:27:11.115790-05:00"
   }
 ]
