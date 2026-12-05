@@ -3,855 +3,2393 @@
     "code": "251",
     "name": "251 North Dining Hall",
     "category": "Dining Hall",
+    "facility": "251 North Dining Hall",
     "lat": 38.9937,
     "lng": -76.9493,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "The official hours page could not be downloaded",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
-    "source_url": "https://dining.umd.edu/hours/dining-halls",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "hours_unknown_reason": "source_unavailable",
+    "schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://app.umd.edu/visitor/dining/_/dining_hours",
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "FDA",
     "name": "A Harvey Wiley Federal Building FDA",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9770124,
     "lng": -76.9261965846492,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "AVW",
     "name": "A.V. Williams Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.99079905,
     "lng": -76.9363418604721,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SSU",
     "name": "Adele H. Stamp Student Union Buildings",
     "category": "Campus Hub",
+    "facility": null,
     "lat": 38.98816455,
     "lng": -76.9447218233957,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "ANS",
     "name": "Animal Science/Agricultural Engineering Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.99164625,
     "lng": -76.9394592785606,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "ARC",
     "name": "Architecture Building",
     "category": "Library",
+    "facility": "Architecture Library",
     "lat": 38.98423555,
     "lng": -76.9475462198212,
-    "is_open": null,
+    "is_open": false,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "Outside published hours",
+    "hours": "Closed",
+    "hours_evidence": "Architecture Library: parsed from https://umd.libcal.com/hours",
+    "hours_status": "official_schedule",
+    "hours_unknown_reason": null,
+    "schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-03T11:00:00-05:00",
+            "2026-12-03T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-07T11:00:00-05:00",
+            "2026-12-07T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-08T11:00:00-05:00",
+            "2026-12-08T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-09T11:00:00-05:00",
+            "2026-12-09T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-10T11:00:00-05:00",
+            "2026-12-10T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-13",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-14T11:00:00-05:00",
+            "2026-12-14T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-15T11:00:00-05:00",
+            "2026-12-15T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-16T11:00:00-05:00",
+            "2026-12-16T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-17T11:00:00-05:00",
+            "2026-12-17T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-21T11:00:00-05:00",
+            "2026-12-21T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "closed",
+        "label": "Closed ; Intersession",
+        "intervals": [],
+        "note": "Intersession",
+        "projected": false
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "closed",
+        "label": "Closed ; Intersession",
+        "intervals": [],
+        "note": "Intersession",
+        "projected": false
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:12:32.581494-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "ASY",
     "name": "Art-Sociology Building",
-    "category": "Academic Building",
+    "category": "Library",
+    "facility": "Art Library",
     "lat": 38.98528145,
     "lng": -76.9478947752967,
-    "is_open": null,
+    "is_open": false,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "status_reason": "Outside published hours",
+    "hours": "11am – 4pm",
+    "hours_evidence": "Art Library: parsed from https://umd.libcal.com/hours",
+    "hours_status": "official_schedule",
+    "hours_unknown_reason": null,
+    "schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-03T09:00:00-05:00",
+            "2026-12-03T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-04T11:00:00-05:00",
+            "2026-12-04T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-07T09:00:00-05:00",
+            "2026-12-07T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-08T09:00:00-05:00",
+            "2026-12-08T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-09T09:00:00-05:00",
+            "2026-12-09T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-10T09:00:00-05:00",
+            "2026-12-10T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-11T11:00:00-05:00",
+            "2026-12-11T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-13",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-14T09:00:00-05:00",
+            "2026-12-14T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-15T09:00:00-05:00",
+            "2026-12-15T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-16T09:00:00-05:00",
+            "2026-12-16T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-17T09:00:00-05:00",
+            "2026-12-17T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "11am – 4pm",
+        "intervals": [
+          [
+            "2026-12-18T11:00:00-05:00",
+            "2026-12-18T16:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "open",
+        "label": "9am – 6pm",
+        "intervals": [
+          [
+            "2026-12-21T09:00:00-05:00",
+            "2026-12-21T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "closed",
+        "label": "Closed ; Intersession",
+        "intervals": [],
+        "note": "Intersession",
+        "projected": false
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "closed",
+        "label": "Closed ; Intersession",
+        "intervals": [],
+        "note": "Intersession",
+        "projected": false
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:12:32.581494-05:00",
+    "source_url": "https://umd.libcal.com/hours",
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "EDU",
     "name": "Benjamin Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9867095,
     "lng": -76.9474215,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "BPS",
     "name": "Biology-Psychology Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98872265,
     "lng": -76.9425929312518,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "BRB",
     "name": "Biosciences Research Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98897595,
     "lng": -76.9428094130756,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "CCC",
     "name": "Cambridge Community Center",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.99217805,
     "lng": -76.9429981,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "CHE",
     "name": "Chemical and Nuclear Engineering Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.99060895,
     "lng": -76.9395374654513,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "CHM",
     "name": "Chemistry Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98959475,
     "lng": -76.940171718657,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "PAC",
     "name": "Clarice Smith Performing Arts Center",
-    "category": "Academic Building",
+    "category": "Library",
+    "facility": "Michelle Smith Performing Arts Library",
     "lat": 38.9906807,
     "lng": -76.9504434053224,
-    "is_open": null,
+    "is_open": false,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "status_reason": "Outside published hours",
+    "hours": "9am – 5pm",
+    "hours_evidence": "Michelle Smith Performing Arts Library: parsed from https://umd.libcal.com/hours",
+    "hours_status": "official_schedule",
+    "hours_unknown_reason": null,
+    "schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "9am – 10pm",
+        "intervals": [
+          [
+            "2026-12-03T09:00:00-05:00",
+            "2026-12-03T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "9am – 5pm",
+        "intervals": [
+          [
+            "2026-12-04T09:00:00-05:00",
+            "2026-12-04T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "open",
+        "label": "2pm – 10pm",
+        "intervals": [
+          [
+            "2026-12-06T14:00:00-05:00",
+            "2026-12-06T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "9am – 10pm",
+        "intervals": [
+          [
+            "2026-12-07T09:00:00-05:00",
+            "2026-12-07T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "9am – 10pm",
+        "intervals": [
+          [
+            "2026-12-08T09:00:00-05:00",
+            "2026-12-08T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "9am – 10pm",
+        "intervals": [
+          [
+            "2026-12-09T09:00:00-05:00",
+            "2026-12-09T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "9am – 10pm",
+        "intervals": [
+          [
+            "2026-12-10T09:00:00-05:00",
+            "2026-12-10T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "9am – 5pm",
+        "intervals": [
+          [
+            "2026-12-11T09:00:00-05:00",
+            "2026-12-11T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-13",
+        "kind": "open",
+        "label": "2pm – 10pm",
+        "intervals": [
+          [
+            "2026-12-13T14:00:00-05:00",
+            "2026-12-13T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "open",
+        "label": "9am – 10pm",
+        "intervals": [
+          [
+            "2026-12-14T09:00:00-05:00",
+            "2026-12-14T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "open",
+        "label": "9am – 10pm",
+        "intervals": [
+          [
+            "2026-12-15T09:00:00-05:00",
+            "2026-12-15T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "open",
+        "label": "9am – 10pm",
+        "intervals": [
+          [
+            "2026-12-16T09:00:00-05:00",
+            "2026-12-16T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "open",
+        "label": "9am – 10pm",
+        "intervals": [
+          [
+            "2026-12-17T09:00:00-05:00",
+            "2026-12-17T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "9am – 5pm",
+        "intervals": [
+          [
+            "2026-12-18T09:00:00-05:00",
+            "2026-12-18T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "open",
+        "label": "2pm – 10pm",
+        "intervals": [
+          [
+            "2026-12-20T14:00:00-05:00",
+            "2026-12-20T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "open",
+        "label": "9am – 5pm",
+        "intervals": [
+          [
+            "2026-12-21T09:00:00-05:00",
+            "2026-12-21T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "closed",
+        "label": "Closed ; Intersession",
+        "intervals": [],
+        "note": "Intersession",
+        "projected": false
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "closed",
+        "label": "Closed ; Intersession",
+        "intervals": [],
+        "note": "Intersession",
+        "projected": false
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:12:32.581494-05:00",
+    "source_url": "https://umd.libcal.com/hours",
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "COL",
     "name": "Cole Student Activities Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98797155,
     "lng": -76.9467662555511,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "CSI",
     "name": "Computer Science Instructional Center",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98999465,
     "lng": -76.9361946,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "CSS",
     "name": "Computer and Space Sciences Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9909812,
     "lng": -76.9425669540912,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "ESJ",
     "name": "Edward St. John Learning and Teaching Center",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.986699,
     "lng": -76.941914,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "EAB",
     "name": "Engineering Annex",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.99073865,
     "lng": -76.9370872500394,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "EGL",
     "name": "Engineering Laboratory Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98926235,
     "lng": -76.9379467111811,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "CRC",
     "name": "Eppley Campus Recreation Center",
-    "category": "Academic Building",
+    "category": "Recreation",
+    "facility": "Eppley Recreation Center",
     "lat": 38.99358165,
     "lng": -76.9452703132821,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "The official page contains no machine-readable hours (loaded by JavaScript?)",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "hours_unknown_reason": "no_hours_in_page",
+    "schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://recwell.umd.edu/facilities/todays-facility-hours",
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "GEO",
     "name": "Geology Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9881304,
     "lng": -76.9409099576973,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "HJP",
     "name": "H.J. Patterson Hall",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98708535,
     "lng": -76.9432766035148,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "HAR",
     "name": "Harrison Lab",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98703195,
     "lng": -76.9356386027744,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "HZF",
     "name": "Holzapfel Hall (Horticulture)",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98687755,
     "lng": -76.9418893729789,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "HBK",
     "name": "Hornbake Library",
     "category": "Library",
+    "facility": "Hornbake Library",
     "lat": 38.9881767,
     "lng": -76.9415740921482,
-    "is_open": null,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "Inside published hours",
+    "hours": "7am – 10pm",
+    "hours_evidence": "Hornbake Library: parsed from https://umd.libcal.com/hours",
+    "hours_status": "official_schedule",
+    "hours_unknown_reason": null,
+    "schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2026-12-03T07:00:00-05:00",
+            "2026-12-03T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2026-12-04T07:00:00-05:00",
+            "2026-12-04T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2026-12-07T07:00:00-05:00",
+            "2026-12-07T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2026-12-08T07:00:00-05:00",
+            "2026-12-08T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2026-12-09T07:00:00-05:00",
+            "2026-12-09T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2026-12-10T07:00:00-05:00",
+            "2026-12-10T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "open",
+        "label": "7am – 12am",
+        "intervals": [
+          [
+            "2026-12-11T07:00:00-05:00",
+            "2026-12-12T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-12T00:00:00-05:00",
+            "2026-12-13T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-13",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-13T00:00:00-05:00",
+            "2026-12-14T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-14T00:00:00-05:00",
+            "2026-12-15T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-15T00:00:00-05:00",
+            "2026-12-16T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-16T00:00:00-05:00",
+            "2026-12-17T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-17T00:00:00-05:00",
+            "2026-12-18T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "12am – 10pm",
+        "intervals": [
+          [
+            "2026-12-18T00:00:00-05:00",
+            "2026-12-18T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2026-12-21T07:00:00-05:00",
+            "2026-12-21T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2026-12-22T07:00:00-05:00",
+            "2026-12-22T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2026-12-23T07:00:00-05:00",
+            "2026-12-23T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:12:32.581494-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "ITV",
     "name": "Instructional Television Facility",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98957525,
     "lng": -76.9383093000325,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "JMP",
     "name": "J.M. Patterson Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9905177,
     "lng": -76.940295409728,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "KEB",
     "name": "Jeong H. Kim Engineering Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9909099,
     "lng": -76.938025589911,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "MTH",
     "name": "Mathematics Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98862265,
     "lng": -76.9390688130666,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "MCK",
     "name": "McKeldin Library",
     "category": "Library",
+    "facility": "McKeldin Library",
     "lat": 38.98598155,
     "lng": -76.9451004712142,
-    "is_open": null,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
-    "hours": "Hours unavailable",
-    "hours_evidence": null,
-    "hours_status": "unknown",
+    "status_reason": "Inside published hours",
+    "hours": "12am – 8pm",
+    "hours_evidence": "McKeldin Library: parsed from https://umd.libcal.com/hours",
+    "hours_status": "official_schedule",
+    "hours_unknown_reason": null,
+    "schedule": [
+      {
+        "date": "2026-12-03",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-03T00:00:00-05:00",
+            "2026-12-04T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-04",
+        "kind": "open",
+        "label": "12am – 8pm",
+        "intervals": [
+          [
+            "2026-12-04T00:00:00-05:00",
+            "2026-12-04T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-05",
+        "kind": "open",
+        "label": "11am – 8pm",
+        "intervals": [
+          [
+            "2026-12-05T11:00:00-05:00",
+            "2026-12-05T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-06",
+        "kind": "open",
+        "label": "11am – 12am",
+        "intervals": [
+          [
+            "2026-12-06T11:00:00-05:00",
+            "2026-12-07T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-07",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-07T00:00:00-05:00",
+            "2026-12-08T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-08",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-08T00:00:00-05:00",
+            "2026-12-09T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-09",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-09T00:00:00-05:00",
+            "2026-12-10T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-10",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-10T00:00:00-05:00",
+            "2026-12-11T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-11",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-11T00:00:00-05:00",
+            "2026-12-12T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-12",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-12T00:00:00-05:00",
+            "2026-12-13T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-13",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-13T00:00:00-05:00",
+            "2026-12-14T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-14",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-14T00:00:00-05:00",
+            "2026-12-15T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-15T00:00:00-05:00",
+            "2026-12-16T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-16",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-16T00:00:00-05:00",
+            "2026-12-17T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-17",
+        "kind": "24h",
+        "label": "24 Hours",
+        "intervals": [
+          [
+            "2026-12-17T00:00:00-05:00",
+            "2026-12-18T00:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-18",
+        "kind": "open",
+        "label": "12am – 11pm",
+        "intervals": [
+          [
+            "2026-12-18T00:00:00-05:00",
+            "2026-12-18T23:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-19",
+        "kind": "open",
+        "label": "10am – 11pm",
+        "intervals": [
+          [
+            "2026-12-19T10:00:00-05:00",
+            "2026-12-19T23:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-20",
+        "kind": "open",
+        "label": "10am – 11pm",
+        "intervals": [
+          [
+            "2026-12-20T10:00:00-05:00",
+            "2026-12-20T23:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-21",
+        "kind": "open",
+        "label": "8am – 11pm",
+        "intervals": [
+          [
+            "2026-12-21T08:00:00-05:00",
+            "2026-12-21T23:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-22",
+        "kind": "open",
+        "label": "8am – 5pm",
+        "intervals": [
+          [
+            "2026-12-22T08:00:00-05:00",
+            "2026-12-22T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "open",
+        "label": "8am – 5pm",
+        "intervals": [
+          [
+            "2026-12-23T08:00:00-05:00",
+            "2026-12-23T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2026-12-24",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      },
+      {
+        "date": "2026-12-25",
+        "kind": "closed",
+        "label": "Closed ; Winter Break",
+        "intervals": [],
+        "note": "Winter Break",
+        "projected": false
+      }
+    ],
+    "schedule_fetched_at": "2026-12-04T19:12:32.581494-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "MKM",
     "name": "McKeldin Mall",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9859886,
     "lng": -76.9422685216793,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "MCB",
     "name": "Microbiology Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98811525,
     "lng": -76.9434034376443,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "MOR",
     "name": "Morrill Hall",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9843126,
     "lng": -76.944173786884,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "NCC",
     "name": "Nyumburu Cultural Center",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9881339,
     "lng": -76.9438057866404,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "PHY",
     "name": "Physics Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9886972,
     "lng": -76.94007719774,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "PLS",
     "name": "Plant Science Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98873715,
     "lng": -76.9413596237531,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "ARM",
     "name": "Reckord Armory",
     "category": "Recreation",
+    "facility": "Reckord Armory",
     "lat": 38.9860268,
     "lng": -76.9389662139866,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "The official page contains no machine-readable hours (loaded by JavaScript?)",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_hours_in_page",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://recwell.umd.edu/facilities/todays-facility-hours",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "RIT",
     "name": "Ritchie Coliseum",
-    "category": "Academic Building",
+    "category": "Recreation",
+    "facility": "Ritchie Coliseum",
     "lat": 38.98504805,
     "lng": -76.936456447182,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "The official page contains no machine-readable hours (loaded by JavaScript?)",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
-    "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "hours_unknown_reason": "no_hours_in_page",
+    "schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://recwell.umd.edu/facilities/todays-facility-hours",
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SCUB 1",
     "name": "Satellite Central Utilities Building 1",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98202525,
     "lng": -76.9404483999786,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SCUB 2",
     "name": "Satellite Central Utilities Building 2",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9835376,
     "lng": -76.9446545340067,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SCUB 3",
     "name": "Satellite Central Utilities Building 3",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98909655,
     "lng": -76.9459512158262,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SCUB 4",
     "name": "Satellite Central Utilities Building 4",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98979345,
     "lng": -76.9383176,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SPH",
     "name": "School of Public Health",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9934922,
     "lng": -76.9431633838994,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SHM",
     "name": "Shoemaker Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9839376,
     "lng": -76.942745495777,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SHR",
     "name": "Shriver Laboratory",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98727505,
     "lng": -76.94191685,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SKN",
     "name": "Skinner Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98480955,
     "lng": -76.9418413304917,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
-    "code": "SCH",
+    "code": "SDH",
     "name": "South Campus Dining Hall",
     "category": "Dining Hall",
-    "lat": 38.983,
-    "lng": -76.9436,
+    "facility": "South Campus Dining Hall",
+    "lat": 38.983048,
+    "lng": -76.9436837393588,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "The official hours page could not be downloaded",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
-    "source_url": "https://dining.umd.edu/hours/dining-halls",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "hours_unknown_reason": "source_unavailable",
+    "schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://app.umd.edu/visitor/dining/_/dining_hours",
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SYM",
     "name": "Symons Hall",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9870811,
     "lng": -76.9406455474374,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "TLF",
     "name": "Taliaferro Hall",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98484635,
     "lng": -76.9430948392412,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "TWS",
     "name": "Tawes Fine Arts Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98598645,
     "lng": -76.9483238494655,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "TUR",
     "name": "Turner Hall (Dairy/Visitor Center)",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.98614065,
     "lng": -76.9373371743758,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "ICC",
     "name": "UMUC Inn and Conference Center (ICC)",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9860659,
     "lng": -76.9540770364453,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "SFSC",
     "name": "UMUC Student and Faculty Services Center",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9866594,
     "lng": -76.9533396302397,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "WTU",
     "name": "Wind Tunnel Building",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9899002,
     "lng": -76.9368484609687,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "WDS",
     "name": "Woods Hall",
     "category": "Academic Building",
+    "facility": null,
     "lat": 38.9851106,
     "lng": -76.9418451233709,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
+    "schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   },
   {
     "code": "YAH",
     "name": "Yahentamitsi Dining Hall",
     "category": "Dining Hall",
+    "facility": "Yahentamitsi Dining Hall",
     "lat": 38.9918,
     "lng": -76.9437,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "Operating hours not confirmed",
+    "status_reason": "The official hours page could not be downloaded",
     "hours": "Hours unavailable",
     "hours_evidence": null,
     "hours_status": "unknown",
-    "source_url": "https://dining.umd.edu/hours/dining-halls",
-    "updated_at": "2026-12-04T18:18:51.831448-05:00"
+    "hours_unknown_reason": "source_unavailable",
+    "schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://app.umd.edu/visitor/dining/_/dining_hours",
+    "updated_at": "2026-12-04T19:12:32.581494-05:00"
   }
 ]

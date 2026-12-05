@@ -20,8 +20,26 @@
     "end_time": null,
     "original_start": "10-15-2026  11:00 am",
     "original_end": "",
-    "ai_findings": "",
+    "ai_findings": "Northgate Pedestrian Bridge is closed due to increased deterioration from micromobility vehicle use.",
     "ai_grounded": false,
+    "ai_result": {
+      "kind": "bridge",
+      "road": null,
+      "from": null,
+      "to": null,
+      "landmarks": [
+        "Northgate Pedestrian Bridge",
+        "Paint Branch stream",
+        "The Varsity"
+      ],
+      "findings": "Northgate Pedestrian Bridge is closed due to increased deterioration from micromobility vehicle use.",
+      "conflicts": "",
+      "dropped": []
+    },
+    "ai_input_hash": "b2da84e20d5f1ef8",
+    "line_confidence": null,
+    "line_method": null,
+    "geometry_notes": "no closed road identified",
     "needs_review": true,
     "coordinate_source": "approximate_building_area",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
@@ -48,8 +66,25 @@
     "end_time": "2027-04-30T17:00:00-04:00",
     "original_start": "09-25-2026  6:00 am",
     "original_end": "04-30-2027  5:00 pm",
-    "ai_findings": "1. Affected location: Plaza between the Wind Tunnel Building and the Computer Science Instructional Center.\n2. Start date: 09-25-2026; End date: 04-30-2027.\n3. Start time: 6:00 am; End time: 5:00 pm.\n4. Road being closed: None (notice specifies a plaza/sidewalk area).\n5. Starting intersection: null.\n6. Ending intersection: null.\n7. Missing or conflicting information: Road closure information, intersecting streets, and specific road names are missing since the notice pertains to a pedestrian plaza and sidewalk area.",
+    "ai_findings": "The plaza sidewalk area between the Wind Tunnel Building and the Computer Science Instructional Center is closed for construction storage.",
     "ai_grounded": false,
+    "ai_result": {
+      "kind": "plaza",
+      "road": null,
+      "from": null,
+      "to": null,
+      "landmarks": [
+        "Wind Tunnel Building",
+        "Computer Science Instructional Center"
+      ],
+      "findings": "The plaza sidewalk area between the Wind Tunnel Building and the Computer Science Instructional Center is closed for construction storage.",
+      "conflicts": "",
+      "dropped": []
+    },
+    "ai_input_hash": "4946c35f1385c6ba",
+    "line_confidence": null,
+    "line_method": null,
+    "geometry_notes": "no closed road identified",
     "needs_review": true,
     "coordinate_source": "approximate_building_cluster_description",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
@@ -64,7 +99,7 @@
     "candidate_lat": 38.9937615,
     "candidate_lng": -76.9441549116248,
     "road_line": [],
-    "road": null,
+    "road": "terrapin trail",
     "from_road": null,
     "to_road": null,
     "type": "Parking lot and pedestrian bridge closure",
@@ -76,8 +111,27 @@
     "end_time": "2027-01-22T18:00:00-05:00",
     "original_start": "12-22-2026  6:00 am",
     "original_end": "01-22-2027  6:00 pm",
-    "ai_findings": "Affected location: Terrapin Trail Garage Pedestrian Bridge. Start date/time: 12-22-2026 6:00 am. End date/time: 01-22-2027 6:00 pm. Road closures are missing as the notice concerns a pedestrian bridge closure rather than a road.",
+    "ai_findings": "Terrapin Trail Garage Pedestrian Bridge and parking lot are closed for structural repairs.",
     "ai_grounded": false,
+    "ai_result": {
+      "kind": "bridge",
+      "road": null,
+      "from": null,
+      "to": null,
+      "landmarks": [
+        "Terrapin Trail Garage Pedestrian Bridge",
+        "Campus Creek",
+        "Terrapin Trail Garage",
+        "Parking Lot SS1"
+      ],
+      "findings": "Terrapin Trail Garage Pedestrian Bridge and parking lot are closed for structural repairs.",
+      "conflicts": "",
+      "dropped": []
+    },
+    "ai_input_hash": "b1a8a4c39cd046d5",
+    "line_confidence": null,
+    "line_method": null,
+    "geometry_notes": "notice is about a bridge, not a roadway; no road line drawn",
     "needs_review": true,
     "coordinate_source": "approximate_building_area",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
@@ -87,11 +141,24 @@
     "id": "64bac5e590fa159e",
     "name": "Stadium Drive",
     "area": "South of the E.A. Fernandez IDEA Factory Building, between the Chemistry Lane and Engineering Drive Intersection to the Stanley Zupnik Hall loading dock.",
-    "lat": 38.9901618,
-    "lng": -76.93867,
-    "candidate_lat": 38.9901618,
-    "candidate_lng": -76.93867,
-    "road_line": [],
+    "lat": 38.9901702,
+    "lng": -76.9373809,
+    "candidate_lat": 38.9901702,
+    "candidate_lng": -76.9373809,
+    "road_line": [
+      [
+        38.9901618,
+        -76.93867
+      ],
+      [
+        38.9901702,
+        -76.9373809
+      ],
+      [
+        38.9901709,
+        -76.9372693
+      ]
+    ],
     "road": "Stadium Drive",
     "from_road": "Chemistry Lane and Engineering Drive Intersection",
     "to_road": "Stanley Zupnik Hall loading dock",
@@ -104,10 +171,36 @@
     "end_time": "2027-04-30T16:00:00-04:00",
     "original_start": "10-21-2026  6:00 am",
     "original_end": "04-30-2027  4:00 pm",
-    "ai_findings": "The notice outlines a planned roadway and sidewalk closure on Stadium Drive from 10-21-2026 at 6:00 am to 04-30-2027 at 4:00 pm. The closure affects the area south of the E.A. Fernandez IDEA Factory Building, between the Chemistry Lane and Engineering Drive Intersection and the Stanley Zupnik Hall loading dock, due to crane equipment staging for construction.",
+    "ai_findings": "Stadium Drive is closed for crane staging to support construction.",
     "ai_grounded": false,
+    "ai_result": {
+      "kind": "roadway",
+      "road": "Stadium Drive",
+      "from": {
+        "text": "Chemistry Lane and Engineering Drive Intersection",
+        "roads": [
+          "Chemistry Lane",
+          "Engineering Drive"
+        ]
+      },
+      "to": {
+        "text": "Stanley Zupnik Hall loading dock",
+        "roads": []
+      },
+      "landmarks": [
+        "E.A. Fernandez IDEA Factory Building",
+        "Stanley Zupnik Hall loading dock"
+      ],
+      "findings": "Stadium Drive is closed for crane staging to support construction.",
+      "conflicts": "",
+      "dropped": []
+    },
+    "ai_input_hash": "3d6e906d79aaa996",
+    "line_confidence": "low",
+    "line_method": "osm_construction_stretch_from_one_anchor",
+    "geometry_notes": "from: road_road_junction_on_primary; to: landmark_not_found; only one end resolved; used OSM highway=construction stretch (121 m)",
     "needs_review": true,
-    "coordinate_source": "approximate_intersection_area",
+    "coordinate_source": "osm_candidate_segment",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
     "status": "active"
   },
@@ -132,8 +225,22 @@
     "end_time": "2027-01-26T23:00:00-05:00",
     "original_start": "08-29-2026  12:00 am",
     "original_end": "01-26-2027  11:00 pm",
-    "ai_findings": "Location: Purple Line, Campus-wide. Start date/time: 08-29-2026 12:00 am. End date/time: 01-26-2027 11:00 pm. Specific affected roads, starting intersections, and ending intersections are missing from the notice (referenced as 'See attached map').",
+    "ai_findings": "Purple Line construction causes periodic lane and sidewalk closures campus-wide.",
     "ai_grounded": false,
+    "ai_result": {
+      "kind": "campus_wide",
+      "road": null,
+      "from": null,
+      "to": null,
+      "landmarks": [],
+      "findings": "Purple Line construction causes periodic lane and sidewalk closures campus-wide.",
+      "conflicts": "",
+      "dropped": []
+    },
+    "ai_input_hash": "abd7e0e5006e5475",
+    "line_confidence": null,
+    "line_method": null,
+    "geometry_notes": "no closed road identified",
     "needs_review": true,
     "coordinate_source": "campus_wide",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
@@ -160,8 +267,25 @@
     "end_time": "2028-09-01T16:00:00-04:00",
     "original_start": "12-22-2025  7:00 am",
     "original_end": "09-01-2028  4:00 pm",
-    "ai_findings": "Location: Parking Lot Z (Southeast corner). Start: 12-22-2025 7:00 am. End: 09-01-2028 4:00 pm. Road closure information is missing; the notice specifies a partial parking lot closure for a construction laydown area.",
+    "ai_findings": "Southeast corner of Parking Lot Z is closed for a construction laydown area.",
     "ai_grounded": false,
+    "ai_result": {
+      "kind": "parking",
+      "road": null,
+      "from": null,
+      "to": null,
+      "landmarks": [
+        "Parking Lot Z",
+        "Health and Human Sciences Complex"
+      ],
+      "findings": "Southeast corner of Parking Lot Z is closed for a construction laydown area.",
+      "conflicts": "",
+      "dropped": []
+    },
+    "ai_input_hash": "bfbeff0117ad0ac2",
+    "line_confidence": null,
+    "line_method": null,
+    "geometry_notes": "no closed road identified",
     "needs_review": true,
     "coordinate_source": "approximate_building_area",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
