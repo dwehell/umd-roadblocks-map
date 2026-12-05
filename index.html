@@ -343,6 +343,24 @@ header{height:64px;background:var(--surface);padding:0 20px}.workspace{height:ca
 #reportButton{position:absolute;right:16px;bottom:78px;z-index:900;background:#e21833;color:white;border:0;border-radius:22px;padding:12px 19px;font-weight:650;box-shadow:0 4px 18px #0003}
 #reportPanel{position:absolute;right:16px;bottom:78px;z-index:1100;width:min(340px,calc(100vw - 32px));max-height:calc(100% - 95px);overflow:auto;background:var(--surface);backdrop-filter:blur(22px);border:1px solid var(--border);border-radius:22px;padding:18px;box-shadow:0 8px 30px #0003;color:var(--dark)}
 #reportPanel label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}#reportPanel textarea,#reportPanel input{width:100%;font:inherit;background:var(--muted);color:var(--dark);border:1px solid var(--border);border-radius:10px;padding:9px}#reportPanel textarea{resize:vertical}#reportPanel button{border:0;border-radius:10px;padding:10px;font:inherit;font-weight:600}#reportSubmit{background:#e21833;color:white;width:100%;margin-top:12px}#reportSubmit:disabled{opacity:.5}#pickLocation,#cancelReport{background:var(--muted);color:var(--dark)}#pickLocation{width:100%}#reportPanel[hidden],#reportButton[hidden]{display:none!important}.picking{cursor:crosshair!important}
+
+.legend{max-height:65%;overflow:auto}
+/* Refined interactions and category colors */
+#reportButton{top:14px;bottom:auto;right:76px;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+#reportButton:hover{transform:translateY(-2px);background:#c4142c;box-shadow:0 7px 20px #0004}
+#reportPanel{top:66px;bottom:auto;max-height:calc(100% - 82px);transform-origin:top right;animation:panelIn .28s cubic-bezier(.2,.8,.2,1) both}
+@keyframes panelIn{from{opacity:0;transform:translateY(-9px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+#panel{transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .22s ease,visibility .28s}
+#panel.hidden{display:block;transform:translateX(calc(-100% - 24px));opacity:0;visibility:hidden;pointer-events:none}
+.item{transition:background .2s,transform .2s,border-radius .2s}.item:hover{transform:translateX(2px)}
+button:active{scale:.97}.tabs button,.filter,.header-button{transition:background .2s,color .2s,scale .15s}
+#buildingsView:not([hidden]),#noticesView:not([hidden]){animation:panelIn .22s ease both}
+.map-symbol{animation:markerIn .2s ease both;transition:scale .18s ease}.map-symbol:hover{scale:1.15;transform:none}
+@keyframes markerIn{from{opacity:0;scale:.65}to{opacity:1;scale:1}}
+.leaflet-popup-content-wrapper{animation:panelIn .2s ease both}
+.item-icon{box-shadow:inset 0 0 0 1px #ffffff18}
+@media(max-width:650px){#reportButton{right:62px;top:10px}#reportPanel{top:60px;right:10px;max-height:calc(100% - 76px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 
@@ -468,6 +486,14 @@ header{height:64px;background:var(--surface);padding:0 20px}.workspace{height:ca
     <span class="dot" style="background:#8e8e93"></span>Unknown hours<br>
     <span class="dot" style="background:#f02b38"></span>Disturbance<br>
     <span class="dot" style="background:#64748b"></span>Expired notice
+    <hr class="popup-divider"><strong>Building icons</strong><br>
+    <span class="dot" style="background:#245b9e"></span>Academic<br>
+    <span class="dot" style="background:#7045a1"></span>Library<br>
+    <span class="dot" style="background:#a85b16"></span>Dining<br>
+    <span class="dot" style="background:#087d70"></span>Recreation<br>
+    <span class="dot" style="background:#b33c72"></span>Health<br>
+    <span class="dot" style="background:#795b39"></span>Chapel<br>
+    <span class="dot" style="background:#475569"></span>Other buildings
   </details>
 
 </div>
@@ -526,7 +552,8 @@ const glyphs = {
  alert:'<path d="M12 3 2 21h20zM12 9v5M12 17v.5"/>'
 };
 function categoryGlyph(category){return ({Library:'library','Dining Hall':'dining',Recreation:'recreation','Academic Building':'academic','Health Center':'health',Chapel:'chapel'})[category]||'building';}
-function symbol(glyph,color,cls){return `<span class="${cls}" style="background-color:${glyph === 'alert' ? color : '#475569'} !important;color:#fff !important"><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[glyph]}</svg><span class="status-indicator" style="background-color:${color} !important" aria-hidden="true"></span></span>`;}
+const categoryColors = {library:'#7045a1',dining:'#a85b16',academic:'#245b9e',recreation:'#087d70',health:'#b33c72',chapel:'#795b39',building:'#475569'};
+function symbol(glyph,color,cls){return `<span class="${cls}" style="background-color:${glyph === 'alert' ? (cls === 'item-icon' && color === '#f02b38' ? '#b91c30' : color) : (categoryColors[glyph] || categoryColors.building)} !important;color:#fff !important"><svg viewBox="0 0 24 24" aria-hidden="true">${glyphs[glyph]}</svg><span class="status-indicator" style="background-color:${color} !important" aria-hidden="true"></span></span>`;}
 function adaptiveIcon(glyph,color){
   const detailed = map.getZoom() >= 17;
   const size = detailed ? 24 : (glyph === 'alert' ? 12 : 8);
@@ -745,7 +772,11 @@ function focusMarker(marker, layer) {
     map.flyTo(marker.getLatLng(), 18, {duration: .65});
   }
 
-  marker.openPopup();
+  if (map._animatingZoom || map._flyToFrame) {
+    map.once('moveend', () => marker.openPopup());
+  } else {
+    marker.openPopup();
+  }
 }
 
 function renderBuildings() {
