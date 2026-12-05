@@ -4,155 +4,437 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UMD Campus Map</title>
+<title>UMD Campus Live</title>
 
-<link rel="stylesheet"
-href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
 <style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
+* { box-sizing: border-box; }
+
+:root {
+  --red: #e21833;
+  --green: #16a34a;
+  --gray: #94a3b8;
+  --dark: #172033;
+  --border: #e2e8f0;
 }
 
-#map {
-  width: 100%;
-  height: 100vh;
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f8fafc;
+  color: var(--dark);
+}
+
+header {
+  height: 70px;
+  background: white;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  background: var(--red);
+  color: white;
+  border-radius: 12px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+h1 {
+  font-size: 19px;
+  margin: 0;
+  letter-spacing: -.5px;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: #64748b;
+  margin-top: 3px;
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.header-button {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 9px 13px;
+  border-radius: 9px;
+  color: var(--dark);
+  font-size: 13px;
+}
+
+.workspace {
+  display: flex;
+  height: calc(100dvh - 70px);
+  position: relative;
 }
 
 #panel {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  width: 310px;
-  max-width: calc(100vw - 45px);
-  max-height: 85vh;
+  width: 355px;
+  flex-shrink: 0;
+  background: white;
+  border-right: 1px solid var(--border);
   overflow-y: auto;
-  background: #303030;
-  color: white;
-  padding: 15px;
-  border-radius: 8px;
-  box-shadow: 0 2px 10px #555;
+  padding: 20px;
   z-index: 1000;
+}
+
+#panel.hidden {
+  display: none;
+}
+
+#map {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+}
+
+.section-label {
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #64748b;
+  margin: 20px 0 12px;
+}
+
+.search {
+  width: 100%;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  outline: none;
   font-size: 14px;
 }
 
-h3 {
-  margin: 0 0 12px;
+.search:focus {
+  border-color: var(--red);
 }
 
-#message, #buildingStatus {
-  font-size: 13px;
-  margin-top: 10px;
-  line-height: 1.6;
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
 }
 
-.dot {
-  display: inline-block;
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  margin-right: 5px;
+.stat {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
 }
 
-.legend-item {
-  margin: 5px 0;
+.stat strong {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 3px;
 }
 
-.small {
-  color: #ccc;
+.stat span {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.green { color: var(--green); }
+.red { color: var(--red); }
+.gray { color: #64748b; }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.filter {
+  padding: 7px 11px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 20px;
   font-size: 12px;
+  color: #475569;
+}
+
+.filter.active {
+  background: var(--dark);
+  color: white;
+  border-color: var(--dark);
+}
+
+select {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 8px;
+  color: var(--dark);
+  font-size: 13px;
+}
+
+.item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 13px;
+  margin-bottom: 8px;
+  transition: .15s;
+  color: var(--dark);
+}
+
+.item:hover {
+  border-color: #94a3b8;
+  background: #f8fafc;
+}
+
+.item-title {
+  font-size: 13px;
+  font-weight: 650;
   line-height: 1.5;
 }
 
-.unmapped-item {
-  padding: 8px 0;
-  border-bottom: 1px solid #555;
+.item-sub {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.5;
+  margin-top: 5px;
 }
 
-#unmapped {
-  max-height: 230px;
-  overflow-y: auto;
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
 }
 
-hr {
+.status {
+  font-size: 11px;
+  font-weight: 650;
+  display: inline-block;
+  margin-top: 6px;
+}
+
+.notice {
+  border-left: 3px solid var(--red);
+}
+
+.legend {
+  position: absolute;
+  bottom: 30px;
+  right: 15px;
+  z-index: 800;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 13px;
+  box-shadow: 0 4px 18px #00000012;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.small {
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.live {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 14px;
+  box-shadow: 0 8px 30px #00000022;
+}
+
+.leaflet-popup-content {
+  font-family: inherit;
+  line-height: 1.6;
+}
+
+.popup-title {
+  font-size: 16px;
+  font-weight: 750;
+  margin-bottom: 8px;
+}
+
+.popup-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #b91c1c !important;
+  font-weight: 650;
+}
+
+.popup-divider {
   border: 0;
-  border-top: 1px solid #666;
-  margin: 12px 0;
+  border-top: 1px solid #e2e8f0;
+  margin: 10px 0;
+}
+
+@media (max-width: 650px) {
+  header {
+    padding: 0 12px;
+  }
+
+  h1 {
+    font-size: 16px;
+  }
+
+  #panel {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: min(340px, 85vw);
+    box-shadow: 5px 0 25px #00000022;
+  }
+
+  .legend {
+    bottom: 25px;
+    right: 8px;
+    font-size: 10px;
+  }
+
+  .live {
+    display: none;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<div id="map"></div>
-
-<div id="panel">
-  <h3>UMD Campus Map</h3>
-
-  <div class="legend-item">
-    <span class="dot" style="background:#e53935"></span>
-    Disturbance location / candidate road segment
+<header>
+  <div class="brand">
+    <div class="logo">M</div>
+    <div>
+      <h1>UMD Campus Live</h1>
+      <div class="subtitle">University of Maryland · College Park</div>
+    </div>
   </div>
 
-  <div class="legend-item">
-    <span class="dot" style="background:#2e7d32"></span>
-    Reported open building
+  <div style="display:flex;align-items:center;gap:12px">
+    <span class="live" id="clock"></span>
+    <button class="header-button" id="togglePanel">☰ Menu</button>
+  </div>
+</header>
+
+<div class="workspace">
+
+  <aside id="panel">
+
+    <input class="search" id="search"
+      placeholder="Search campus..."
+      aria-label="Search campus">
+
+    <div class="section-label">Building overview</div>
+
+    <div class="stats">
+      <div class="stat">
+        <strong class="green" id="openCount">—</strong>
+        <span>Open</span>
+      </div>
+
+      <div class="stat">
+        <strong class="red" id="closedCount">—</strong>
+        <span>Closed</span>
+      </div>
+
+      <div class="stat">
+        <strong class="gray" id="unknownCount">—</strong>
+        <span>Unknown</span>
+      </div>
+    </div>
+
+    <div class="section-label">Campus disturbances</div>
+
+    <div id="message" class="small">
+      Loading disturbances...
+    </div>
+
+    <div class="filters">
+      <button class="filter active" data-notice="active">Current</button>
+      <button class="filter" data-notice="all">All notices</button>
+    </div>
+
+    <div id="noticeList"></div>
+
+    <div class="section-label">Campus buildings</div>
+
+    <select id="category" aria-label="Building category">
+      <option value="all">All building categories</option>
+      <option value="Library">Libraries</option>
+      <option value="Dining Hall">Dining halls</option>
+      <option value="Recreation">Recreation</option>
+      <option value="Academic Building">Academic buildings</option>
+      <option value="Campus Hub">Campus hubs</option>
+      <option value="Health Center">Health centers</option>
+      <option value="Chapel">Chapels</option>
+    </select>
+
+    <div class="filters">
+      <button class="filter active" data-status="all">All</button>
+      <button class="filter" data-status="open">Open</button>
+      <button class="filter" data-status="closed">Closed</button>
+      <button class="filter" data-status="unknown">Unknown</button>
+    </div>
+
+    <div id="buildingStatus" class="small"></div>
+    <div id="buildingList"></div>
+
+    <p class="small">
+      Independent student project. Hours are based on published
+      schedules. Unknown does not mean closed. Verify closures
+      and operating hours with official UMD sources.
+    </p>
+
+    <p class="small" id="lastUpdated"></p>
+
+  </aside>
+
+  <div id="map"></div>
+
+  <div class="legend">
+    <strong>Map legend</strong><br>
+    <span class="dot" style="background:#16a34a"></span>Open building<br>
+    <span class="dot" style="background:#dc2626"></span>Closed building<br>
+    <span class="dot" style="background:#94a3b8"></span>Unknown hours<br>
+    <span class="dot" style="background:#f59e0b"></span>Disturbance<br>
+    <span class="dot" style="background:#64748b"></span>Expired notice
   </div>
 
-  <div class="legend-item">
-    <span class="dot" style="background:#808080"></span>
-    Reported closed building
-  </div>
-
-  <hr>
-
-  <b>Building Status</b>
-
-  <div id="buildingStatus">
-    Loading buildings...
-  </div>
-
-  <p class="small">
-    Building hours and operating statuses may be
-    estimated. Check official sources before visiting.
-  </p>
-
-  <hr>
-
-  <b>Automatic Disturbance Location Status</b>
-
-  <div id="message">
-    Loading disturbances...
-  </div>
-
-  <div id="unmapped"></div>
-
-  <p class="small">
-    Disturbance locations are automatically identified
-    using campus location data.
-  </p>
-
-  <p class="small">
-    Click a marker to zoom in and view details.
-    Disturbance markers indicate reference locations,
-    not exact closure boundaries.
-  </p>
-
-  <p class="small">
-    Use the layer controls to show or hide buildings
-    and disturbances.
-  </p>
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
 <script>
+const TZ = "America/New_York";
 
-// Initialize map
-const map = L.map("map").setView(
-  [38.9875, -76.9420], 15
-);
+const map = L.map("map").setView([38.9875, -76.9420], 15);
 
 L.tileLayer(
   "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
@@ -162,34 +444,37 @@ L.tileLayer(
   }
 ).addTo(map);
 
-// Separate marker panes
 map.createPane("buildingsPane");
 map.getPane("buildingsPane").style.zIndex = 410;
 
 map.createPane("disturbancesPane");
 map.getPane("disturbancesPane").style.zIndex = 420;
 
-// Map layers
 const buildingLayer = L.layerGroup().addTo(map);
-const markerLayer = L.layerGroup().addTo(map);
+const disturbanceLayer = L.layerGroup().addTo(map);
 
-// Layer controls
 L.control.layers(null, {
-  "Campus Buildings": buildingLayer,
-  "Disturbances": markerLayer
+  "Campus buildings": buildingLayer,
+  "Disturbances": disturbanceLayer
 }, {
-  collapsed: false,
-  position: "bottomleft"
+  position: "topright"
 }).addTo(map);
 
-const message = document.getElementById("message");
-const unmappedBox = document.getElementById("unmapped");
-const buildingStatus = document.getElementById("buildingStatus");
-
-let disturbances = [];
 let buildings = [];
+let disturbances = [];
+let buildingFilter = "all";
+let noticeFilter = "active";
+let buildingError = "";
+let noticeError = "";
 
-// Escape HTML for safety
+const $ = id => document.getElementById(id);
+
+const colors = {
+  open: "#16a34a",
+  closed: "#dc2626",
+  unknown: "#94a3b8"
+};
+
 function escapeHTML(value) {
   return String(value ?? "")
     .replace(/&/g, "&amp;")
@@ -199,429 +484,547 @@ function escapeHTML(value) {
     .replace(/'/g, "&#39;");
 }
 
-// Validate coordinates
+function safeURL(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol === "https:") return url.href;
+  } catch {}
+  return "https://umd.edu/";
+}
+
 function hasCoordinates(d) {
-  if (
-    d.lat == null ||
-    d.lng == null ||
-    d.lat === "" ||
-    d.lng === ""
-  ) {
-    return false;
-  }
+  if (d.lat == null || d.lng == null ||
+      d.lat === "" || d.lng === "") return false;
 
   const lat = Number(d.lat);
   const lng = Number(d.lng);
 
-  return (
-    Number.isFinite(lat) &&
+  return Number.isFinite(lat) &&
     Number.isFinite(lng) &&
-    lat >= 38.974 &&
-    lat <= 39.001 &&
-    lng >= -76.960 &&
-    lng <= -76.925
-  );
+    lat >= 38.974 && lat <= 39.001 &&
+    lng >= -76.960 && lng <= -76.925;
 }
 
-// Check whether a disturbance has expired
+function campusDate(date = new Date()) {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    timeZone: TZ,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+  }).formatToParts(date);
+
+  const p = Object.fromEntries(
+    parts.map(x => [x.type, x.value])
+  );
+
+  return `${p.year}-${p.month}-${p.day}`;
+}
+
+function previousDate(date) {
+  const d = new Date(date + "T12:00:00Z");
+  d.setUTCDate(d.getUTCDate() - 1);
+  return d.toISOString().slice(0, 10);
+}
+
+function formatDate(value) {
+  if (!value) return "Unknown";
+
+  const date = new Date(value);
+
+  if (Number.isNaN(date.getTime())) return "Unknown";
+
+  return date.toLocaleString("en-US", {
+    timeZone: TZ,
+    month: "short",
+    day: "numeric",
+    hour: "numeric",
+    minute: "2-digit"
+  }) + " ET";
+}
+
+function evaluateBuilding(b) {
+  const now = Date.now();
+  const today = campusDate();
+  const yesterday = previousDate(today);
+
+  const schedule = Array.isArray(b.schedule)
+    ? b.schedule : [];
+
+  const entry = schedule.find(e => e.date === today);
+  const previous = schedule.find(e => e.date === yesterday);
+
+  const hours = entry
+    ? (entry.label || "See official schedule") +
+      (entry.projected ? " (weekly pattern)" : "")
+    : "Hours unavailable";
+
+  function result(status, reason) {
+    return { status, reason, hours };
+  }
+
+  if (b.weather_closed === true) {
+    return result("unknown", "Campus closure alert");
+  }
+
+  const fetched = Date.parse(b.schedule_fetched_at);
+
+  if (!Number.isFinite(fetched) ||
+      now - fetched > 48 * 60 * 60 * 1000) {
+    return result("unknown", "Schedule unavailable or outdated");
+  }
+
+  for (const day of [previous, entry]) {
+    if (!day || day.kind === "appointment") continue;
+
+    for (const interval of day.intervals || []) {
+      const start = Date.parse(interval[0]);
+      const end = Date.parse(interval[1]);
+
+      if (now >= start && now < end) {
+        return result("open", "Within published hours");
+      }
+    }
+  }
+
+  if (!entry ||
+      ["no_data", "unparsed", "appointment"].includes(entry.kind)) {
+    return result("unknown", "No confirmed hours for today");
+  }
+
+  if (!["open", "closed", "24h"].includes(entry.kind)) {
+    return result("unknown", "Unrecognized schedule");
+  }
+
+  const hour = Number(new Intl.DateTimeFormat("en-US", {
+    timeZone: TZ,
+    hour: "numeric",
+    hourCycle: "h23"
+  }).format(new Date()));
+
+  if (hour < 6 && (!previous ||
+      !["open", "closed", "24h"].includes(previous.kind))) {
+    return result("unknown", "Overnight hours unconfirmed");
+  }
+
+  return result("closed", "Outside published hours");
+}
+
 function isExpired(d) {
-  if (
-    d.status === "expired" ||
-    d.status === "resolved" ||
-    d.status === "completed"
-  ) {
+  if (["expired", "resolved", "completed"].includes(d.status)) {
     return true;
   }
 
-  if (d.end_time) return Date.now() > Date.parse(d.end_time);
-  if (!d.end_date) return false;
+  if (d.end_time && Number.isFinite(Date.parse(d.end_time))) {
+    return Date.now() > Date.parse(d.end_time);
+  }
 
-  const end = new Date(
-    d.end_date + "T23:59:59"
-  );
+  return !!d.end_date && campusDate() > d.end_date;
+}
 
-  return (
-    !isNaN(end.getTime()) &&
-    new Date() > end
+function noticeStatus(d) {
+  if (isExpired(d)) return "Expired";
+
+  if (d.start_time && Number.isFinite(Date.parse(d.start_time))) {
+    if (Date.now() < Date.parse(d.start_time)) return "Upcoming";
+  } else if (d.start_date && campusDate() < d.start_date) {
+    return "Upcoming";
+  }
+
+  if (d.status === "needs_verification") {
+    return "End date unconfirmed";
+  }
+
+  return "Reported disturbance";
+}
+
+function matchesSearch(...values) {
+  const q = $("search").value.trim().toLowerCase();
+
+  return values.some(v =>
+    String(v ?? "").toLowerCase().includes(q)
   );
 }
 
-// ========================================
-// DISTURBANCE MARKERS
-// ========================================
+function focusMarker(marker, layer) {
+  if (!map.hasLayer(layer)) map.addLayer(layer);
 
-function renderMarkers() {
-  markerLayer.clearLayers();
+  if (window.innerWidth <= 650) {
+    $("panel").classList.add("hidden");
+    map.invalidateSize();
+  }
 
-  let mapped = 0;
-  let missing = 0;
+  if (marker instanceof L.Polyline) {
+    map.fitBounds(marker.getBounds(), {
+      padding: [45, 45],
+      maxZoom: 18
+    });
+  } else {
+    map.setView(marker.getLatLng(), 18);
+  }
 
-  const unmapped = [];
+  marker.openPopup();
+}
 
-  disturbances.forEach(function(d) {
-    if (!hasCoordinates(d)) {
-      missing++;
+function renderBuildings() {
+  buildingLayer.clearLayers();
+  $("buildingList").replaceChildren();
 
-      if (!isExpired(d)) {
-        unmapped.push(d);
-      }
+  const counts = { open: 0, closed: 0, unknown: 0 };
+  let visible = 0;
 
-      return;
+  const category = $("category").value;
+
+  const sorted = [...buildings].sort((a, b) =>
+    String(a.name).localeCompare(String(b.name))
+  );
+
+  for (const b of sorted) {
+    const state = evaluateBuilding(b);
+    const status = state.status;
+    const color = colors[status];
+
+    counts[status]++;
+
+    if (buildingFilter !== "all" &&
+        buildingFilter !== status) continue;
+
+    if (category !== "all" &&
+        category !== b.category) continue;
+
+    if (!matchesSearch(b.name, b.code, b.facility, b.category)) {
+      continue;
     }
+
+    visible++;
+
+    const label = status.charAt(0).toUpperCase() + status.slice(1);
+
+    const popup = `
+      <div style="min-width:210px;max-width:280px">
+        <div class="popup-title">${escapeHTML(b.facility || b.name)}</div>
+        <strong style="color:${color}">● ${label}</strong>
+        <hr class="popup-divider">
+        <b>Hours:</b> ${escapeHTML(state.hours)}<br>
+        <b>Category:</b> ${escapeHTML(b.category)}<br>
+        <b>Building code:</b> ${escapeHTML(b.code)}<br>
+        <b>Reason:</b> ${escapeHTML(state.reason)}<br>
+        <b>Updated:</b> ${escapeHTML(formatDate(b.schedule_fetched_at))}
+        <br>
+        <a class="popup-link"
+           href="${escapeHTML(safeURL(b.source_url))}"
+           target="_blank" rel="noopener noreferrer">
+          Official source ↗
+        </a>
+      </div>`;
+
+    let marker = null;
+
+    if (hasCoordinates(b)) {
+      marker = L.circleMarker(
+        [Number(b.lat), Number(b.lng)],
+        {
+          pane: "buildingsPane",
+          radius: 6,
+          color: "#ffffff",
+          weight: 2,
+          fillColor: color,
+          fillOpacity: 1
+        }
+      ).addTo(buildingLayer);
+
+      marker.bindTooltip(escapeHTML(b.name), {
+        direction: "top"
+      });
+
+      marker.bindPopup(popup);
+
+      marker.on("click", () => {
+        focusMarker(marker, buildingLayer);
+      });
+    }
+
+    const card = document.createElement("button");
+    card.className = "item";
+
+    card.innerHTML = `
+      <div class="item-title">
+        ${escapeHTML(b.facility || b.name)}
+      </div>
+      <div class="item-sub">
+        ${escapeHTML(b.category)} · ${escapeHTML(b.code)}
+      </div>
+      <div class="status" style="color:${color}">
+        ● ${label}
+      </div>
+      <div class="item-sub">${escapeHTML(state.hours)}</div>
+      ${marker ? "" : '<div class="small">Location unavailable</div>'}
+    `;
+
+    if (marker) {
+      card.onclick = () => focusMarker(marker, buildingLayer);
+    } else {
+      card.disabled = true;
+    }
+
+    $("buildingList").appendChild(card);
+  }
+
+  $("openCount").textContent = counts.open;
+  $("closedCount").textContent = counts.closed;
+  $("unknownCount").textContent = counts.unknown;
+
+  $("buildingStatus").textContent = buildingError ||
+    `${visible} of ${buildings.length} buildings shown`;
+
+  if (!visible) {
+    $("buildingList").textContent = "No matching buildings.";
+  }
+}
+
+function renderDisturbances() {
+  disturbanceLayer.clearLayers();
+  $("noticeList").replaceChildren();
+
+  let current = 0;
+  let unmapped = 0;
+
+  for (const d of disturbances) {
+    const expired = isExpired(d);
+
+    if (!expired) current++;
+
+    if (!hasCoordinates(d) && !expired) unmapped++;
+
+    if (noticeFilter === "active" && expired) continue;
+
+    if (!matchesSearch(d.name, d.area, d.type, d.description)) {
+      continue;
+    }
+
+    const color = expired ? "#64748b" : "#f59e0b";
+    const status = noticeStatus(d);
 
     const line = Array.isArray(d.road_line) &&
       d.road_line.length >= 2 &&
       d.road_line.every(p =>
         Array.isArray(p) &&
-        hasCoordinates({lat:p[0],lng:p[1]})
+        hasCoordinates({ lat: p[0], lng: p[1] })
       );
 
-    const marker = line
-      ? L.polyline(d.road_line, {
+    let marker = null;
+
+    if (line) {
+      marker = L.polyline(d.road_line, {
+        pane: "disturbancesPane",
+        color,
+        weight: 7,
+        opacity: .9,
+        dashArray: "9 5"
+      }).addTo(disturbanceLayer);
+
+    } else if (hasCoordinates(d)) {
+      marker = L.circleMarker(
+        [Number(d.lat), Number(d.lng)],
+        {
           pane: "disturbancesPane",
-          color: isExpired(d) ? "#808080" : "#e53935",
-          weight: 7,
-          dashArray: "8 5"
-        }).addTo(markerLayer)
-      : L.circleMarker(
-          [Number(d.lat), Number(d.lng)],
-          {
-            pane: "disturbancesPane",
-            radius: 9,
-            color: "#333",
-            weight: 1,
-            fillColor: isExpired(d) ? "#808080" : "#e53935",
-            fillOpacity: 0.9
-          }
-        ).addTo(markerLayer);
+          radius: 10,
+          color: "#ffffff",
+          weight: 2,
+          fillColor: color,
+          fillOpacity: 1
+        }
+      ).addTo(disturbanceLayer);
+    }
 
-    const name = escapeHTML(d.name);
-    const type = escapeHTML(d.type);
-    const area = escapeHTML(d.area);
-    const description = escapeHTML(d.description);
+    const start = d.start_time
+      ? formatDate(d.start_time)
+      : d.start_date || "Unknown";
 
-    const start = escapeHTML(
-      d.start_time
-        ? new Date(d.start_time).toLocaleString("en-US", {
-            timeZone: "America/New_York"
-          }) + " ET"
-        : d.start_date || "Unknown"
-    );
+    const end = d.end_time
+      ? formatDate(d.end_time)
+      : d.end_date || "Unknown";
 
-    const end = escapeHTML(
-      d.end_time
-        ? new Date(d.end_time).toLocaleString("en-US", {
-            timeZone: "America/New_York"
-          }) + " ET"
-        : d.end_date || "Unknown"
-    );
-
-    const status = isExpired(d)
-      ? "Completed / expired"
-      : d.status === "upcoming"
-        ? "Upcoming"
-        : d.status === "needs_verification"
-          ? "End date not confirmed"
-          : "Reported disturbance";
-
-    const sourceUrl =
-      typeof d.source_url === "string" &&
-      d.source_url.startsWith(
-        "https://facilities.umd.edu/"
-      )
-        ? d.source_url
-        : "https://facilities.umd.edu/info-resources/service-impacts";
-
-    marker.bindPopup(`
-      <div style="min-width:210px;max-width:290px">
-        <strong>${name}</strong>
-        <hr>
-        <b>Type:</b> ${type}<br>
-        <b>Area:</b> ${area}<br>
-        <b>Description:</b> ${description}<br>
-        <b>Start:</b> ${start}<br>
-        <b>End:</b> ${end}<br>
-        <b>Status:</b> ${status}<br><br>
-
-        <small>
+    const popup = `
+      <div style="min-width:220px;max-width:300px">
+        <div class="popup-title">${escapeHTML(d.name)}</div>
+        <strong style="color:${color}">${escapeHTML(status)}</strong>
+        <hr class="popup-divider">
+        <b>Type:</b> ${escapeHTML(d.type)}<br>
+        <b>Area:</b> ${escapeHTML(d.area)}<br>
+        <b>Start:</b> ${escapeHTML(start)}<br>
+        <b>End:</b> ${escapeHTML(end)}<br><br>
+        ${escapeHTML(d.description)}
+        <hr class="popup-divider">
+        <div class="small">
           ${line
-            ? "Candidate road segment — verify boundaries."
-            : "Reference location, not an exact closure boundary."
-          }<br>
-
+            ? "Candidate road segment. Verify exact boundaries."
+            : "Reference location, not an exact closure boundary."}
           ${d.ai_findings
-            ? "AI cross-check (unverified): " +
+            ? "<br>AI cross-check (unverified): " +
               escapeHTML(d.ai_findings)
-            : ""
-          }
-        </small>
-
-        <br><br>
-
-        <a href="${escapeHTML(sourceUrl)}"
-           target="_blank"
-           rel="noopener noreferrer">
-          Official UMD notice
+            : ""}
+        </div>
+        <a class="popup-link"
+           href="${escapeHTML(safeURL(d.source_url))}"
+           target="_blank" rel="noopener noreferrer">
+          Official notice ↗
         </a>
-      </div>
-    `);
+      </div>`;
 
-    marker.on("click", function() {
-      if (line) {
-        map.fitBounds(marker.getBounds(), {
-          padding: [30,30],
-          maxZoom: 18
-        });
-        return;
-      }
+    if (marker) {
+      marker.bindPopup(popup);
 
-      map.flyTo(marker.getLatLng(), 18, {
-        animate: true,
-        duration: 1.2
+      marker.on("click", () => {
+        focusMarker(marker, disturbanceLayer);
       });
-    });
-
-    mapped++;
-  });
-
-  message.textContent =
-    "Total notices: " + disturbances.length +
-    " | Mapped: " + mapped +
-    " | Missing coordinates: " + missing +
-    " | Last loaded: " +
-    new Date().toLocaleTimeString();
-
-  unmappedBox.innerHTML = unmapped.length
-    ? "<hr><b>Not pinned (location unclear)</b>" +
-      unmapped.map(function(d) {
-        return `
-          <div class="unmapped-item">
-            <b>${escapeHTML(d.name)}</b>
-            <div class="small">
-              ${escapeHTML(d.type)}
-            </div>
-          </div>
-        `;
-      }).join("")
-    : "";
-}
-
-// ========================================
-// BUILDING MARKERS
-// ========================================
-
-function renderBuildings() {
-  buildingLayer.clearLayers();
-
-  let open = 0;
-  let closed = 0;
-  let missing = 0;
-  let unknown = 0;
-
-  buildings.forEach(function(b) {
-
-    if (!hasCoordinates(b)) {
-      missing++;
-      return;
     }
 
-    const isOpen = b.is_open === true;
-    const isClosed = b.is_open === false;
+    const card = document.createElement("button");
+    card.className = "item notice";
+    card.style.borderLeftColor = color;
 
-    if (isOpen) open++;
-    else if (isClosed) closed++;
-    else unknown++;
-
-    const color = isOpen
-      ? "#2e7d32"
-      : "#808080";
-
-    const status = isOpen
-      ? "Reported open"
-      : isClosed
-        ? "Reported closed"
-        : "Unknown";
-
-    const marker = L.circleMarker(
-      [Number(b.lat), Number(b.lng)],
-      {
-        pane: "buildingsPane",
-        radius: 6,
-        color: "#333",
-        weight: 1,
-        fillColor: color,
-        fillOpacity: 0.9
-      }
-    ).addTo(buildingLayer);
-
-    const sourceUrl =
-      typeof b.source_url === "string" &&
-      b.source_url.startsWith("https://")
-        ? b.source_url
-        : "https://umd.edu/";
-
-    const updatedDate = new Date(b.updated_at);
-
-    const updated = Number.isNaN(updatedDate.getTime())
-      ? "Unknown"
-      : updatedDate.toLocaleString("en-US", {
-          timeZone: "America/New_York"
-        }) + " ET";
-
-    marker.bindTooltip(
-      escapeHTML(b.name),
-      {
-        direction: "top"
-      }
-    );
-
-    marker.bindPopup(`
-      <div style="min-width:210px;max-width:290px">
-
-        <strong>${escapeHTML(b.name)}</strong>
-
-        <hr>
-
-        <b>Building code:</b>
-        ${escapeHTML(b.code)}<br>
-
-        <b>Category:</b>
-        ${escapeHTML(b.category)}<br>
-
-        <b>Status:</b>
-        <span style="color:${color};font-weight:bold">
-          ${status}
-        </span><br>
-
-        <b>Hours:</b>
-        ${escapeHTML(b.hours || "Unknown")}<br>
-
-        <b>Reason:</b>
-        ${escapeHTML(b.status_reason)}<br>
-
-        <b>Campus closure:</b>
-        ${b.weather_closed === true
-          ? "Closure reported"
-          : "No closure detected"}<br>
-
-        <b>Updated:</b>
-        ${escapeHTML(updated)}
-
-        <br><br>
-
-        <small>
-          Hours and operating status may be estimated
-          or outdated. Verify using the official source.
-        </small>
-
-        <br><br>
-
-        <a href="${escapeHTML(sourceUrl)}"
-           target="_blank"
-           rel="noopener noreferrer">
-          Official source
-        </a>
-
+    card.innerHTML = `
+      <div class="item-title">${escapeHTML(d.name)}</div>
+      <div class="item-sub">${escapeHTML(d.area || d.type)}</div>
+      <div class="status" style="color:${color}">
+        ● ${escapeHTML(status)}
       </div>
-    `);
+      <div class="item-sub">Until: ${escapeHTML(end)}</div>
+      ${marker ? "" : '<div class="small">Location unclear · View notice</div>'}
+    `;
 
-    marker.on("click", function() {
-      map.flyTo(marker.getLatLng(), 18, {
-        animate: true,
-        duration: 1.2
-      });
-    });
+    card.onclick = () => {
+      if (marker) {
+        focusMarker(marker, disturbanceLayer);
+      } else {
+        window.open(safeURL(d.source_url), "_blank", "noopener,noreferrer");
+      }
+    };
 
-  });
+    $("noticeList").appendChild(card);
+  }
 
-  buildingStatus.innerHTML =
-    "Total buildings: " + buildings.length +
-    "<br>Reported open: " + open +
-    "<br>Reported closed: " + closed +
-    "<br>Unknown status: " + unknown +
-    "<br>Missing coordinates: " + missing +
-    "<br>Last loaded: " +
-    escapeHTML(new Date().toLocaleTimeString());
-}
+  $("message").textContent = noticeError ||
+    `${current} current notices · ${unmapped} unpinned`;
 
-// ========================================
-// LOAD DISTURBANCE DATA
-// ========================================
-
-async function loadDisturbances() {
-  try {
-    const response = await fetch(
-      "./disturbances.json?t=" + Date.now(),
-      { cache: "no-store" }
-    );
-
-    if (!response.ok) {
-      throw new Error("HTTP " + response.status);
-    }
-
-    const data = await response.json();
-
-    if (!Array.isArray(data)) {
-      throw new Error("Expected a JSON array");
-    }
-
-    disturbances = data;
-    renderMarkers();
-
-  } catch (error) {
-    console.error(error);
-
-    message.textContent =
-      "Could not load disturbances.json: " +
-      error.message;
+  if (!$("noticeList").children.length) {
+    $("noticeList").textContent = "No matching notices.";
   }
 }
 
-// ========================================
-// LOAD BUILDING DATA
-// ========================================
+function renderAll() {
+  renderBuildings();
+  renderDisturbances();
+}
 
-async function loadBuildings() {
-  try {
-    const response = await fetch(
-      "./buildings.json?t=" + Date.now(),
-      { cache: "no-store" }
+async function fetchData(file) {
+  const response = await fetch(
+    `./${file}?t=${Date.now()}`,
+    { cache: "no-store" }
+  );
+
+  if (!response.ok) {
+    throw new Error(`HTTP ${response.status}`);
+  }
+
+  const data = await response.json();
+
+  if (!Array.isArray(data)) {
+    throw new Error("Invalid JSON format");
+  }
+
+  return data;
+}
+
+async function refreshData() {
+  const results = await Promise.allSettled([
+    fetchData("buildings.json"),
+    fetchData("disturbances.json")
+  ]);
+
+  if (results[0].status === "fulfilled") {
+    buildings = results[0].value;
+    buildingError = "";
+  } else {
+    buildingError = "Building data refresh failed.";
+    console.error(results[0].reason);
+  }
+
+  if (results[1].status === "fulfilled") {
+    disturbances = results[1].value;
+    noticeError = "";
+  } else {
+    noticeError = "Disturbance data refresh failed.";
+    console.error(results[1].reason);
+  }
+
+  renderAll();
+
+  $("lastUpdated").textContent =
+    "Last refresh attempt: " + formatDate(new Date());
+}
+
+function updateClock() {
+  $("clock").textContent = new Date().toLocaleTimeString("en-US", {
+    timeZone: TZ,
+    hour: "numeric",
+    minute: "2-digit"
+  }) + " ET";
+}
+
+$("togglePanel").onclick = () => {
+  $("panel").classList.toggle("hidden");
+  map.invalidateSize();
+};
+
+$("search").addEventListener("input", renderAll);
+$("category").addEventListener("change", renderBuildings);
+
+document.querySelectorAll("[data-status]").forEach(button => {
+  button.onclick = () => {
+    buildingFilter = button.dataset.status;
+
+    document.querySelectorAll("[data-status]").forEach(b =>
+      b.classList.toggle("active", b === button)
     );
 
-    if (!response.ok) {
-      throw new Error("HTTP " + response.status);
-    }
-
-    const data = await response.json();
-
-    if (!Array.isArray(data)) {
-      throw new Error("Expected a JSON array");
-    }
-
-    buildings = data;
     renderBuildings();
+  };
+});
 
-  } catch (error) {
-    console.error(error);
+document.querySelectorAll("[data-notice]").forEach(button => {
+  button.onclick = () => {
+    noticeFilter = button.dataset.notice;
 
-    buildingStatus.textContent =
-      "Could not load buildings.json: " +
-      error.message;
-  }
+    document.querySelectorAll("[data-notice]").forEach(b =>
+      b.classList.toggle("active", b === button)
+    );
+
+    renderDisturbances();
+  };
+});
+
+if (window.innerWidth <= 650) {
+  $("panel").classList.add("hidden");
+  map.invalidateSize();
 }
 
-// ========================================
-// AUTOMATIC REFRESH
-// ========================================
+updateClock();
+refreshData();
 
-loadDisturbances();
-loadBuildings();
+// Recalculate statuses every minute.
+setInterval(() => {
+  updateClock();
 
-// Refresh both datasets every 5 minutes
-setInterval(loadDisturbances, 300000);
-setInterval(loadBuildings, 300000);
+  // Avoid interrupting someone reading a popup.
+  if (!map._popup || !map._popup.isOpen()) {
+    renderAll();
+  }
+}, 60000);
+
+// Reload published data every five minutes.
+setInterval(refreshData, 300000);
 
 </script>
-
 </body>
 </html>
