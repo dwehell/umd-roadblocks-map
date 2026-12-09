@@ -490,7 +490,7 @@ header .brand,header button{pointer-events:auto}.logo{display:none}h1{font-size:
 <label for="reportType">Disturbance type</label><select id="reportType"><option>Road closure</option><option>Sidewalk closure</option><option>Construction</option><option>Campus event</option><option>Other</option></select>
 <label for="reportDescription">Description</label><textarea id="reportDescription" rows="3" maxlength="500" required placeholder="What is happening?"></textarea>
 <label for="reportEnd">Expected end date (optional)</label><input id="reportEnd" type="date">
-<p class="small">Reports are reviewed before publication. Do not include personal information.</p>
+<p class="small">Reports are published immediately and are not independently verified. Do not include personal information.</p>
 <button id="reportSubmit" type="submit" disabled>Submit report</button><p id="reportFeedback" class="small" role="status"></p>
 </form></section>
 
@@ -942,7 +942,7 @@ function renderDisturbances() {
     }
 
     const color = expired ? "#64748b" : d.community ? "#eab308" : "#f02b38";
-    const status = d.community ? (expired ? "Expired community report" : "Community report · reviewed") : noticeStatus(d);
+    const status = d.community ? (expired ? "Expired community report" : "Community report · unverified") : noticeStatus(d);
 
     const line = Array.isArray(d.road_line) &&
       d.road_line.length >= 2 &&
@@ -1166,7 +1166,7 @@ $("cancelReport").onclick=closeReport;
 $("pickLocation").onclick=()=>{picking=true;map.closePopup();map.getContainer().classList.add("picking");$("reportLocation").textContent="Tap a location on the map.";if(innerWidth<=650){$("panel").classList.add("hidden");$("reportPanel").hidden=true;$("reportButton").hidden=false;$("reportButton").textContent="Cancel selection";}};
 map.on("click",e=>{if(!picking)return;const point={lat:e.latlng.lat,lng:e.latlng.lng};if(!hasCoordinates(point)){ $("reportLocation").textContent="Choose a location within campus.";return;}reportPoint=point;if(reportPin)reportPin.remove();reportPin=L.circleMarker(e.latlng,{radius:9,color:"white",weight:3,fillColor:"#007aff",fillOpacity:1,interactive:false}).addTo(map);stopPicking();$("reportPanel").hidden=false;$("reportButton").hidden=true;$("reportButton").textContent="+ Report";$("reportLocation").textContent=`Selected: ${point.lat.toFixed(5)}, ${point.lng.toFixed(5)}`;$("reportSubmit").disabled=false;});
 $("reportButton").addEventListener("click",()=>{if(picking){stopPicking();$("reportButton").textContent="+ Report";}});
-$("reportForm").onsubmit=async e=>{e.preventDefault();if(sending||!reportPoint)return;const description=$("reportDescription").value.trim();if(!description)return; sending=true;$("reportSubmit").disabled=true;$("reportFeedback").textContent="Submitting…";try{const response=await fetch(REPORT_API,{method:"POST",headers:{"Content-Type":"text/plain;charset=UTF-8"},credentials:"omit",body:JSON.stringify({...reportPoint,type:$("reportType").value,description,end_date:$("reportEnd").value})});const result=await response.json();if(!response.ok||!result.success)throw Error("Rejected");$("reportFeedback").textContent="Report submitted for review!";$("reportForm").reset();reportPoint=null;if(reportPin)reportPin.remove();reportPin=null;$("reportLocation").textContent="Select a location for another report.";}catch(error){$("reportFeedback").textContent="Could not confirm submission. Check with the team before retrying.";console.error(error);}finally{sending=false;$("reportSubmit").disabled=!reportPoint;}};
+$("reportForm").onsubmit=async e=>{e.preventDefault();if(sending||!reportPoint)return;const description=$("reportDescription").value.trim();if(!description)return; sending=true;$("reportSubmit").disabled=true;$("reportFeedback").textContent="Submitting…";try{const response=await fetch(REPORT_API,{method:"POST",headers:{"Content-Type":"text/plain;charset=UTF-8"},credentials:"omit",body:JSON.stringify({...reportPoint,type:$("reportType").value,description,end_date:$("reportEnd").value})});const result=await response.json();if(!response.ok||!result.success)throw Error("Rejected");$("reportFeedback").textContent="Report published!";$("reportForm").reset();reportPoint=null;if(reportPin)reportPin.remove();reportPin=null;$("reportLocation").textContent="Select a location for another report.";await refreshData();}catch(error){$("reportFeedback").textContent="Could not confirm submission. Check with the team before retrying.";console.error(error);}finally{sending=false;$("reportSubmit").disabled=!reportPoint;}};
 
 updateClock();
 refreshData();
