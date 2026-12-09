@@ -502,6 +502,7 @@ header .brand,header button{pointer-events:auto}.logo{display:none}h1{font-size:
     <span class="dot" style="background:#f57c00"></span>Estimated closed<br>
     <span class="dot" style="background:#8e8e93"></span>Unknown hours<br>
     <span class="dot" style="background:#f02b38"></span>Disturbance<br>
+    <span class="dot" style="background:#eab308"></span>User-reported disturbance<br>
     <span class="dot" style="background:#64748b"></span>Expired notice
     <hr class="popup-divider"><strong>Building icons</strong><br>
     <span class="dot" style="background:#245b9e"></span>Academic<br>
@@ -940,7 +941,7 @@ function renderDisturbances() {
       continue;
     }
 
-    const color = expired ? "#64748b" : "#f02b38";
+    const color = expired ? "#64748b" : d.community ? "#eab308" : "#f02b38";
     const status = d.community ? (expired ? "Expired community report" : "Community report · reviewed") : noticeStatus(d);
 
     const line = Array.isArray(d.road_line) &&
