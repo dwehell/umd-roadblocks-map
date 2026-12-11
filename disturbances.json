@@ -84,11 +84,11 @@
     "ai_input_hash": "01bf5e8d5df78aac",
     "line_confidence": null,
     "line_method": null,
-    "geometry_notes": "no closed road identified",
+    "geometry_notes": "notice finished; not analysed",
     "needs_review": true,
     "coordinate_source": "approximate_building_location",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "active"
+    "status": "expired"
   },
   {
     "id": "672b2c7cd0732dbc",
