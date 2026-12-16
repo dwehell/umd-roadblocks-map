@@ -226,6 +226,96 @@
     "status": "active"
   },
   {
+    "id": "e4bab3b50c54cc78",
+    "name": "Yale Avenue",
+    "area": "From Greek House 10 to Rossborough Lane",
+    "lat": 38.9850687,
+    "lng": -76.9341613,
+    "candidate_lat": 38.9850687,
+    "candidate_lng": -76.9341613,
+    "road_line": [
+      [
+        38.9852181,
+        -76.9340864
+      ],
+      [
+        38.9851655,
+        -76.9341076
+      ],
+      [
+        38.9851375,
+        -76.9341238
+      ],
+      [
+        38.9851092,
+        -76.9341409
+      ],
+      [
+        38.9850687,
+        -76.9341613
+      ],
+      [
+        38.9849223,
+        -76.9342353
+      ],
+      [
+        38.984808,
+        -76.934293
+      ],
+      [
+        38.98478,
+        -76.934285
+      ],
+      [
+        38.984752,
+        -76.934268
+      ]
+    ],
+    "road": "Yale Avenue",
+    "from_road": "Greek House 10",
+    "to_road": "Rossborough Lane",
+    "type": "Sidewalk Closures, Partial Roadway Closure, Parking Lot Closures",
+    "description": "There will be closures to the sidewalk areas, parking lots, and a partial closure of the roadway along Yale Avenue to accommodate construction activities occurring in this area.",
+    "impact_type": "Planned",
+    "start_date": "2026-12-22",
+    "end_date": "2027-04-30",
+    "start_time": "2026-12-22T09:00:00-05:00",
+    "end_time": "2027-04-30T17:00:00-04:00",
+    "original_start": "12-22-2026  9:00 am",
+    "original_end": "04-30-2027  5:00 pm",
+    "ai_findings": "Yale Avenue has sidewalk closures, a partial roadway closure, and parking lot closures from Greek House 10 to Rossborough Lane.",
+    "ai_grounded": false,
+    "ai_result": {
+      "kind": "roadway",
+      "road": "Yale Avenue",
+      "from": {
+        "text": "Greek House 10",
+        "roads": []
+      },
+      "to": {
+        "text": "Rossborough Lane",
+        "roads": [
+          "Rossborough Lane"
+        ]
+      },
+      "landmarks": [
+        "Greek House 10",
+        "Rossborough Lane"
+      ],
+      "findings": "Yale Avenue has sidewalk closures, a partial roadway closure, and parking lot closures from Greek House 10 to Rossborough Lane.",
+      "conflicts": "",
+      "dropped": []
+    },
+    "ai_input_hash": "6a4c738de8dc9ebd",
+    "line_confidence": "low",
+    "line_method": "osm_construction_stretch_from_one_anchor",
+    "geometry_notes": "from: landmark_not_found; to: primary_cross_road; only one end resolved; used OSM highway=construction stretch (56 m)",
+    "needs_review": true,
+    "coordinate_source": "osm_candidate_segment",
+    "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
+    "status": "upcoming"
+  },
+  {
     "id": "fa23ba9d9b8809df",
     "name": "Terrapin Trail Garage Pedestrian Bridge Closure",
     "area": "Pedestrian Bridge over Campus Creek between Terrapin Trail Garage and Parking Lot SS1",
