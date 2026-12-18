@@ -220,9 +220,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "FDA",
@@ -242,7 +242,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "AVW",
@@ -287,9 +287,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SSU",
@@ -479,9 +479,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://stamp.umd.edu/visit/hours_operation",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "ANS",
@@ -526,9 +526,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "ARC",
@@ -741,9 +741,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "ASY",
@@ -752,9 +752,9 @@
     "facility": "Art Library",
     "lat": 38.98528145,
     "lng": -76.9478947752967,
-    "is_open": true,
+    "is_open": false,
     "weather_closed": false,
-    "status_reason": "Inside published hours",
+    "status_reason": "Outside published hours",
     "hours": "11am – 4pm",
     "hours_evidence": "Art Library: parsed from https://umd.libcal.com/hours",
     "hours_status": "official_schedule",
@@ -981,9 +981,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "EDU",
@@ -1028,9 +1028,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "BPS",
@@ -1075,9 +1075,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "BRB",
@@ -1122,9 +1122,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "CCC",
@@ -1144,7 +1144,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "CHE",
@@ -1189,9 +1189,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "CHM",
@@ -1236,9 +1236,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "PAC",
@@ -1486,9 +1486,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "COL",
@@ -1508,7 +1508,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "CSI",
@@ -1553,9 +1553,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "CSS",
@@ -1600,9 +1600,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "ESJ",
@@ -1647,9 +1647,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "EAB",
@@ -1694,9 +1694,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "EGL",
@@ -1741,9 +1741,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "CRC",
@@ -1917,9 +1917,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1321604209",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "GEO",
@@ -1964,9 +1964,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "HJP",
@@ -2011,9 +2011,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "HAR",
@@ -2033,7 +2033,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "HZF",
@@ -2053,7 +2053,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "HBK",
@@ -2311,9 +2311,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "ITV",
@@ -2333,7 +2333,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "JMP",
@@ -2378,9 +2378,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "KEB",
@@ -2425,9 +2425,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "MTH",
@@ -2670,9 +2670,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "MCK",
@@ -2935,9 +2935,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "MKM",
@@ -2957,7 +2957,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "MEM",
@@ -3002,9 +3002,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://stamp.umd.edu/visit/memorial_chapel",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "MCB",
@@ -3049,9 +3049,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "MOR",
@@ -3096,9 +3096,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "NCC",
@@ -3118,7 +3118,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "PHY",
@@ -3163,9 +3163,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "PLS",
@@ -3210,9 +3210,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "ARM",
@@ -3273,9 +3273,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://recwell.umd.edu/reckord-armory",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "RIT",
@@ -3419,9 +3419,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1348172338",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SCUB 1",
@@ -3441,7 +3441,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SCUB 2",
@@ -3461,7 +3461,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SCUB 3",
@@ -3481,7 +3481,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SCUB 4",
@@ -3501,7 +3501,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SPH",
@@ -3546,9 +3546,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SHM",
@@ -3593,9 +3593,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SHR",
@@ -3640,9 +3640,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SKN",
@@ -3687,9 +3687,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SDH",
@@ -3917,9 +3917,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SYM",
@@ -3964,9 +3964,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "TLF",
@@ -4011,9 +4011,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "TWS",
@@ -4058,9 +4058,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "TUR",
@@ -4080,7 +4080,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "ICC",
@@ -4100,7 +4100,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "SFSC",
@@ -4120,7 +4120,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "UHC",
@@ -4181,9 +4181,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://health.umd.edu/your-visit/hours-and-location",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "WTU",
@@ -4203,7 +4203,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "WDS",
@@ -4248,9 +4248,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   },
   {
     "code": "YAH",
@@ -4478,8 +4478,8 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-18T12:06:32.470077-05:00",
+    "schedule_fetched_at": "2026-12-18T16:26:32.110164-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-18T12:06:32.470077-05:00"
+    "updated_at": "2026-12-18T16:26:32.110164-05:00"
   }
 ]
