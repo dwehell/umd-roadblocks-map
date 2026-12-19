@@ -6,9 +6,9 @@
     "facility": "251 North Dining Hall",
     "lat": 38.9937,
     "lng": -76.9493,
-    "is_open": false,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "Outside published hours",
+    "status_reason": "Inside published hours",
     "hours": "8am – 7pm",
     "hours_evidence": "251 North Dining Hall: parsed from https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338 (dated meal periods)",
     "hours_status": "official_schedule",
@@ -215,9 +215,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "FDA",
@@ -237,7 +237,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "AVW",
@@ -269,9 +269,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SSU",
@@ -280,9 +280,9 @@
     "facility": "Stamp Student Union",
     "lat": 38.98816455,
     "lng": -76.9447218233957,
-    "is_open": false,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "Outside published hours",
+    "status_reason": "Inside published hours",
     "hours": "8am to 1:30am",
     "hours_evidence": "Stamp Student Union: parsed from https://stamp.umd.edu/visit/hours_operation (Published fall 2026 schedule and listed exceptions)",
     "hours_status": "official_schedule",
@@ -448,9 +448,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://stamp.umd.edu/visit/hours_operation",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "ANS",
@@ -482,9 +482,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "ARC",
@@ -692,9 +692,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "ASY",
@@ -927,9 +927,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "EDU",
@@ -961,9 +961,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "BPS",
@@ -995,9 +995,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "BRB",
@@ -1029,9 +1029,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "CCC",
@@ -1051,7 +1051,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "CHE",
@@ -1083,9 +1083,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "CHM",
@@ -1117,9 +1117,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "PAC",
@@ -1362,9 +1362,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "COL",
@@ -1384,7 +1384,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "CSI",
@@ -1416,9 +1416,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "CSS",
@@ -1450,9 +1450,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "ESJ",
@@ -1484,9 +1484,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "EAB",
@@ -1518,9 +1518,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "EGL",
@@ -1552,9 +1552,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "CRC",
@@ -1563,9 +1563,9 @@
     "facility": "Eppley Recreation Center",
     "lat": 38.99358165,
     "lng": -76.9452703132821,
-    "is_open": false,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "*",
+    "status_reason": "Inside published hours",
     "hours": "8am to 8pm*",
     "hours_evidence": "Eppley Recreation Center: parsed from https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1321604209 (Official RecWell dated Google Sheet)",
     "hours_status": "official_schedule",
@@ -1715,9 +1715,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1321604209",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "GEO",
@@ -1749,9 +1749,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "HJP",
@@ -1783,9 +1783,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "HAR",
@@ -1805,7 +1805,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "HZF",
@@ -1825,7 +1825,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "HBK",
@@ -2078,9 +2078,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "ITV",
@@ -2100,7 +2100,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "JMP",
@@ -2132,9 +2132,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "KEB",
@@ -2166,9 +2166,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "MTH",
@@ -2406,9 +2406,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "MCK",
@@ -2417,9 +2417,9 @@
     "facility": "McKeldin Library",
     "lat": 38.98598155,
     "lng": -76.9451004712142,
-    "is_open": false,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "Outside published hours",
+    "status_reason": "Inside published hours",
     "hours": "10am – 11pm",
     "hours_evidence": "McKeldin Library: parsed from https://umd.libcal.com/hours",
     "hours_status": "official_schedule",
@@ -2666,9 +2666,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "MKM",
@@ -2688,7 +2688,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "MEM",
@@ -2720,9 +2720,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://stamp.umd.edu/visit/memorial_chapel",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "MCB",
@@ -2754,9 +2754,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "MOR",
@@ -2788,9 +2788,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "NCC",
@@ -2810,7 +2810,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "PHY",
@@ -2842,9 +2842,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "PLS",
@@ -2876,9 +2876,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "ARM",
@@ -2926,9 +2926,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://recwell.umd.edu/reckord-armory",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "RIT",
@@ -3059,9 +3059,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1348172338",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SCUB 1",
@@ -3081,7 +3081,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SCUB 2",
@@ -3101,7 +3101,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SCUB 3",
@@ -3121,7 +3121,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SCUB 4",
@@ -3141,7 +3141,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SPH",
@@ -3173,9 +3173,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SHM",
@@ -3207,9 +3207,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SHR",
@@ -3241,9 +3241,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SKN",
@@ -3275,9 +3275,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SDH",
@@ -3286,9 +3286,9 @@
     "facility": "South Campus Dining Hall",
     "lat": 38.983048,
     "lng": -76.9436837393588,
-    "is_open": false,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "Outside published hours",
+    "status_reason": "Inside published hours",
     "hours": "8am – 9pm",
     "hours_evidence": "South Campus Dining Hall: parsed from https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338 (dated meal periods)",
     "hours_status": "official_schedule",
@@ -3500,9 +3500,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SYM",
@@ -3534,9 +3534,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "TLF",
@@ -3568,9 +3568,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "TWS",
@@ -3602,9 +3602,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "TUR",
@@ -3624,7 +3624,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "ICC",
@@ -3644,7 +3644,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "SFSC",
@@ -3664,7 +3664,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "UHC",
@@ -3712,9 +3712,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://health.umd.edu/your-visit/hours-and-location",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "WTU",
@@ -3734,7 +3734,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "WDS",
@@ -3766,9 +3766,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   },
   {
     "code": "YAH",
@@ -3777,9 +3777,9 @@
     "facility": "Yahentamitsi Dining Hall",
     "lat": 38.9918,
     "lng": -76.9437,
-    "is_open": false,
+    "is_open": true,
     "weather_closed": false,
-    "status_reason": "Outside published hours",
+    "status_reason": "Inside published hours",
     "hours": "8am – 9pm",
     "hours_evidence": "Yahentamitsi Dining Hall: parsed from https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338 (dated meal periods)",
     "hours_status": "official_schedule",
@@ -3991,8 +3991,8 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T06:14:37.585334-05:00",
+    "schedule_fetched_at": "2026-12-19T11:15:49.371714-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-19T06:14:37.585334-05:00"
+    "updated_at": "2026-12-19T11:15:49.371714-05:00"
   }
 ]
