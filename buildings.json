@@ -15,19 +15,6 @@
     "hours_unknown_reason": null,
     "schedule": [
       {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "8am – 7pm",
-        "intervals": [
-          [
-            "2026-12-18T08:00:00-05:00",
-            "2026-12-18T19:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": false
-      },
-      {
         "date": "2026-12-19",
         "kind": "open",
         "label": "8am – 7pm",
@@ -212,12 +199,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "FDA",
@@ -237,7 +232,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "AVW",
@@ -248,30 +243,16 @@
     "lng": -76.9363418604721,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SSU",
@@ -280,27 +261,14 @@
     "facility": "Stamp Student Union",
     "lat": 38.98816455,
     "lng": -76.9447218233957,
-    "is_open": true,
+    "is_open": false,
     "weather_closed": false,
-    "status_reason": "Inside published hours",
-    "hours": "8am to 1:30am",
+    "status_reason": "Outside published hours",
+    "hours": "11am to midnight",
     "hours_evidence": "Stamp Student Union: parsed from https://stamp.umd.edu/visit/hours_operation (Published fall 2026 schedule and listed exceptions)",
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 1:30am",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-19T01:30:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "open",
@@ -448,9 +416,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://stamp.umd.edu/visit/hours_operation",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "ANS",
@@ -461,30 +429,16 @@
     "lng": -76.9394592785606,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "ARC",
@@ -501,14 +455,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "closed",
-        "label": "Closed",
-        "intervals": [],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "closed",
@@ -689,12 +635,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "ASY",
@@ -711,19 +665,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "11am – 4pm",
-        "intervals": [
-          [
-            "2026-12-18T11:00:00-05:00",
-            "2026-12-18T16:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "closed",
@@ -924,12 +865,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "EDU",
@@ -940,30 +889,16 @@
     "lng": -76.9474215,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "BPS",
@@ -974,30 +909,16 @@
     "lng": -76.9425929312518,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "BRB",
@@ -1008,30 +929,16 @@
     "lng": -76.9428094130756,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "CCC",
@@ -1051,7 +958,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "CHE",
@@ -1062,30 +969,16 @@
     "lng": -76.9395374654513,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "CHM",
@@ -1096,30 +989,16 @@
     "lng": -76.940171718657,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "PAC",
@@ -1131,24 +1010,11 @@
     "is_open": false,
     "weather_closed": false,
     "status_reason": "Outside published hours",
-    "hours": "Closed",
+    "hours": "2pm – 10pm",
     "hours_evidence": "Michelle Smith Performing Arts Library: parsed from https://umd.libcal.com/hours",
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "9am – 5pm",
-        "intervals": [
-          [
-            "2026-12-18T09:00:00-05:00",
-            "2026-12-18T17:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "closed",
@@ -1359,12 +1225,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "COL",
@@ -1384,7 +1258,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "CSI",
@@ -1395,30 +1269,16 @@
     "lng": -76.9361946,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "CSS",
@@ -1429,30 +1289,16 @@
     "lng": -76.9425669540912,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "ESJ",
@@ -1463,30 +1309,16 @@
     "lng": -76.941914,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "EAB",
@@ -1497,30 +1329,16 @@
     "lng": -76.9370872500394,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "EGL",
@@ -1531,30 +1349,16 @@
     "lng": -76.9379467111811,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "CRC",
@@ -1566,24 +1370,11 @@
     "is_open": false,
     "weather_closed": false,
     "status_reason": "*",
-    "hours": "8am to 8pm*",
+    "hours": "10am to 8pm*",
     "hours_evidence": "Eppley Recreation Center: parsed from https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1321604209 (Official RecWell dated Google Sheet)",
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "6am to 8pm*",
-        "intervals": [
-          [
-            "2026-12-18T06:00:00-05:00",
-            "2026-12-18T20:00:00-05:00"
-          ]
-        ],
-        "note": "*",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "open",
@@ -1715,9 +1506,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1321604209",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "GEO",
@@ -1728,30 +1519,16 @@
     "lng": -76.9409099576973,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "HJP",
@@ -1762,30 +1539,16 @@
     "lng": -76.9432766035148,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "HAR",
@@ -1805,7 +1568,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "HZF",
@@ -1825,7 +1588,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "HBK",
@@ -1842,19 +1605,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "12am – 10pm",
-        "intervals": [
-          [
-            "2026-12-18T00:00:00-05:00",
-            "2026-12-18T22:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "closed",
@@ -2075,12 +1825,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "ITV",
@@ -2100,7 +1858,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "JMP",
@@ -2111,30 +1869,16 @@
     "lng": -76.940295409728,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "KEB",
@@ -2145,30 +1889,16 @@
     "lng": -76.938025589911,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "MTH",
@@ -2185,19 +1915,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "8am – 5pm",
-        "intervals": [
-          [
-            "2026-12-18T08:00:00-05:00",
-            "2026-12-18T17:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "closed",
@@ -2403,12 +2120,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "MCK",
@@ -2417,27 +2142,14 @@
     "facility": "McKeldin Library",
     "lat": 38.98598155,
     "lng": -76.9451004712142,
-    "is_open": true,
+    "is_open": false,
     "weather_closed": false,
-    "status_reason": "Inside published hours",
+    "status_reason": "Outside published hours",
     "hours": "10am – 11pm",
     "hours_evidence": "McKeldin Library: parsed from https://umd.libcal.com/hours",
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "12am – 11pm",
-        "intervals": [
-          [
-            "2026-12-18T00:00:00-05:00",
-            "2026-12-18T23:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "open",
@@ -2663,12 +2375,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "MKM",
@@ -2688,7 +2408,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "MEM",
@@ -2699,30 +2419,16 @@
     "lng": -76.94091,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "The official page changed format and could not be parsed",
     "hours": "Hours unavailable",
-    "hours_evidence": "Memorial Chapel: parsed from https://stamp.umd.edu/visit/memorial_chapel (Regular published hours; special events and access restrictions may vary)",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "parse_failed",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "9am to 5pm",
-        "intervals": [
-          [
-            "2026-12-18T09:00:00-05:00",
-            "2026-12-18T17:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
     "source_url": "https://stamp.umd.edu/visit/memorial_chapel",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "MCB",
@@ -2733,30 +2439,16 @@
     "lng": -76.9434034376443,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "MOR",
@@ -2767,30 +2459,16 @@
     "lng": -76.944173786884,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "NCC",
@@ -2810,7 +2488,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "PHY",
@@ -2821,30 +2499,16 @@
     "lng": -76.94007719774,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "PLS",
@@ -2855,30 +2519,16 @@
     "lng": -76.9413596237531,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "ARM",
@@ -2897,19 +2547,6 @@
     "schedule": [],
     "estimated_schedule": [
       {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "3pm to 10pm",
-        "intervals": [
-          [
-            "2026-12-18T15:00:00-05:00",
-            "2026-12-18T22:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      },
-      {
         "date": "2026-12-19",
         "kind": "closed",
         "label": "Closed",
@@ -2926,9 +2563,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://recwell.umd.edu/reckord-armory",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "RIT",
@@ -2945,14 +2582,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "closed",
-        "label": "Closed",
-        "intervals": [],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "closed",
@@ -3059,9 +2688,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1348172338",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SCUB 1",
@@ -3081,7 +2710,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SCUB 2",
@@ -3101,7 +2730,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SCUB 3",
@@ -3121,7 +2750,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SCUB 4",
@@ -3141,7 +2770,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SPH",
@@ -3152,30 +2781,16 @@
     "lng": -76.9431633838994,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SHM",
@@ -3186,30 +2801,16 @@
     "lng": -76.942745495777,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SHR",
@@ -3220,30 +2821,16 @@
     "lng": -76.94191685,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SKN",
@@ -3254,30 +2841,16 @@
     "lng": -76.9418413304917,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SDH",
@@ -3289,24 +2862,11 @@
     "is_open": false,
     "weather_closed": false,
     "status_reason": "Outside published hours",
-    "hours": "8am – 9pm",
+    "hours": "10am – 9pm",
     "hours_evidence": "South Campus Dining Hall: parsed from https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338 (dated meal periods)",
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am – 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "open",
@@ -3497,12 +3057,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SYM",
@@ -3513,30 +3081,16 @@
     "lng": -76.9406455474374,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "TLF",
@@ -3547,30 +3101,16 @@
     "lng": -76.9430948392412,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "TWS",
@@ -3581,30 +3121,16 @@
     "lng": -76.9483238494655,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "TUR",
@@ -3624,7 +3150,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "ICC",
@@ -3644,7 +3170,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "SFSC",
@@ -3664,7 +3190,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "UHC",
@@ -3683,19 +3209,6 @@
     "schedule": [],
     "estimated_schedule": [
       {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "8am to 5pm",
-        "intervals": [
-          [
-            "2026-12-18T08:00:00-05:00",
-            "2026-12-18T17:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      },
-      {
         "date": "2026-12-19",
         "kind": "closed",
         "label": "Closed",
@@ -3712,9 +3225,9 @@
         "projected": true
       }
     ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://health.umd.edu/your-visit/hours-and-location",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "WTU",
@@ -3734,7 +3247,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "WDS",
@@ -3745,30 +3258,16 @@
     "lng": -76.9418451233709,
     "is_open": null,
     "weather_closed": false,
-    "status_reason": "General published hours; individual access unconfirmed",
+    "status_reason": "UMD does not publish hours for this building",
     "hours": "Hours unavailable",
-    "hours_evidence": "General campus access policy; not individual building hours",
-    "hours_status": "estimated",
-    "hours_unknown_reason": "no_data_today",
+    "hours_evidence": null,
+    "hours_status": "unknown",
+    "hours_unknown_reason": "no_official_source",
     "schedule": [],
-    "estimated_schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am to 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": true
-      }
-    ],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
-    "source_url": "https://umpd.umd.edu/about-us/our-units/building-security-systems",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "estimated_schedule": [],
+    "schedule_fetched_at": null,
+    "source_url": "https://umd.edu",
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   },
   {
     "code": "YAH",
@@ -3780,24 +3279,11 @@
     "is_open": false,
     "weather_closed": false,
     "status_reason": "Outside published hours",
-    "hours": "8am – 9pm",
+    "hours": "10am – 9pm",
     "hours_evidence": "Yahentamitsi Dining Hall: parsed from https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338 (dated meal periods)",
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-18",
-        "kind": "open",
-        "label": "7am – 9pm",
-        "intervals": [
-          [
-            "2026-12-18T07:00:00-05:00",
-            "2026-12-18T21:00:00-05:00"
-          ]
-        ],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-19",
         "kind": "open",
@@ -3988,11 +3474,19 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-19T21:52:07.207840-05:00",
+    "schedule_fetched_at": "2026-12-20T06:23:58.497513-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-19T21:52:07.207840-05:00"
+    "updated_at": "2026-12-20T06:23:58.497513-05:00"
   }
 ]
