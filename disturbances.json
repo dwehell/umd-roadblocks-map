@@ -1,5 +1,50 @@
 [
   {
+    "id": "42b2355ee16690f1",
+    "name": "Skinner Building, Woods Hall",
+    "area": "Exterior West Side of the Buildings",
+    "lat": 38.984960075000004,
+    "lng": -76.9418432269313,
+    "candidate_lat": 38.984960075000004,
+    "candidate_lng": -76.9418432269313,
+    "road_line": [],
+    "road": null,
+    "from_road": null,
+    "to_road": null,
+    "type": "Sidewalk Closure, Tree Trimming Work",
+    "description": "There will be a temporary sidewalk closure on the exterior west side of the Skinner Building and Woods Hall while tree trimming work occurs in this area of campus.",
+    "impact_type": "Planned",
+    "start_date": "2027-01-05",
+    "end_date": "2027-01-06",
+    "start_time": "2027-01-05T07:00:00-05:00",
+    "end_time": "2027-01-06T14:00:00-05:00",
+    "original_start": "01-05-2027  7:00 am",
+    "original_end": "01-06-2027  2:00 pm",
+    "ai_findings": "A temporary sidewalk closure occurs on the exterior west side of the Skinner Building and Woods Hall for tree trimming work.",
+    "ai_grounded": false,
+    "ai_result": {
+      "kind": "sidewalk",
+      "road": null,
+      "from": null,
+      "to": null,
+      "landmarks": [
+        "Skinner Building",
+        "Woods Hall"
+      ],
+      "findings": "A temporary sidewalk closure occurs on the exterior west side of the Skinner Building and Woods Hall for tree trimming work.",
+      "conflicts": "",
+      "dropped": []
+    },
+    "ai_input_hash": "a2e7bb8edb79c0d7",
+    "line_confidence": null,
+    "line_method": null,
+    "geometry_notes": "no closed road identified",
+    "needs_review": true,
+    "coordinate_source": "approximate_building_cluster_description",
+    "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
+    "status": "upcoming"
+  },
+  {
     "id": "61ac1af2cae164a4",
     "name": "Thomas V. Miller, Jr. Administration Building, Lee Building, Clarence M. Mitchell, Jr. Building",
     "area": "Entire Building(s)",
@@ -180,7 +225,7 @@
     "needs_review": true,
     "coordinate_source": "approximate_road_area",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "upcoming"
+    "status": "active"
   },
   {
     "id": "64905765474b731a",
