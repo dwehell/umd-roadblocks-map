@@ -455,6 +455,52 @@
     "status": "active"
   },
   {
+    "id": "307dafe0aaf3b399",
+    "name": "Parking Lot Z, Fieldhouse Drive, Alumni Drive",
+    "area": "**See attached map for location of work sites and closures**",
+    "lat": 38.9890597,
+    "lng": -76.94922439999999,
+    "candidate_lat": 38.9890597,
+    "candidate_lng": -76.94922439999999,
+    "road_line": [],
+    "road": "Alumni Drive",
+    "from_road": null,
+    "to_road": null,
+    "type": "Partial Roadway Closure, Sidewalk Closures",
+    "description": "North section of Alumni Dr. will be closed for construction. Sidewalk closures will occur along Fieldhouse Dr. northeast of Parking Lot Z and along the south area of Alumni Dr.  North portion of Parking Lot Z will be closed through Winter 2027.",
+    "impact_type": "Planned",
+    "start_date": "2027-01-04",
+    "end_date": "2027-01-18",
+    "start_time": "2027-01-04T07:00:00-05:00",
+    "end_time": "2027-01-18T16:00:00-05:00",
+    "original_start": "01-04-2027  7:00 am",
+    "original_end": "01-18-2027  4:00 pm",
+    "ai_findings": "The north section of Alumni Drive and parts of Parking Lot Z and surrounding sidewalks are closed for construction.",
+    "ai_grounded": false,
+    "ai_result": {
+      "kind": "roadway",
+      "road": "Alumni Drive",
+      "from": null,
+      "to": null,
+      "landmarks": [
+        "Parking Lot Z",
+        "Fieldhouse Drive",
+        "Alumni Drive"
+      ],
+      "findings": "The north section of Alumni Drive and parts of Parking Lot Z and surrounding sidewalks are closed for construction.",
+      "conflicts": "",
+      "dropped": []
+    },
+    "ai_input_hash": "07382194dfb527c6",
+    "line_confidence": null,
+    "line_method": null,
+    "geometry_notes": "from: none; to: none; neither end could be located on the road; no line drawn",
+    "needs_review": true,
+    "coordinate_source": "approximate_intersection_description",
+    "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
+    "status": "upcoming"
+  },
+  {
     "id": "c81eb7db1cac01f3",
     "name": "Alumni Dr. Bicycle and Pedestrian Lane, Parking Lot Z, Fieldhouse Drive, Alumni Drive",
     "area": "**See map attached for work sites and closures**",
@@ -540,11 +586,11 @@
     "ai_input_hash": "b856104a8ffac0b3",
     "line_confidence": null,
     "line_method": null,
-    "geometry_notes": "from: none; to: none; neither end could be located on the road; no line drawn",
+    "geometry_notes": "notice finished; not analysed",
     "needs_review": true,
     "coordinate_source": "road_near_building",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "active"
+    "status": "expired"
   },
   {
     "id": "e4bab3b50c54cc78",
