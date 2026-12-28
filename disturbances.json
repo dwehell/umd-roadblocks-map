@@ -179,7 +179,7 @@
     "needs_review": true,
     "coordinate_source": "approximate_building_location",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "upcoming"
+    "status": "active"
   },
   {
     "id": "2dc0f5fe915c0e4f",
@@ -224,7 +224,7 @@
     "needs_review": true,
     "coordinate_source": "approximate_road_area",
     "source_url": "https://facilities.umd.edu/info-resources/service-impacts",
-    "status": "upcoming"
+    "status": "active"
   },
   {
     "id": "aeb90bd31590a5f2",
