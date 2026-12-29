@@ -274,8 +274,8 @@
     "status": "active"
   },
   {
-    "id": "75efde1a53b443f1",
-    "name": "Cecil Hall",
+    "id": "90656056e7264f56",
+    "name": "**Extended**Cecil Hall",
     "area": "Exterior Northwest Corner of the Building",
     "lat": 38.9829463,
     "lng": -76.9416573737624,
@@ -289,12 +289,12 @@
     "description": "There will be planned excavation work that will result in a sidewalk closure of the area near the exterior northwest corner of Cecil Hall to locate and repair an underground leak occurring in this area.",
     "impact_type": "Planned",
     "start_date": "2026-12-21",
-    "end_date": "2026-12-31",
+    "end_date": "2027-01-08",
     "start_time": "2026-12-21T09:00:00-05:00",
-    "end_time": "2026-12-31T17:00:00-05:00",
+    "end_time": "2027-01-08T17:00:00-05:00",
     "original_start": "12-21-2026  9:00 am",
-    "original_end": "12-31-2026  5:00 pm",
-    "ai_findings": "Sidewalk closure near the exterior northwest corner of Cecil Hall for excavation work.",
+    "original_end": "01-08-2027  5:00 pm",
+    "ai_findings": "A sidewalk near the exterior northwest corner of Cecil Hall is closed for excavation work to repair an underground leak.",
     "ai_grounded": false,
     "ai_result": {
       "kind": "sidewalk",
@@ -302,14 +302,13 @@
       "from": null,
       "to": null,
       "landmarks": [
-        "Cecil Hall",
-        "Exterior Northwest Corner of the Building"
+        "Cecil Hall"
       ],
-      "findings": "Sidewalk closure near the exterior northwest corner of Cecil Hall for excavation work.",
+      "findings": "A sidewalk near the exterior northwest corner of Cecil Hall is closed for excavation work to repair an underground leak.",
       "conflicts": "",
       "dropped": []
     },
-    "ai_input_hash": "18446a972a50cf94",
+    "ai_input_hash": "5f254c610e4710c9",
     "line_confidence": null,
     "line_method": null,
     "geometry_notes": "no closed road identified",
