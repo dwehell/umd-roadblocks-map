@@ -200,9 +200,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "FDA",
@@ -222,7 +222,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "AVW",
@@ -242,7 +242,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SSU",
@@ -262,7 +262,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://stamp.umd.edu/visit/hours_operation",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "ANS",
@@ -282,7 +282,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "ARC",
@@ -500,9 +500,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "ASY",
@@ -760,9 +760,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "EDU",
@@ -782,7 +782,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "BPS",
@@ -802,7 +802,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "BRB",
@@ -822,7 +822,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "CCC",
@@ -842,7 +842,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "CHE",
@@ -862,7 +862,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "CHM",
@@ -882,7 +882,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "PAC",
@@ -1155,9 +1155,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "COL",
@@ -1177,7 +1177,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "CSI",
@@ -1197,7 +1197,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "CSS",
@@ -1217,7 +1217,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "ESJ",
@@ -1237,7 +1237,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "EAB",
@@ -1257,7 +1257,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "EGL",
@@ -1277,7 +1277,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "CRC",
@@ -1570,9 +1570,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1321604209",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "GEO",
@@ -1592,7 +1592,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "HJP",
@@ -1612,7 +1612,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "HAR",
@@ -1632,7 +1632,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "HZF",
@@ -1652,7 +1652,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "HBK",
@@ -1925,9 +1925,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "ITV",
@@ -1947,7 +1947,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "JMP",
@@ -1967,7 +1967,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "KEB",
@@ -1987,7 +1987,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "MTH",
@@ -2260,9 +2260,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "MCK",
@@ -2535,9 +2535,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "MKM",
@@ -2557,7 +2557,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "MEM",
@@ -2577,7 +2577,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://stamp.umd.edu/visit/memorial_chapel",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "MCB",
@@ -2597,7 +2597,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "MOR",
@@ -2617,7 +2617,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "NCC",
@@ -2637,7 +2637,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "PHY",
@@ -2657,7 +2657,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "PLS",
@@ -2677,7 +2677,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "ARM",
@@ -2697,7 +2697,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://recwell.umd.edu/reckord-armory",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "RIT",
@@ -2970,9 +2970,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1348172338",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SCUB 1",
@@ -2992,7 +2992,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SCUB 2",
@@ -3012,7 +3012,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SCUB 3",
@@ -3032,7 +3032,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SCUB 4",
@@ -3052,7 +3052,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SPH",
@@ -3072,7 +3072,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SHM",
@@ -3092,7 +3092,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SHR",
@@ -3112,7 +3112,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SKN",
@@ -3132,7 +3132,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SDH",
@@ -3335,9 +3335,9 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SYM",
@@ -3357,7 +3357,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "TLF",
@@ -3377,7 +3377,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "TWS",
@@ -3397,7 +3397,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "TUR",
@@ -3417,7 +3417,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "ICC",
@@ -3437,7 +3437,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "SFSC",
@@ -3457,7 +3457,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "UHC",
@@ -3477,7 +3477,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://health.umd.edu/your-visit/hours-and-location",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "WTU",
@@ -3497,7 +3497,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "WDS",
@@ -3517,7 +3517,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   },
   {
     "code": "YAH",
@@ -3720,8 +3720,8 @@
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
+    "schedule_fetched_at": "2027-01-01T18:00:27.494414-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2027-01-01T09:11:47.539727-05:00"
+    "updated_at": "2027-01-01T18:00:27.494414-05:00"
   }
 ]
