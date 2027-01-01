@@ -15,14 +15,6 @@
     "hours_unknown_reason": null,
     "schedule": [
       {
-        "date": "2026-12-30",
-        "kind": "closed",
-        "label": "Closed",
-        "intervals": [],
-        "note": "",
-        "projected": false
-      },
-      {
         "date": "2026-12-31",
         "kind": "closed",
         "label": "Closed",
@@ -197,12 +189,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "FDA",
@@ -222,7 +222,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "AVW",
@@ -242,7 +242,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SSU",
@@ -262,7 +262,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://stamp.umd.edu/visit/hours_operation",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "ANS",
@@ -282,7 +282,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "ARC",
@@ -299,14 +299,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-30",
-        "kind": "closed",
-        "label": "Closed ; Winter Break",
-        "intervals": [],
-        "note": "Winter Break",
-        "projected": false
-      },
       {
         "date": "2026-12-31",
         "kind": "closed",
@@ -497,12 +489,20 @@
         ],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "ASY",
@@ -519,14 +519,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-30",
-        "kind": "closed",
-        "label": "Closed ; Winter Break",
-        "intervals": [],
-        "note": "Winter Break",
-        "projected": false
-      },
       {
         "date": "2026-12-31",
         "kind": "closed",
@@ -757,12 +749,20 @@
         ],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "EDU",
@@ -782,7 +782,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "BPS",
@@ -802,7 +802,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "BRB",
@@ -822,7 +822,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "CCC",
@@ -842,7 +842,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "CHE",
@@ -862,7 +862,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "CHM",
@@ -882,7 +882,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "PAC",
@@ -899,14 +899,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-30",
-        "kind": "closed",
-        "label": "Closed ; Winter Break",
-        "intervals": [],
-        "note": "Winter Break",
-        "projected": false
-      },
       {
         "date": "2026-12-31",
         "kind": "closed",
@@ -1147,12 +1139,25 @@
         ],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "open",
+        "label": "9am – 5pm",
+        "intervals": [
+          [
+            "2027-01-22T09:00:00-05:00",
+            "2027-01-22T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "COL",
@@ -1172,7 +1177,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "CSI",
@@ -1192,7 +1197,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "CSS",
@@ -1212,7 +1217,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "ESJ",
@@ -1232,7 +1237,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "EAB",
@@ -1252,7 +1257,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "EGL",
@@ -1272,7 +1277,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "CRC",
@@ -1290,7 +1295,7 @@
     "hours_unknown_reason": null,
     "schedule": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "kind": "closed",
         "label": "Closed",
         "intervals": [],
@@ -1298,18 +1303,276 @@
         "projected": false
       },
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "kind": "closed",
         "label": "Closed",
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-02",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-03",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-04",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-04T06:00:00-05:00",
+            "2027-01-04T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-05",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-05T06:00:00-05:00",
+            "2027-01-05T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-06",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-06T06:00:00-05:00",
+            "2027-01-06T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-07",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-07T06:00:00-05:00",
+            "2027-01-07T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-08",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-08T06:00:00-05:00",
+            "2027-01-08T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-09",
+        "kind": "open",
+        "label": "8am to 6pm",
+        "intervals": [
+          [
+            "2027-01-09T08:00:00-05:00",
+            "2027-01-09T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "open",
+        "label": "10am to 6pm",
+        "intervals": [
+          [
+            "2027-01-10T10:00:00-05:00",
+            "2027-01-10T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-11",
+        "kind": "no_data",
+        "label": "No data",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-12",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-12T06:00:00-05:00",
+            "2027-01-12T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-13",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-13T06:00:00-05:00",
+            "2027-01-13T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-14",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-14T06:00:00-05:00",
+            "2027-01-14T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-15",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-15T06:00:00-05:00",
+            "2027-01-15T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-16",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-16T06:00:00-05:00",
+            "2027-01-16T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-17",
+        "kind": "open",
+        "label": "8am to 6pm",
+        "intervals": [
+          [
+            "2027-01-17T08:00:00-05:00",
+            "2027-01-17T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-18",
+        "kind": "open",
+        "label": "10am to 6pm",
+        "intervals": [
+          [
+            "2027-01-18T10:00:00-05:00",
+            "2027-01-18T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-19",
+        "kind": "open",
+        "label": "10am to 6pm",
+        "intervals": [
+          [
+            "2027-01-19T10:00:00-05:00",
+            "2027-01-19T18:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-20",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-20T06:00:00-05:00",
+            "2027-01-20T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-21",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-21T06:00:00-05:00",
+            "2027-01-21T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "open",
+        "label": "6am to 9pm",
+        "intervals": [
+          [
+            "2027-01-22T06:00:00-05:00",
+            "2027-01-22T21:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1321604209",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "GEO",
@@ -1329,7 +1592,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "HJP",
@@ -1349,7 +1612,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "HAR",
@@ -1369,7 +1632,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "HZF",
@@ -1389,7 +1652,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "HBK",
@@ -1406,14 +1669,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-30",
-        "kind": "closed",
-        "label": "Closed ; Winter Break",
-        "intervals": [],
-        "note": "Winter Break",
-        "projected": false
-      },
       {
         "date": "2026-12-31",
         "kind": "closed",
@@ -1654,12 +1909,25 @@
         ],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "open",
+        "label": "7am – 10pm",
+        "intervals": [
+          [
+            "2027-01-22T07:00:00-05:00",
+            "2027-01-22T22:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "ITV",
@@ -1679,7 +1947,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "JMP",
@@ -1699,7 +1967,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "KEB",
@@ -1719,7 +1987,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "MTH",
@@ -1737,14 +2005,6 @@
     "hours_unknown_reason": null,
     "schedule": [
       {
-        "date": "2026-12-30",
-        "kind": "closed",
-        "label": "Closed ; Winter Break",
-        "intervals": [],
-        "note": "Winter Break",
-        "projected": false
-      },
-      {
         "date": "2026-12-31",
         "kind": "closed",
         "label": "Closed ; Winter Break",
@@ -1984,12 +2244,25 @@
         ],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "open",
+        "label": "8am – 5pm",
+        "intervals": [
+          [
+            "2027-01-22T08:00:00-05:00",
+            "2027-01-22T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "MCK",
@@ -2007,14 +2280,6 @@
     "hours_unknown_reason": null,
     "schedule": [
       {
-        "date": "2026-12-30",
-        "kind": "closed",
-        "label": "Closed ; Winter Break",
-        "intervals": [],
-        "note": "Winter Break",
-        "projected": false
-      },
-      {
         "date": "2026-12-31",
         "kind": "closed",
         "label": "Closed ; Winter Break",
@@ -2254,12 +2519,25 @@
         ],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "open",
+        "label": "8am – 5pm",
+        "intervals": [
+          [
+            "2027-01-22T08:00:00-05:00",
+            "2027-01-22T17:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://umd.libcal.com/hours",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "MKM",
@@ -2279,7 +2557,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "MEM",
@@ -2299,7 +2577,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://stamp.umd.edu/visit/memorial_chapel",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "MCB",
@@ -2319,7 +2597,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "MOR",
@@ -2339,7 +2617,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "NCC",
@@ -2359,7 +2637,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "PHY",
@@ -2379,7 +2657,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "PLS",
@@ -2399,7 +2677,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "ARM",
@@ -2419,7 +2697,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://recwell.umd.edu/reckord-armory",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "RIT",
@@ -2437,7 +2715,7 @@
     "hours_unknown_reason": null,
     "schedule": [
       {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "kind": "closed",
         "label": "Closed",
         "intervals": [],
@@ -2445,18 +2723,256 @@
         "projected": false
       },
       {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "kind": "closed",
         "label": "Closed",
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-02",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-03",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-04",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-04T11:00:00-05:00",
+            "2027-01-04T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-05",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-05T11:00:00-05:00",
+            "2027-01-05T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-06",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-06T11:00:00-05:00",
+            "2027-01-06T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-07",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-07T11:00:00-05:00",
+            "2027-01-07T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-08",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-08T11:00:00-05:00",
+            "2027-01-08T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-09",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-09T11:00:00-05:00",
+            "2027-01-09T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-10",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-11",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-12",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-12T11:00:00-05:00",
+            "2027-01-12T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-13",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-13T11:00:00-05:00",
+            "2027-01-13T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-14",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-14T11:00:00-05:00",
+            "2027-01-14T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-15",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-15T11:00:00-05:00",
+            "2027-01-15T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-16",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-16T11:00:00-05:00",
+            "2027-01-16T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-17",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-18",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-19",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-20",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-20T11:00:00-05:00",
+            "2027-01-20T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-21",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-21T11:00:00-05:00",
+            "2027-01-21T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "open",
+        "label": "11am to 8pm",
+        "intervals": [
+          [
+            "2027-01-22T11:00:00-05:00",
+            "2027-01-22T20:00:00-05:00"
+          ]
+        ],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1y3-5AE7FBNL0JFi4LW459WaBQzYVOdWMvtOVr0DZCmM/gviz/tq?tqx=out:json&gid=1348172338",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SCUB 1",
@@ -2476,7 +2992,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SCUB 2",
@@ -2496,7 +3012,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SCUB 3",
@@ -2516,7 +3032,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SCUB 4",
@@ -2536,7 +3052,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SPH",
@@ -2556,7 +3072,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SHM",
@@ -2576,7 +3092,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SHR",
@@ -2596,7 +3112,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SKN",
@@ -2616,7 +3132,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SDH",
@@ -2633,14 +3149,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-30",
-        "kind": "closed",
-        "label": "Closed",
-        "intervals": [],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-31",
         "kind": "closed",
@@ -2816,12 +3324,20 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SYM",
@@ -2841,7 +3357,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "TLF",
@@ -2861,7 +3377,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "TWS",
@@ -2881,7 +3397,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "TUR",
@@ -2901,7 +3417,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "ICC",
@@ -2921,7 +3437,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "SFSC",
@@ -2941,7 +3457,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "UHC",
@@ -2961,7 +3477,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://health.umd.edu/your-visit/hours-and-location",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "WTU",
@@ -2981,7 +3497,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "WDS",
@@ -3001,7 +3517,7 @@
     "estimated_schedule": [],
     "schedule_fetched_at": null,
     "source_url": "https://umd.edu",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   },
   {
     "code": "YAH",
@@ -3018,14 +3534,6 @@
     "hours_status": "official_schedule",
     "hours_unknown_reason": null,
     "schedule": [
-      {
-        "date": "2026-12-30",
-        "kind": "closed",
-        "label": "Closed",
-        "intervals": [],
-        "note": "",
-        "projected": false
-      },
       {
         "date": "2026-12-31",
         "kind": "closed",
@@ -3201,11 +3709,19 @@
         "intervals": [],
         "note": "",
         "projected": false
+      },
+      {
+        "date": "2027-01-22",
+        "kind": "closed",
+        "label": "Closed",
+        "intervals": [],
+        "note": "",
+        "projected": false
       }
     ],
     "estimated_schedule": [],
-    "schedule_fetched_at": "2026-12-31T23:39:42.347060-05:00",
+    "schedule_fetched_at": "2027-01-01T09:11:47.539727-05:00",
     "source_url": "https://docs.google.com/spreadsheets/d/1vdWskGO2-aJfKLSW8-3zMaj_nx4SBJHF3OvMEy4-ZNo/gviz/tq?gid=479022338",
-    "updated_at": "2026-12-31T23:39:42.347060-05:00"
+    "updated_at": "2027-01-01T09:11:47.539727-05:00"
   }
 ]
